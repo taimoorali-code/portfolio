@@ -611,8 +611,8 @@ CASE_DATA = [
   "seo_title":"WhisperSheet: Shopify Inventory Sync Case Study | Taimoor Ali",
   "meta":"How a Shopify inventory sync system kept stores and Google Sheets in perfect lockstep and cut manual inventory work 80% for multi-store brands.",
   "outcome":"Cut manual inventory work 80% for multi-store brands.",
-  "snapshot":["SaaS · multi-store Shopify brands","80% less manual inventory work","Shopify, Google Sheets, background jobs","Lead architect &amp; developer (owned product)"],
-  "context":"WhisperSheet is a SaaS product — built and owned by Taimoor — serving Shopify brands that run part of their operations out of Google Sheets and need those sheets and their stores to stay in perfect agreement.",
+  "snapshot":["SaaS · multi-store Shopify brands","80% less manual inventory work","Shopify, Google Sheets, background jobs","Lead architect &amp; developer (developed for a client)"],
+  "context":"WhisperSheet is a SaaS product — developed by Taimoor — serving Shopify brands that run part of their operations out of Google Sheets and need those sheets and their stores to stay in perfect agreement.",
   "problem":"Brands managing inventory across multiple stores and spreadsheets faced constant drift — counts in Sheets and Shopify never matched, forcing late-night manual edits and risking oversells.",
   "bottleneck":"Inventory truth was split between Shopify and Google Sheets, with humans acting as the sync mechanism — slow, error-prone, and impossible to scale as store count grew.",
   "architecture":"A synchronization engine keeps Shopify and Google Sheets in lockstep: a defined source of truth, automated two-way updates, conflict handling, and error alerting — removing the human from the loop entirely.",
@@ -701,7 +701,7 @@ def about():
         <h2>How I work</h2>
         <p>Engagements usually start with an Operations Audit — a fixed-fee diagnosis that maps your systems and hands you a prioritized automation roadmap. From there, fixed-scope builds implement the roadmap, and an ongoing partnership keeps everything healthy as you grow. I price on the value of the problem solved, not the hours.</p>
         <h2>The work behind it</h2>
-        <p>Selected work includes WhisperSheet (an owned inventory-sync SaaS that cut manual inventory work 80%), INK (a verified-delivery system that cut fulfillment disputes 90%), Neesh (a multi-vendor B2B marketplace), and Shopify Plus development and integrations for brands including Elie Saab, within my assigned scope. The throughline is the same: disconnected systems, made to run as one.</p>
+        <p>Selected work includes WhisperSheet (an inventory-sync SaaS I developed that cut manual inventory work 80%), INK (a verified-delivery system that cut fulfillment disputes 90%), Neesh (a multi-vendor B2B marketplace), and Shopify Plus development and integrations for brands including Elie Saab, within my assigned scope. The throughline is the same: disconnected systems, made to run as one.</p>
         <div class="related">
           <a href="/results/">See the results</a>
           <a href="/services/">Explore services</a>
