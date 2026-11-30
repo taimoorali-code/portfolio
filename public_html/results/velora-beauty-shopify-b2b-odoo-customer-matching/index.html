@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopify B2B and Odoo Integration Case Study: Customer Matching Fix</title>
+  <meta name="description" content="How a B2B Shopify business fixed wrong customer and order matching in its Shopify to Odoo connector, using ID-first matching, an email fallback and a hold queue for unmatched orders.">
+  <link rel="canonical" href="https://taimoorproject.site/results/velora-beauty-shopify-b2b-odoo-customer-matching/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Shopify B2B and Odoo Integration Case Study: Customer Matching Fix">
+  <meta property="og:description" content="How a B2B Shopify business fixed wrong customer and order matching in its Shopify to Odoo connector, using ID-first matching, an email fallback and a hold queue for unmatched orders.">
+  <meta property="og:url" content="https://taimoorproject.site/results/velora-beauty-shopify-b2b-odoo-customer-matching/">
+  <meta property="og:site_name" content="Taimoor Ali">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="https://taimoorproject.site/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Taimoor Ali, Shopify operations and automation">
+  <meta name="twitter:title" content="Shopify B2B and Odoo Integration Case Study: Customer Matching Fix">
+  <meta name="twitter:description" content="How a B2B Shopify business fixed wrong customer and order matching in its Shopify to Odoo connector, using ID-first matching, an email fallback and a hold queue for unmatched orders.">
+  <meta name="twitter:image" content="https://taimoorproject.site/assets/images/og-image.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <meta name="theme-color" content="#f7f7f7">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/styles.css?v=2">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Fixed wrong customer and order matching between Shopify B2B and Odoo.", "name": "Shopify B2B and Odoo Integration Case Study: Customer Matching Fix", "author": {"@type": "Person", "name": "Taimoor Ali", "url": "https://taimoorproject.site/about/", "image": "https://taimoorproject.site/assets/images/avatar.png", "sameAs": ["https://www.linkedin.com/in/taimoor-ali-8694a52ba/", "https://github.com/taimoorali-code", "https://www.upwork.com/freelancers/~019281523908b93a20", "https://ecomkix.com/"]}, "publisher": {"@type": "Person", "name": "Taimoor Ali", "url": "https://taimoorproject.site/"}, "datePublished": "2026-11-30", "dateModified": "2026-11-30", "url": "https://taimoorproject.site/results/velora-beauty-shopify-b2b-odoo-customer-matching/", "mainEntityOfPage": "https://taimoorproject.site/results/velora-beauty-shopify-b2b-odoo-customer-matching/", "description": "How a B2B Shopify business fixed wrong customer and order matching in its Shopify to Odoo connector, using ID-first matching, an email fallback and a hold queue for unmatched orders.", "keywords": "Shopify B2B, Odoo, Data Integrity, Shopify B2B (companies & customers), Shopify customer metafields, Odoo ERP, Webkul Shopify-Odoo connector, SKU to Odoo Internal Reference mapping, Unmatched-order hold queue", "about": [{"@type": "Thing", "name": "Shopify B2B"}, {"@type": "Thing", "name": "Odoo"}, {"@type": "Thing", "name": "Data Integrity"}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://taimoorproject.site/"}, {"@type": "ListItem", "position": 2, "name": "Results", "item": "https://taimoorproject.site/results/"}, {"@type": "ListItem", "position": 3, "name": "Velora Beauty", "item": "https://taimoorproject.site/results/velora-beauty-shopify-b2b-odoo-customer-matching/"}]}]</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="/"><span class="dot"></span>Taimoor Ali</a>
+    <nav class="nav-links" aria-label="Primary">
+      <div class="has-drop">
+        <button class="drop-toggle" aria-haspopup="true">Services
+          <svg class="chev" viewBox="0 0 12 8" fill="none"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.5"/></svg>
+        </button>
+        <div class="drop"><div class="drop-group-label">Start here</div><a href="/services/operations-audit/">Operations Audit<span>Start here: map the leaks</span></a><div class="drop-group-label">Builds</div><a href="/services/inventory-sync/">Inventory & Data Sync<span>One source of truth</span></a><a href="/services/erp-integrations/">ERP & Integrations<span>End manual data entry</span></a><a href="/services/subscription-automation/">Subscription Operations<span>Tame subscription chaos</span></a><a href="/services/order-fulfillment-automation/">Order & Fulfillment<span>Checkout to doorstep</span></a><a href="/services/shopify-apps/">Custom Apps & API<span>When no app fits</span></a><div class="drop-group-label">Ongoing</div><a href="/services/operations-partner/">Operations Partner<span>Ongoing, on retainer</span></a></div>
+      </div>
+      <a href="/results/">Results</a>
+      <a href="/about/">About</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn--primary" href="/book/">Book a Call</a>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu"><a href="/services/" >Services overview</a><div class="mlabel">Services</div><a href="/services/operations-audit/">Operations Audit</a><a href="/services/inventory-sync/">Inventory & Data Sync</a><a href="/services/erp-integrations/">ERP & Integrations</a><a href="/services/subscription-automation/">Subscription Operations</a><a href="/services/order-fulfillment-automation/">Order & Fulfillment</a><a href="/services/shopify-apps/">Custom Apps & API</a><a href="/services/operations-partner/">Operations Partner</a><div class="mlabel">More</div><a href="/results/">Results</a><a href="/about/">About</a><a class="btn btn--primary" href="/book/">Book a Call</a></div>
+</header>
+<main id="main"><section class="page-hero"><div class="wrap measure reveal">
+    <div class="breadcrumb"><a href="/">Home</a> / <a href="/results/">Results</a> / Velora Beauty</div>
+    <p class="eyebrow">Velora Beauty · Case study</p>
+    <h1 class="h1">Fixed wrong customer and order matching between Shopify B2B and Odoo.</h1>
+  </div></section><section class="section--tight"><div class="wrap reveal">
+    <div class="snapshot">
+      <div class="cell"><div class="ck">Client</div><div class="cv">B2B wholesale supplier · Shopify B2B + Odoo (name changed, NDA)</div></div>
+      <div class="cell"><div class="ck">Result</div><div class="cv">Orders reach the right Odoo customer, or wait for review</div></div>
+      <div class="cell"><div class="ck">Systems</div><div class="cv">Shopify B2B, Odoo, Webkul connector, metafields</div></div>
+      <div class="cell"><div class="ck">Role</div><div class="cv">Integration engineer</div></div>
+    </div>
+  </div></section><section class="section section--tight" style="padding-top:0"><div class="wrap colset">
+    <div class="prose reveal">
+      <h2>Context</h2><p>Velora Beauty sells to trade customers through Shopify B2B, with Odoo as its ERP and QuickBooks further down the line for accounting. A Webkul connector moved customers and orders from Shopify into Odoo.</p>
+      <h2>The problem</h2><p>The connector was attaching orders to the wrong customers and creating duplicate customer records in Odoo. Because Odoo feeds accounting, every wrong match carried on into the books, where it was much harder to find and fix.</p>
+      <h2>The operational bottleneck</h2><p>The connector matched customers mainly by email. In B2B that breaks quickly: several buyers share one company account, people change addresses, and one person can order for more than one business. A single unreliable match key was deciding which account every order belonged to.</p>
+      <h2>Solution architecture</h2><p>I investigated the Webkul Shopify to Odoo connector and replaced email-first matching with ID-first matching. Each Shopify customer now carries the Odoo customer ID in a metafield, and that ID is the first thing the integration checks.</p><p>Email is only used as a fallback when no ID is present. If neither gives a confident match, the order goes into an unmatched-order hold queue for a person to review, instead of being attached to a best guess.</p><p>I mapped Shopify SKUs to Odoo Internal References, so order lines also land on the correct products in the ERP.</p>
+      <h2>Technical challenge</h2><p>The key decision was refusing to guess. An integration that always picks a customer feels convenient, but in B2B a wrong guess is worse than a pause, so the hold queue is a deliberate part of the design.</p>
+      <h2>Results</h2>
+      <div class="case-result"><div class="ck">Outcome</div><p>Orders now link to the right customer in Odoo through a stored ID, duplicate customer creation from bad matches stopped, and any order that cannot be matched confidently is held for review instead of being posted to the wrong account.</p></div>
+      <h2>Business impact</h2><p>Clean customer and order data in Odoo means accounting downstream starts from correct records, and the team reviews a short exception queue instead of hunting for mis-posted orders after the fact.</p>
+    </div>
+    <aside class="reveal"><div class="sidecard">
+      <h4>Integrations involved</h4><div class="sys-item"><span style="color:var(--accent)">▸</span>Shopify B2B (companies &amp; customers)</div><div class="sys-item"><span style="color:var(--accent)">▸</span>Shopify customer metafields</div><div class="sys-item"><span style="color:var(--accent)">▸</span>Odoo ERP</div><div class="sys-item"><span style="color:var(--accent)">▸</span>Webkul Shopify-Odoo connector</div><div class="sys-item"><span style="color:var(--accent)">▸</span>SKU to Odoo Internal Reference mapping</div><div class="sys-item"><span style="color:var(--accent)">▸</span>Unmatched-order hold queue</div>
+      <a class="btn btn--primary" href="/book/">Book a Call <span class="arw">→</span></a>
+    </div></aside>
+  </div></section><section class="section section--surface"><div class="wrap measure reveal"><p class="eyebrow">Keep exploring</p><h2 class="h2" style="margin:.7rem 0 0">Facing a similar problem?</h2><div class="related"><a href="/services/erp-integrations/">ERP &amp; Integrations</a><a href="/services/order-fulfillment-automation/">Order &amp; Fulfillment</a></div></div></section><section class="section section--dark">
+  <div class="wrap cta-band reveal">
+    <p class="eyebrow">Let's talk</p>
+    <h2 class="h2">Have a problem like Velora Beauty's?</h2>
+    <p class="lead">Book a call. In one conversation we'll find where your back office is leaking time and money, and exactly what it takes to fix it.</p>
+    <a class="btn btn--ondark btn--lg" href="/book/">Book a Call <span class="arw">→</span></a>
+    <p class="cta-micro">30 minutes. No pitch, no hard sell. You'll leave with clarity either way.</p>
+  </div>
+</section>
+</main><footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/"><span class="dot"></span>Taimoor Ali</a>
+        <p>Shopify integration &amp; ecommerce automation specialist. I replace operational chaos with systems that run themselves.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Services</h5>
+        <a href="/services/operations-audit/">Operations Audit</a><a href="/services/inventory-sync/">Inventory & Data Sync</a><a href="/services/erp-integrations/">ERP & Integrations</a><a href="/services/subscription-automation/">Subscription Operations</a><a href="/services/order-fulfillment-automation/">Order & Fulfillment</a><a href="/services/shopify-apps/">Custom Apps & API</a><a href="/services/operations-partner/">Operations Partner</a>
+      </div>
+      <div class="foot-col">
+        <h5>Company</h5>
+        <a href="/results/">Results</a>
+        <a href="/about/">About</a>
+        <a href="/book/">Book a Call</a>
+        <a href="https://www.linkedin.com/in/taimoor-ali-8694a52ba/" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/taimoorali-code" rel="noopener">GitHub</a>
+        <a href="https://www.upwork.com/freelancers/~019281523908b93a20" rel="noopener">Upwork (5.0)</a>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>Working remotely with brands across the world.</span>
+      <span>© <span data-year></span> Taimoor Ali</span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/main.js" defer></script>
+</body>
+</html>

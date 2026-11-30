@@ -1,0 +1,32 @@
+# Taimoor Ali, Shopify Operations Engineer
+
+> Freelance Shopify operations and systems engineer based in Bahawalpur, Pakistan, working remotely with DTC and B2B ecommerce brands in the US, UK and Australia. Builds ERP and accounting integrations (NetSuite, Odoo, Cin7, QuickBooks), inventory sync, custom Shopify admin apps and backend automation (n8n, Supabase).
+
+Positioning: growing brands rarely break on marketing, they break on operations. Taimoor connects disconnected systems so orders, stock, customers and accounting stay correct without manual work.
+
+## Case studies
+- [WhisperSheet](https://taimoorproject.site/results/whispersheet/): Shopify and Google Sheets inventory sync SaaS developed for a client. About 80% less manual inventory work across roughly 23,000 SKUs.
+- [INK](https://taimoorproject.site/results/ink/): NFC verified delivery with a warehouse PWA connected to Shopify. About 90% fewer fulfillment disputes.
+- [Northlane Apparel](https://taimoorproject.site/results/northlane-apparel-shopify-cin7-inventory-sync/): fixed SKU-level inventory data drift between Shopify, Cin7 and Supabase, and automated buy planning.
+- [Meridian Supply Co.](https://taimoorproject.site/results/meridian-supply-shopify-netsuite-integration/): API-based Shopify and NetSuite integration for product and operational data.
+- [Velora Beauty](https://taimoorproject.site/results/velora-beauty-shopify-b2b-odoo-customer-matching/): Shopify B2B to Odoo customer matching fix using ID-first metafield matching, email fallback and an unmatched-order hold queue.
+- [Atlas Nutrition](https://taimoorproject.site/results/atlas-nutrition-shopify-odoo-quickbooks/): customer and order consistency from Shopify through Odoo into QuickBooks.
+- [Summit Outdoors](https://taimoorproject.site/results/summit-outdoors-react-admin-netsuite/): custom React admin with Shopify metafield editing across 50+ pages, connected to NetSuite.
+- [Neesh](https://taimoorproject.site/results/neesh/): multi-vendor B2B Shopify marketplace.
+
+Client names on case studies marked "name changed, NDA" are changed to protect client confidentiality.
+
+## Services
+- [Operations Audit](https://taimoorproject.site/services/operations-audit/)
+- [Inventory & Data Sync](https://taimoorproject.site/services/inventory-sync/)
+- [ERP & Integrations](https://taimoorproject.site/services/erp-integrations/)
+- [Subscription Operations](https://taimoorproject.site/services/subscription-automation/)
+- [Order & Fulfillment](https://taimoorproject.site/services/order-fulfillment-automation/)
+- [Custom Apps & API](https://taimoorproject.site/services/shopify-apps/)
+- [Operations Partner](https://taimoorproject.site/services/operations-partner/)
+
+## Contact
+- Book a call: https://taimoorproject.site/book/
+- Email: taimooralideveloper@gmail.com
+- LinkedIn: https://www.linkedin.com/in/taimoor-ali-8694a52ba/
+- Upwork: https://www.upwork.com/freelancers/~019281523908b93a20

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Custom Shopify Admin Dashboard Case Study: React and NetSuite</title>
+  <meta name="description" content="How a hardware retailer got a custom React admin with metafield editing across 50+ pages, connected to NetSuite, to manage Shopify product data beyond what the standard admin allows.">
+  <link rel="canonical" href="https://taimoorproject.site/results/summit-outdoors-react-admin-netsuite/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Custom Shopify Admin Dashboard Case Study: React and NetSuite">
+  <meta property="og:description" content="How a hardware retailer got a custom React admin with metafield editing across 50+ pages, connected to NetSuite, to manage Shopify product data beyond what the standard admin allows.">
+  <meta property="og:url" content="https://taimoorproject.site/results/summit-outdoors-react-admin-netsuite/">
+  <meta property="og:site_name" content="Taimoor Ali">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="https://taimoorproject.site/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Taimoor Ali, Shopify operations and automation">
+  <meta name="twitter:title" content="Custom Shopify Admin Dashboard Case Study: React and NetSuite">
+  <meta name="twitter:description" content="How a hardware retailer got a custom React admin with metafield editing across 50+ pages, connected to NetSuite, to manage Shopify product data beyond what the standard admin allows.">
+  <meta name="twitter:image" content="https://taimoorproject.site/assets/images/og-image.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <meta name="theme-color" content="#f7f7f7">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/styles.css?v=2">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Built a custom React admin with metafield editing across 50+ pages, connected to NetSuite.", "name": "Custom Shopify Admin Dashboard Case Study: React and NetSuite", "author": {"@type": "Person", "name": "Taimoor Ali", "url": "https://taimoorproject.site/about/", "image": "https://taimoorproject.site/assets/images/avatar.png", "sameAs": ["https://www.linkedin.com/in/taimoor-ali-8694a52ba/", "https://github.com/taimoorali-code", "https://www.upwork.com/freelancers/~019281523908b93a20", "https://ecomkix.com/"]}, "publisher": {"@type": "Person", "name": "Taimoor Ali", "url": "https://taimoorproject.site/"}, "datePublished": "2026-11-30", "dateModified": "2026-11-30", "url": "https://taimoorproject.site/results/summit-outdoors-react-admin-netsuite/", "mainEntityOfPage": "https://taimoorproject.site/results/summit-outdoors-react-admin-netsuite/", "description": "How a hardware retailer got a custom React admin with metafield editing across 50+ pages, connected to NetSuite, to manage Shopify product data beyond what the standard admin allows.", "keywords": "Custom Admin, React, NetSuite, React admin dashboard, Shopify Admin API, Shopify metafields, NetSuite integration, Backend data operations", "about": [{"@type": "Thing", "name": "Custom Admin"}, {"@type": "Thing", "name": "React"}, {"@type": "Thing", "name": "NetSuite"}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://taimoorproject.site/"}, {"@type": "ListItem", "position": 2, "name": "Results", "item": "https://taimoorproject.site/results/"}, {"@type": "ListItem", "position": 3, "name": "Summit Outdoors", "item": "https://taimoorproject.site/results/summit-outdoors-react-admin-netsuite/"}]}]</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="/"><span class="dot"></span>Taimoor Ali</a>
+    <nav class="nav-links" aria-label="Primary">
+      <div class="has-drop">
+        <button class="drop-toggle" aria-haspopup="true">Services
+          <svg class="chev" viewBox="0 0 12 8" fill="none"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.5"/></svg>
+        </button>
+        <div class="drop"><div class="drop-group-label">Start here</div><a href="/services/operations-audit/">Operations Audit<span>Start here: map the leaks</span></a><div class="drop-group-label">Builds</div><a href="/services/inventory-sync/">Inventory & Data Sync<span>One source of truth</span></a><a href="/services/erp-integrations/">ERP & Integrations<span>End manual data entry</span></a><a href="/services/subscription-automation/">Subscription Operations<span>Tame subscription chaos</span></a><a href="/services/order-fulfillment-automation/">Order & Fulfillment<span>Checkout to doorstep</span></a><a href="/services/shopify-apps/">Custom Apps & API<span>When no app fits</span></a><div class="drop-group-label">Ongoing</div><a href="/services/operations-partner/">Operations Partner<span>Ongoing, on retainer</span></a></div>
+      </div>
+      <a href="/results/">Results</a>
+      <a href="/about/">About</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn--primary" href="/book/">Book a Call</a>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu"><a href="/services/" >Services overview</a><div class="mlabel">Services</div><a href="/services/operations-audit/">Operations Audit</a><a href="/services/inventory-sync/">Inventory & Data Sync</a><a href="/services/erp-integrations/">ERP & Integrations</a><a href="/services/subscription-automation/">Subscription Operations</a><a href="/services/order-fulfillment-automation/">Order & Fulfillment</a><a href="/services/shopify-apps/">Custom Apps & API</a><a href="/services/operations-partner/">Operations Partner</a><div class="mlabel">More</div><a href="/results/">Results</a><a href="/about/">About</a><a class="btn btn--primary" href="/book/">Book a Call</a></div>
+</header>
+<main id="main"><section class="page-hero"><div class="wrap measure reveal">
+    <div class="breadcrumb"><a href="/">Home</a> / <a href="/results/">Results</a> / Summit Outdoors</div>
+    <p class="eyebrow">Summit Outdoors · Case study</p>
+    <h1 class="h1">Built a custom React admin with metafield editing across 50+ pages, connected to NetSuite.</h1>
+  </div></section><section class="section--tight"><div class="wrap reveal">
+    <div class="snapshot">
+      <div class="cell"><div class="ck">Client</div><div class="cv">Hardware retailer · Shopify + NetSuite (name changed, NDA)</div></div>
+      <div class="cell"><div class="ck">Result</div><div class="cv">Metafield create, edit and delete across 50+ pages</div></div>
+      <div class="cell"><div class="ck">Systems</div><div class="cv">React, Shopify APIs, NetSuite</div></div>
+      <div class="cell"><div class="ck">Role</div><div class="cv">Developer, admin &amp; integration</div></div>
+    </div>
+  </div></section><section class="section section--tight" style="padding-top:0"><div class="wrap colset">
+    <div class="prose reveal">
+      <h2>Context</h2><p>Summit Outdoors runs a technical product catalog on Shopify, where much of the product detail lives in metafields. Its back office runs on NetSuite.</p>
+      <h2>The problem</h2><p>The standard Shopify admin was not enough for the way the team manages product data. Working with metafields across a large set of pages was slow, and product information also had to line up with NetSuite.</p>
+      <h2>The operational bottleneck</h2><p>Product data management depended on tools that were never designed for this volume of structured fields, which made every update slower and easier to get wrong.</p>
+      <h2>Solution architecture</h2><p>I built custom functionality in a React admin dashboard, including create, read, update and delete for Shopify metafields across more than 50 pages, built in a consistent way so every page behaves the same.</p><p>I worked on the Shopify and NetSuite integration and the backend data operations behind the dashboard, so product data the team edits stays connected to the ERP.</p>
+      <h2>Technical challenge</h2><p>With 50+ pages the risk is drift: each page solving the same problem slightly differently. The CRUD layer was built once and reused, so behaviour stays consistent as pages are added.</p>
+      <h2>Results</h2>
+      <div class="case-result"><div class="ck">Outcome</div><p>The team got a custom admin with consistent metafield editing across 50+ pages and a backend connected to NetSuite, giving it product-data controls the standard Shopify admin does not provide.</p></div>
+      <h2>Business impact</h2><p>Product data is managed in one purpose-built interface instead of being worked around, which makes catalog updates more consistent and easier to scale.</p>
+    </div>
+    <aside class="reveal"><div class="sidecard">
+      <h4>Integrations involved</h4><div class="sys-item"><span style="color:var(--accent)">▸</span>React admin dashboard</div><div class="sys-item"><span style="color:var(--accent)">▸</span>Shopify Admin API</div><div class="sys-item"><span style="color:var(--accent)">▸</span>Shopify metafields</div><div class="sys-item"><span style="color:var(--accent)">▸</span>NetSuite integration</div><div class="sys-item"><span style="color:var(--accent)">▸</span>Backend data operations</div>
+      <a class="btn btn--primary" href="/book/">Book a Call <span class="arw">→</span></a>
+    </div></aside>
+  </div></section><section class="section section--surface"><div class="wrap measure reveal"><p class="eyebrow">Keep exploring</p><h2 class="h2" style="margin:.7rem 0 0">Facing a similar problem?</h2><div class="related"><a href="/services/shopify-apps/">Custom Apps &amp; API</a><a href="/services/erp-integrations/">ERP &amp; Integrations</a></div></div></section><section class="section section--dark">
+  <div class="wrap cta-band reveal">
+    <p class="eyebrow">Let's talk</p>
+    <h2 class="h2">Have a problem like Summit Outdoors's?</h2>
+    <p class="lead">Book a call. In one conversation we'll find where your back office is leaking time and money, and exactly what it takes to fix it.</p>
+    <a class="btn btn--ondark btn--lg" href="/book/">Book a Call <span class="arw">→</span></a>
+    <p class="cta-micro">30 minutes. No pitch, no hard sell. You'll leave with clarity either way.</p>
+  </div>
+</section>
+</main><footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/"><span class="dot"></span>Taimoor Ali</a>
+        <p>Shopify integration &amp; ecommerce automation specialist. I replace operational chaos with systems that run themselves.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Services</h5>
+        <a href="/services/operations-audit/">Operations Audit</a><a href="/services/inventory-sync/">Inventory & Data Sync</a><a href="/services/erp-integrations/">ERP & Integrations</a><a href="/services/subscription-automation/">Subscription Operations</a><a href="/services/order-fulfillment-automation/">Order & Fulfillment</a><a href="/services/shopify-apps/">Custom Apps & API</a><a href="/services/operations-partner/">Operations Partner</a>
+      </div>
+      <div class="foot-col">
+        <h5>Company</h5>
+        <a href="/results/">Results</a>
+        <a href="/about/">About</a>
+        <a href="/book/">Book a Call</a>
+        <a href="https://www.linkedin.com/in/taimoor-ali-8694a52ba/" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/taimoorali-code" rel="noopener">GitHub</a>
+        <a href="https://www.upwork.com/freelancers/~019281523908b93a20" rel="noopener">Upwork (5.0)</a>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>Working remotely with brands across the world.</span>
+      <span>© <span data-year></span> Taimoor Ali</span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/main.js" defer></script>
+</body>
+</html>

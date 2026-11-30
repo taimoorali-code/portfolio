@@ -57,13 +57,13 @@
   </div></section><section class="section--tight"><div class="wrap reveal">
     <div class="snapshot">
       <div class="cell"><div class="ck">Client</div><div class="cv">SaaS · multi-store Shopify brands</div></div>
-      <div class="cell"><div class="ck">Result</div><div class="cv">80% less manual inventory work</div></div>
+      <div class="cell"><div class="ck">Result</div><div class="cv">~80% less manual inventory work, ~23,000 SKUs</div></div>
       <div class="cell"><div class="ck">Systems</div><div class="cv">Shopify, Google Sheets, background jobs</div></div>
       <div class="cell"><div class="ck">Role</div><div class="cv">Lead architect &amp; developer (developed for a client)</div></div>
     </div>
   </div></section><section class="section section--tight" style="padding-top:0"><div class="wrap colset">
     <div class="prose reveal">
-      <h2>Context</h2><p>WhisperSheet is a SaaS product developed by Taimoor serving Shopify brands that run part of their operations out of Google Sheets and need those sheets and their stores to stay in perfect agreement.</p>
+      <h2>Context</h2><p>WhisperSheet is a SaaS product developed by Taimoor serving Shopify brands that run part of their operations out of Google Sheets and need those sheets and their stores to stay in perfect agreement. In production it handled inventory for roughly 23,000 SKUs.</p>
       <h2>The problem</h2><p>Brands managing inventory across multiple stores and spreadsheets faced constant drift: counts in Sheets and Shopify never matched, forcing late-night manual edits and risking oversells.</p>
       <h2>The operational bottleneck</h2><p>Inventory truth was split between Shopify and Google Sheets, with humans acting as the sync mechanism, slow, error-prone, and impossible to scale as store count grew.</p>
       <h2>Solution architecture</h2><p>A synchronization engine keeps Shopify and Google Sheets in lockstep: a defined source of truth, automated two-way updates, conflict handling, and error alerting, removing the human from the loop entirely.</p>
