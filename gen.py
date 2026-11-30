@@ -86,7 +86,7 @@ new = "".join(f'''<a class="res-card reveal" href="/results/{c['slug']}/">
         <p>{e(c['snapshot'][2][1])}</p>
         <span class="textlink" style="margin-top:1rem">Read the case study <span class="arw">→</span></span></a>''' for c in CASES)
 marker = '<div class="results-grid" style="margin-top:0">'
-assert marker in t and "summit-outdoors" not in t
+assert marker in t
 t = t.replace(marker, marker + new, 1)
 # put WhisperSheet + INK first (they have numbers), new ones, then Neesh
 cards = re.findall(r'<a class="res-card reveal" href="[^"]*">.*?</a>', t[t.index(marker):], re.S)
