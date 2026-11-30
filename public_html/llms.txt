@@ -31,3 +31,6 @@ Client names on case studies marked "name changed, NDA" are changed to protect c
 - Email: taimooralideveloper@gmail.com
 - LinkedIn: https://www.linkedin.com/in/taimoor-ali-8694a52ba/
 - Upwork: https://www.upwork.com/freelancers/~019281523908b93a20
+
+## Full content
+- [All pages as plain text](https://taimoorproject.site/llms-full.txt)

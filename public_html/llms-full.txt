@@ -1,0 +1,1233 @@
+# Taimoor Ali, Shopify Operations Engineer
+
+> Freelance Shopify operations and systems engineer based in Bahawalpur, Pakistan, working remotely with DTC and B2B ecommerce brands in the US, UK and Australia. Builds ERP and accounting integrations (NetSuite, Odoo, Cin7, QuickBooks), inventory sync, custom Shopify admin apps and backend automation (n8n, Supabase).
+
+Positioning: growing brands rarely break on marketing, they break on operations. Taimoor connects disconnected systems so orders, stock, customers and accounting stay correct without manual work.
+
+## Case studies
+- [WhisperSheet](https://taimoorproject.site/results/whispersheet/): Shopify and Google Sheets inventory sync SaaS developed for a client. About 80% less manual inventory work across roughly 23,000 SKUs.
+- [INK](https://taimoorproject.site/results/ink/): NFC verified delivery with a warehouse PWA connected to Shopify. About 90% fewer fulfillment disputes.
+- [Northlane Apparel](https://taimoorproject.site/results/northlane-apparel-shopify-cin7-inventory-sync/): fixed SKU-level inventory data drift between Shopify, Cin7 and Supabase, and automated buy planning.
+- [Meridian Supply Co.](https://taimoorproject.site/results/meridian-supply-shopify-netsuite-integration/): API-based Shopify and NetSuite integration for product and operational data.
+- [Velora Beauty](https://taimoorproject.site/results/velora-beauty-shopify-b2b-odoo-customer-matching/): Shopify B2B to Odoo customer matching fix using ID-first metafield matching, email fallback and an unmatched-order hold queue.
+- [Atlas Nutrition](https://taimoorproject.site/results/atlas-nutrition-shopify-quickbooks-tax-sync/): fixed Shopify to QuickBooks tax-code sync with custom integration logic, ending repeated manual tax reviews.
+- [Forma Living](https://taimoorproject.site/results/forma-living-epicor-shopify-catalog-integration/): Epicor to Shopify catalog import pilot with middleware mapping, vehicle fitment data and duplicate-safe updates.
+- [Summit Outdoors](https://taimoorproject.site/results/summit-outdoors-react-admin-netsuite/): custom React admin with Shopify metafield editing across 50+ pages, connected to NetSuite.
+- [Neesh](https://taimoorproject.site/results/neesh/): multi-vendor B2B Shopify marketplace.
+
+Client names on case studies marked "name changed, NDA" are changed to protect client confidentiality.
+
+## Services
+- [Operations Audit](https://taimoorproject.site/services/operations-audit/)
+- [Inventory & Data Sync](https://taimoorproject.site/services/inventory-sync/)
+- [ERP & Integrations](https://taimoorproject.site/services/erp-integrations/)
+- [Subscription Operations](https://taimoorproject.site/services/subscription-automation/)
+- [Order & Fulfillment](https://taimoorproject.site/services/order-fulfillment-automation/)
+- [Custom Apps & API](https://taimoorproject.site/services/shopify-apps/)
+- [Operations Partner](https://taimoorproject.site/services/operations-partner/)
+
+## Contact
+- Book a call: https://taimoorproject.site/book/
+- Email: taimooralideveloper@gmail.com
+- LinkedIn: https://www.linkedin.com/in/taimoor-ali-8694a52ba/
+- Upwork: https://www.upwork.com/freelancers/~019281523908b93a20
+
+# Full page content
+
+
+---
+Source: https://taimoorproject.site/about/
+
+Home / About
+
+About
+
+## I'm Taimoor Ali, a Shopify integration & ecommerce automation specialist.
+
+I help growing Shopify, Plus, DTC and subscription brands replace operational chaos with systems that run themselves.
+
+## What I actually do
+
+Most growing brands hit the same wall: the team becomes the glue holding operations together. Inventory drifts across channels. Orders get re-keyed between systems. Subscriptions run on workarounds. I build the integrations and automations that remove the human from that loop, so the back office runs on its own and the team scales output instead of headcount.
+
+## Why work with me instead of a developer or a consultant
+
+A Shopify developer builds what you spec, but won't tell you the architecture is the real problem. An operations consultant hands you a strategy, then hands the build to someone else, and projects die in that gap. I'm both: I diagnose the operational chaos and engineer the system that ends it. One person, one line of accountability, no handoff.
+
+## How I work
+
+Engagements usually start with an Operations Audit, a fixed-fee diagnosis that maps your systems and hands you a prioritized automation roadmap. From there, fixed-scope builds implement the roadmap, and an ongoing partnership keeps everything healthy as you grow. I price on the value of the problem solved, not the hours.
+
+## The work behind it
+
+Selected work includes WhisperSheet (an inventory-sync SaaS I developed that cut manual inventory work 80%), INK (a verified-delivery system that cut fulfillment disputes 90%), Neesh (a multi-vendor B2B marketplace), and Shopify Plus development and integrations for brands including Elie Saab, within my assigned scope. The throughline is the same: disconnected systems, made to run as one.
+
+## Quick facts
+
+Role: freelance Shopify operations engineer
+Based in: Bahawalpur, Pakistan, working remotely with brands in the US, UK and Australia
+Systems: Shopify, Shopify Plus and B2B, NetSuite, Odoo, Cin7, QuickBooks, Epicor, Supabase, n8n
+Builds: ERP and accounting integrations, inventory sync, custom admin apps, order and fulfillment automation
+Education: The Islamia University of Bahawalpur
+Rating: 5.0 on Upwork
+
+ See the results
+ Explore services
+ Book a call
+
+Taimoor AliShopify Operations & Automation
+
+## At a glance
+
+▸Shopify & Shopify Plus operations
+
+▸Inventory & data synchronization
+
+▸ERP & third-party integrations
+
+▸Subscription operations
+
+▸Order & fulfillment automation
+
+▸Custom Shopify apps & API
+ Book a Call →
+ 5.0 on Upwork →
+
+---
+Source: https://taimoorproject.site/services/
+
+Home / Services
+
+Services
+
+## Shopify Operations, Integration & Automation Services
+
+I help growing Shopify and DTC brands replace manual operations with systems that run themselves. Most engagements start with an audit, move into a fixed-scope build, and graduate into an ongoing partnership.
+
+ Start here
+
+## Operations Audit
+Start here: map the leaks.
+ Explore →
+ Build
+
+## Inventory & Data Sync
+One source of truth.
+ Explore →
+ Build
+
+## ERP & Integrations
+End manual data entry.
+ Explore →
+ Build
+
+## Subscription Operations
+Tame subscription chaos.
+ Explore →
+ Build
+
+## Order & Fulfillment
+Checkout to doorstep.
+ Explore →
+ Build
+
+## Custom Apps & API
+When no app fits.
+ Explore →
+ Ongoing · retainer
+
+## Operations Partner
+Ongoing, on retainer.
+ Explore →
+
+---
+Source: https://taimoorproject.site/services/erp-integrations/
+
+Home / Services / ERP & Integrations
+
+Build
+
+## Shopify ERP Integration That Ends Manual Data Entry
+
+If your team is re-keying orders, inventory, or customers between Shopify and your ERP or any other critical system you're paying for errors and lost hours every single day. I build the integrations that move that data automatically and reliably.
+
+Book a Call →
+
+## You need this if…
+
+Orders manually entered into the ERP.
+Inventory and fulfillment statuses out of sync.
+Customer or financial data duplicated by hand.
+Brittle one-off scripts that keep breaking.
+Tools that simply don't talk to each other.
+Growth blocked by back-office data entry.
+
+## What I build
+
+Robust, monitored integrations between Shopify and ERP, accounting, CRM, 3PL, and other third-party systems, moving orders, inventory, customers, and fulfillment data automatically, with error handling and reconciliation.
+
+## What's included
+
+Integration architecture
+Field mapping
+Sync direction & triggers
+Error handling & retries
+Reconciliation & logging
+Monitoring, alerts & documentation
+
+## How it works
+
+Audit the systems and data flows
+Map fields and directions
+Build the integration
+Test, including failure cases
+Deploy & monitor
+Document & hand over
+
+## Systems & integrations
+
+▸Shopify APIs & webhooks
+▸ERP (NetSuite, SAP, Dynamics)
+▸Accounting & CRM platforms
+▸Middleware / queues
+▸Customer-data synchronization
+▸Third-party APIs
+ Book a Call →
+ Proof: Velora Beauty, Shopify B2B and Odoo customer matching →
+
+Questions
+
+## Common questions
+
+## Which ERPs do you work with?
+Any ERP with an API: NetSuite, SAP, Microsoft Dynamics, and others are common.
+
+## What if a system has no API?
+File-based or middleware approaches can bridge it. We confirm the right path in the audit.
+
+## How do you handle failures?
+Retries, alerts, and reconciliation: nothing fails silently or disappears.
+
+## Custom or off-the-shelf?
+Off-the-shelf connectors when they fit, custom when they don't. The audit decides.
+
+Inventory SyncCustom Apps & APIOperations Audit
+
+---
+Source: https://taimoorproject.site/services/inventory-sync/
+
+Home / Services / Inventory & Data Sync
+
+Flagship build
+
+## Shopify Inventory Sync: One Source of Truth Across Every Channel
+
+When Shopify, your ERP, your 3PL, your spreadsheets, and your marketplaces all disagree about how much stock you have, someone pays for it: in oversells, stockouts, manual reconciliation, and lost trust. I build the sync systems that make every system agree, automatically.
+
+Book a Call →
+
+## You need this if…
+
+Inventory counts drift between channels.
+Oversells and stockouts you can't explain.
+Someone manually reconciles stock every day.
+New SKUs take forever to propagate.
+Multi-store or multi-warehouse counts never line up.
+Google Sheets is your accidental inventory database.
+
+## What I build
+
+Real-time or scheduled inventory and data synchronization across Shopify, ERP, 3PL/WMS, marketplaces, and Google Sheets, with conflict handling, error alerting, and a single authoritative source of truth.
+
+## What's included
+
+Sync architecture design
+Source-of-truth definition
+One-way or two-way sync logic
+Conflict resolution rules
+Error handling & alerting
+Monitoring + documentation & handover
+
+## How it works
+
+Audit your current inventory flows
+Design the sync architecture
+Build the sync engine
+Test against edge cases
+Deploy & monitor
+Document & hand over
+
+## Systems & integrations
+
+▸Shopify Admin & GraphQL APIs
+▸Webhooks
+▸ERP connectors
+▸3PL / WMS APIs
+▸Google Sheets API
+▸Marketplace channels
+▸Background job queues
+ Book a Call →
+ Proof: WhisperSheet, 80% less manual inventory work →
+
+Questions
+
+## Common questions
+
+## Real-time or scheduled?
+It depends on your volume and risk tolerance. We decide in the audit. Both are supported.
+
+## Which systems can you connect?
+Anything with an API: Shopify, ERPs, 3PLs, marketplaces, and Google Sheets are the common ones.
+
+## What happens on a conflict?
+Defined rules, never a silent overwrite. You decide which system wins, per data type.
+
+## Do you handle multi-store and multi-warehouse?
+Yes. Multi-store, multi-location, and multi-warehouse sync are core to this work.
+
+## Will it break when I scale?
+It's built for scale: queues, idempotency, retries, and monitoring keep it reliable as volume grows.
+
+ERP IntegrationsFulfillment AutomationOperations Audit
+
+---
+Source: https://taimoorproject.site/services/operations-audit/
+
+Home / Services / Operations Audit
+
+Start here
+
+## Shopify Operations Audit & Automation Roadmap
+
+Before you build anything, you need to know what's actually broken. The Operations Audit maps your entire ecommerce back office: Shopify, ERP, 3PL, subscriptions, spreadsheets, and every handoff between them, and hands you a prioritized roadmap of what to automate first, what it's worth, and what it takes.
+
+Book a Call →
+
+## You need this if…
+
+You're not sure where the manual work is costing you most.
+You keep adding apps and the chaos grows.
+Your headcount scales faster than your revenue.
+You want to automate but don't know the right sequence.
+You've been quoted for builds, but nobody diagnosed the problem first.
+
+## What I build
+
+A complete operational map of your stack, a ranked list of automation opportunities (impact × effort × ROI), a target architecture, and a phased implementation roadmap you can execute with me or anyone.
+
+## What's included
+
+Systems & data-flow audit
+Manual-work inventory
+Integration gap analysis
+Prioritized automation roadmap
+Target architecture diagram
+Written recommendations + a walkthrough call
+
+## How it works
+
+Intake & least-privilege access
+Systems mapping
+Opportunity analysis
+Roadmap delivery & walkthrough
+
+## Systems & integrations
+
+▸Shopify / Shopify Plus
+▸ERP (NetSuite, SAP, Dynamics)
+▸3PL / WMS
+▸Subscription platforms
+▸Google Sheets
+▸Marketplaces & sales channels
+▸Your existing app stack
+ Book a Call →
+ Proof: WhisperSheet →
+
+Questions
+
+## Common questions
+
+## What do I get at the end?
+A roadmap document, a target architecture, and a walkthrough call, a clear, prioritized plan you own.
+
+## Do I have to build with you afterwards?
+No. The roadmap is yours to execute with me or any team.
+
+## How long does it take?
+Typically one to two weeks, depending on the size of your stack.
+
+## What access do you need?
+Read-only, least-privilege access, fully documented, nothing more than required.
+
+## Is it worth it if I already know my problems?
+The audit usually surfaces the expensive problems you can't see, and sequences the fixes by ROI.
+
+Inventory SyncERP IntegrationsOperations Partner
+
+---
+Source: https://taimoorproject.site/services/operations-partner/
+
+Home / Services / Operations Partner
+
+Ongoing · retainer
+
+## Your Fractional Shopify Operations & Automation Partner
+
+Operations don't stop evolving once a build ships: new channels, new tools, new edge cases, and the constant need to keep integrations healthy. The Operations Partner retainer gives growing brands ongoing access to the person who knows their systems.
+
+Book a Call →
+
+## You need this if…
+
+Your integrations need ongoing care.
+You keep needing 'one more automation'.
+You want a technical partner who already knows your stack.
+You don't need a full-time hire, but you need more than one-off projects.
+You want someone accountable for keeping operations healthy.
+
+## What I build
+
+Ongoing automation development, integration monitoring and maintenance, priority builds, architecture advisory, and a known partner who understands your operation end to end.
+
+## What's included
+
+Monthly allocation
+Monitoring & alerts on existing systems
+New automation builds
+Integration upkeep
+Architecture & strategy calls
+Priority response
+
+## How it works
+
+Onboarding & systems handover
+Monthly cadence: priorities, builds, reviews
+Continuous monitoring
+
+## Systems & integrations
+
+▸The full stack already in place
+▸Plus whatever you add as you grow
+ Book a Call →
+ Proof: All case studies →
+
+Questions
+
+## Common questions
+
+## What's included each month?
+A defined allocation tiered to your needs: monitoring, builds, and advisory.
+
+## Is there a minimum term?
+Retainer terms are scoped after the first audit or build, so the monthly support matches the systems you actually need maintained.
+
+## Can I start here without an audit?
+It works best after an audit or an initial build, once your systems are mapped.
+
+## What's your response time?
+Priority over project clients, defined per plan.
+
+Operations AuditResultsAll services
+
+---
+Source: https://taimoorproject.site/services/order-fulfillment-automation/
+
+Home / Services / Order & Fulfillment
+
+Build
+
+## Shopify Order & Fulfillment Automation
+
+From checkout to doorstep, without anyone touching a spreadsheet. Every order your team processes by hand is a cost and a chance for error. I automate order routing, fulfillment workflows, 3PL and warehouse handoffs, and the exceptions that usually need a human.
+
+Book a Call →
+
+## You need this if…
+
+Orders manually sorted, tagged, or routed.
+Fulfillment handoffs done by hand.
+Exceptions and holds managed in spreadsheets.
+Multi-location or multi-3PL routing that's all manual.
+Disputes from delivery or fulfillment errors.
+
+## What I build
+
+Automated order routing and fulfillment workflows: tagging, splitting, routing by location, 3PL, or rules, warehouse and 3PL integration, exception handling, and delivery verification where needed.
+
+## What's included
+
+Workflow design
+Routing & tagging logic
+3PL / WMS integration
+Exception handling
+Notifications
+Monitoring & documentation
+
+## How it works
+
+Audit your order flows
+Design the routing rules
+Build the automations
+Test the exceptions
+Deploy & monitor
+
+## Systems & integrations
+
+▸Shopify Flow & Admin API
+▸Webhooks
+▸3PL / WMS APIs
+▸Shipping platforms
+▸Warehouse apps
+▸Custom rules engines
+ Book a Call →
+ Proof: INK, 90% fewer fulfillment disputes →
+
+Questions
+
+## Common questions
+
+## Multi-3PL or multi-location?
+Yes rules-based routing handles multiple warehouses and 3PLs.
+
+## Can you handle exceptions and holds?
+Yes defined exception flows, not silent failures.
+
+## Native Shopify Flow or custom?
+Both, depending on complexity. Simple rules use Flow; complex logic gets a custom build.
+
+## Can you add delivery verification?
+Yes see the INK case study for a verified-delivery system.
+
+Inventory SyncSubscription OperationsOperations Audit
+
+---
+Source: https://taimoorproject.site/services/shopify-apps/
+
+Home / Services / Custom Apps & API
+
+Build
+
+## Custom Shopify App & API Development
+
+When no app does what you need, I build the one that does. Sometimes the operational problem doesn't have an app, or the apps that exist create as much chaos as they solve. I design and build custom Shopify apps and API integrations engineered around your specific operation, owned by you, and built to scale.
+
+Book a Call →
+
+## You need this if…
+
+You're paying for five apps to do one job badly.
+An app almost does what you need, but not quite.
+You need logic no app supports.
+App sprawl is creating data and performance problems.
+You want to own the tool, not rent it.
+
+## What I build
+
+Custom Shopify apps (public or custom/private), embedded admin tools, API integrations, and internal operations tooling, designed around your workflow and engineered for reliability at scale.
+
+## What's included
+
+Requirements & architecture
+App / integration build
+Shopify admin embedding where relevant
+API integrations
+Testing & deployment
+Documentation & handover
+
+## How it works
+
+Scope and architect
+Build the app
+Test thoroughly
+Deploy
+Document & hand over
+
+## Systems & integrations
+
+▸Shopify App framework
+▸Admin & GraphQL APIs
+▸Webhooks & App Bridge
+▸OAuth
+▸Polaris (where embedded)
+▸Node.js backends, databases, queues
+ Book a Call →
+ Proof: Summit Outdoors, custom React admin across 50+ pages →
+
+Questions
+
+## Common questions
+
+## Public or custom app?
+Whichever fits: custom/private apps for internal operations, public where it makes sense.
+
+## Do I own it?
+Yes. The app and its code are yours.
+
+## Will it pass Shopify review?
+Public apps are built to Shopify's requirements.
+
+## Can you maintain it afterwards?
+Yes via the Operations Partner retainer.
+
+ERP IntegrationsInventory SyncOperations Partner
+
+---
+Source: https://taimoorproject.site/services/subscription-automation/
+
+Home / Services / Subscription Operations
+
+Build
+
+## Shopify Subscription Operations & Automation
+
+Subscriptions are where operational complexity hides: failed payments, swaps, skips, dunning, fulfillment timing, and data that has to stay perfect across systems. I automate the operations underneath your subscription program so it scales without a person babysitting every edge case.
+
+Book a Call →
+
+## You need this if…
+
+Manual handling of failed payments, swaps, and skips.
+Subscription data out of sync with fulfillment or ERP.
+Churn from billing friction nobody has time to fix.
+Custom subscription logic your app can't handle.
+Reporting cobbled together by hand.
+
+## What I build
+
+Automation around your subscription platform: billing edge-case handling, fulfillment orchestration, dunning and retry flows, data sync to ERP/3PL, and custom logic your subscription app doesn't support natively.
+
+## What's included
+
+Subscription operations audit
+Automation design
+Billing & fulfillment workflow build
+Data sync
+Custom logic / app extensions
+Monitoring & documentation
+
+## How it works
+
+Audit your subscription operations
+Design the automations
+Build the workflows
+Test the edge cases
+Deploy & monitor
+
+## Systems & integrations
+
+▸Recharge / Shopify subscription APIs
+▸Shopify Admin API & webhooks
+▸Payment gateways
+▸3PL / fulfillment
+▸ERP
+▸Notification systems
+ Book a Call →
+ Proof: WhisperSheet & automation builds →
+
+Questions
+
+## Common questions
+
+## Which subscription apps do you work with?
+Recharge and other Shopify subscription platforms via their APIs.
+
+## Can you extend logic the app can't do?
+Yes through custom integration or a custom app where needed.
+
+## Will this reduce churn?
+It removes the operational friction failed payments, delays that causes avoidable churn.
+
+## Does it sync to my ERP and 3PL?
+Yes, keeping subscription, fulfillment, and finance data aligned.
+
+Fulfillment AutomationERP IntegrationsOperations Partner
+
+---
+Source: https://taimoorproject.site/results/atlas-nutrition-shopify-quickbooks-tax-sync/
+
+Home / Results / Atlas Nutrition
+
+Atlas Nutrition · Case study
+
+## Fixed Shopify to QuickBooks tax sync and ended repeated manual tax reviews.
+
+How a Shopify merchant fixed tax-code sync between Shopify and QuickBooks with custom integration logic, removing the repeated manual tax reviews before the books could be trusted.
+
+Client
+Shopify merchant · Shopify + QuickBooks (name changed, NDA)
+
+Result
+Tax codes sync reliably, manual reviews removed
+
+Systems
+Shopify, QuickBooks, custom integration logic
+
+Role
+Integration developer
+
+## Context
+Atlas Nutrition sells on Shopify and keeps its accounts in QuickBooks. An existing integration moved transactions from the store into the accounting system.
+
+## The problem
+The integration was not handling tax information reliably. Tax codes arrived in QuickBooks wrong or inconsistent, so transactions had to be checked by hand before the accounting records could be trusted.
+
+## The operational bottleneck
+Every sync created review work. The team was verifying tax on transactions one by one and troubleshooting integration errors, and any record that slipped through risked a mismatch between the store and the books.
+
+## Solution architecture
+I investigated the existing Shopify to QuickBooks integration to find where tax information was being lost or mismapped on its way into QuickBooks.
+I then built custom integration logic that maps Shopify tax data to the correct QuickBooks tax codes, so transactions arrive in accounting already right instead of being corrected afterwards.
+
+## Technical challenge
+Tax is where store data and accounting rules meet, and the two rarely describe it the same way. The fix depended on mapping Shopify's tax lines to the exact QuickBooks tax codes the accountant expects.
+
+## Results
+
+Outcome
+Tax codes now carry over from Shopify to QuickBooks reliably, and the repeated manual review of transactions before trusting the books is no longer needed.
+
+## Business impact
+Less accounting overhead, fewer discrepancies between the store and the books, and far less time spent troubleshooting the integration.
+
+## Common questions
+
+## Why are tax codes wrong when Shopify syncs to QuickBooks?
+Many integrations pass tax amounts without the exact QuickBooks tax code the books expect, so each transaction has to be checked. Mapping Shopify tax data to the correct QuickBooks tax codes in custom integration logic fixes it at the source.
+
+## Who is this kind of fix for?
+Shopify merchants who review transactions by hand because tax information arrives inconsistent in QuickBooks, or who spend time troubleshooting their Shopify to QuickBooks sync.
+
+## Integrations involved
+▸Shopify orders & tax data
+▸QuickBooks
+▸Tax-code mapping
+▸Custom integration logic
+ Book a Call →
+
+Keep exploring
+
+## Facing a similar problem?
+ERP & IntegrationsOperations AuditVelora Beauty case studyNorthlane Apparel case study
+
+---
+Source: https://taimoorproject.site/results/forma-living-epicor-shopify-catalog-integration/
+
+Home / Results / Forma Living
+
+Forma Living · Case study
+
+## Built a repeatable Epicor to Shopify catalog import, proven in a pilot.
+
+How a parts retailer piloted an Epicor to Shopify catalog import: API authentication, product and fitment data, manufacturer mapping and duplicate-safe updates through a middleware layer.
+
+Client
+Vehicle parts retailer · Epicor + Shopify (name changed, NDA)
+
+Result
+Repeatable catalog import path, proven on one product line
+
+Systems
+Epicor API, middleware database, Shopify API
+
+Role
+Integration engineer
+
+## Context
+Forma Living's product data lives in Epicor. The business wanted that catalog in Shopify without building every product by hand, and started with a focused pilot before committing to the full catalog.
+
+## The problem
+Parts catalogs are large and detailed: part numbers, manufacturers, images and vehicle fitment for every item. Rebuilding that by hand in Shopify is slow, error-prone and impossible to keep current.
+
+## The operational bottleneck
+There was no path from Epicor into Shopify. Epicor's product structure does not match Shopify's, so the data could not simply be exported and uploaded.
+
+## Solution architecture
+I built a custom integration application that authenticates with the Epicor API and retrieves catalog data by category and manufacturer, so a product line can be selected and imported on its own.
+Product data passes through a middleware database, where titles, descriptions, part numbers, manufacturer information, images and vehicle fitment data are mapped to Shopify's structure before anything is created in the store.
+Imports are duplicate-safe: a product that already exists is updated, not created again. Missing or incorrect mappings are flagged so they can be fixed before they reach the storefront.
+The pilot was scoped to one manufacturer's product line and a small set of test products, to prove the full path from Epicor to Shopify end to end before scaling.
+
+## Technical challenge
+Vehicle fitment was the hardest field: it is structured data, not a line of text, and it decides whether a customer buys the right part. Mapping it cleanly into Shopify was the core of the pilot.
+
+## Results
+
+Outcome
+The pilot proved a repeatable Epicor to Shopify import: products from a selected manufacturer arrive in Shopify with part numbers, descriptions, images and fitment data, without duplicates.
+
+## Business impact
+The business now has a tested import path that can grow from one product line to the full catalog, instead of building parts listings by hand.
+
+## Common questions
+
+## Can Epicor product data be imported into Shopify?
+Yes. Through the Epicor API, catalog data such as part numbers, descriptions, manufacturer information, images and vehicle fitment can be mapped into Shopify through a middleware layer.
+
+## Why start an Epicor to Shopify integration with a pilot?
+A pilot proves the full path on one product line, including fitment mapping and duplicate-safe updates, before committing to the whole catalog.
+
+## Integrations involved
+▸Epicor API (authentication & catalog)
+▸Custom integration application
+▸Middleware database
+▸Shopify Admin API
+▸Fitment & manufacturer mapping
+▸Duplicate-safe product updates
+ Book a Call →
+
+Keep exploring
+
+## Facing a similar problem?
+ERP & IntegrationsInventory & Data SyncMeridian Supply Co. case studyNorthlane Apparel case study
+
+---
+Source: https://taimoorproject.site/results/ink/
+
+Home / Results / INK
+
+INK · Case study
+
+## Eliminated fake deliveries and cut fulfillment disputes 90%.
+
+INK is an NFC verified-delivery system with a warehouse PWA connected to Shopify. It cut fulfillment disputes by about 90%.
+
+Client
+SaaS · Shopify app
+
+Result
+~90% fewer fulfillment disputes
+
+Systems
+Shopify app, NFC verification, warehouse app
+
+Role
+Development & implementation lead
+
+## Context
+INK is a verified-delivery system for Shopify brands, confirming real package handoffs and keeping inventory airtight from pack to doorstep.
+
+## The problem
+Brands faced disputed and fraudulent 'non-deliveries' that cost money and eroded trust, with no reliable proof of handoff.
+
+## The operational bottleneck
+There was no verifiable link between a shipped package and a confirmed real-world delivery, and inventory accuracy degraded between warehouse and doorstep.
+
+## Solution architecture
+NFC-tagged packages confirm genuine handoffs, while a custom warehouse Progressive Web App (PWA), connected to Shopify, keeps inventory accurate from pack to delivery, closing the gap between digital records and physical reality.
+
+## Results
+
+Outcome
+~90% reduction in fulfillment disputes, near-elimination of fake-delivery claims, and tighter inventory accuracy.
+
+## Business impact
+Recovered revenue lost to disputes, protected brand trust, and gave operations verifiable delivery data.
+
+## Common questions
+
+## How does NFC delivery verification work with Shopify?
+Each delivery carries an NFC tag. When the customer taps it, a signed delivery record is created and linked to the Shopify order, which can be submitted as evidence if a chargeback or non-delivery claim comes in.
+
+## Integrations involved
+▸Shopify app framework & APIs
+▸NFC tag verification
+▸Warehouse PWA (Progressive Web App)
+▸Webhooks
+ Book a Call →
+
+Keep exploring
+
+## Facing a similar problem?
+Order & FulfillmentCustom Apps & APIWhisperSheet case studyNorthlane Apparel case study
+
+---
+Source: https://taimoorproject.site/results/meridian-supply-shopify-netsuite-integration/
+
+Home / Results / Meridian Supply Co.
+
+Meridian Supply Co. · Case study
+
+## Connected Shopify and NetSuite so product data stops living in two places.
+
+How a Shopify business connected its store to NetSuite through API-based sync workflows, so product and operational data no longer has to be kept in two places by hand.
+
+Client
+Ecommerce business on NetSuite (name changed, NDA)
+
+Result
+Store and ERP records kept consistent
+
+Systems
+Shopify, NetSuite, REST APIs
+
+Role
+Integration developer
+
+## Context
+Meridian Supply Co. sells through Shopify and runs its back office on NetSuite. Product and operational data had to exist in both systems, and the two were not working together.
+
+## The problem
+With the store and the ERP disconnected, records were maintained separately. Changes made in one system had to be repeated in the other, and the two drifted out of step.
+
+## The operational bottleneck
+There was no reliable data path between Shopify and NetSuite. Every disconnected workflow depended on someone remembering to update the second system.
+
+## Solution architecture
+I built API-based sync workflows between Shopify and NetSuite, with clear field mapping so each record in the store corresponds to the right record in the ERP.
+Backend sync jobs move product and operational data between the two systems, so a change made in one place reaches the other without being typed in twice.
+
+## Technical challenge
+ERP data models rarely match Shopify's one to one. Most of the work was in the mapping: deciding which system owns each field and keeping records consistent when both sides can change.
+
+## Results
+
+Outcome
+Shopify and NetSuite now share product and operational data through the integration instead of manual updates, and records stay consistent across both systems.
+
+## Business impact
+The team works from one connected setup instead of two separate systems, which removes duplicate data entry and the mismatches that come with it.
+
+## Common questions
+
+## How do you connect Shopify to NetSuite?
+Through the Shopify Admin API and the NetSuite REST API, with a field mapping that decides which system owns each piece of data, and backend sync workflows that move changes between the two.
+
+## Should Shopify or NetSuite be the source of truth?
+It depends on the data type. Usually the ERP owns products, pricing and stock, and Shopify owns orders. Deciding this per field before building is what keeps records consistent.
+
+## Integrations involved
+▸Shopify Admin API
+▸NetSuite REST API
+▸Product & record mapping
+▸Backend sync workflows
+ Book a Call →
+
+Keep exploring
+
+## Facing a similar problem?
+ERP & IntegrationsCustom Apps & APISummit Outdoors case studyForma Living case study
+
+---
+Source: https://taimoorproject.site/results/neesh/
+
+Home / Results / Neesh
+
+Neesh · Case study
+
+## Turning a print magazine into a B2B Shopify marketplace.
+
+Client
+B2B marketplace
+
+Result
+Launched multi-vendor marketplace
+
+Systems
+Shopify API, multi-vendor logic, Node.js
+
+Role
+Lead developer, end to end
+
+## Context
+Neesh transformed from a print publication into a digital B2B marketplace connecting publishers, retailers, and inventory under one storefront.
+
+## The problem
+A traditional publisher needed to become a multi-sided marketplace, connecting many vendors, retailers, and inventory sources in one Shopify-based platform.
+
+## The operational bottleneck
+There was no system to manage multi-vendor catalogs, inventory, and order routing across publishers and retailers at once.
+
+## Solution architecture
+A custom Shopify integration with multi-vendor logic links publishers, retailers, and inventory under a single storefront, with the order and inventory routing to support it.
+
+## Results
+
+Outcome
+A functioning B2B marketplace serving multiple vendors and retailers.
+
+## Business impact
+Opened a new digital revenue model for a legacy publisher and created a scalable multi-vendor platform.
+
+## Integrations involved
+▸Shopify API
+▸Custom multi-vendor logic
+▸Node.js backend
+▸Inventory / order routing
+ Book a Call →
+
+Keep exploring
+
+## Facing a similar problem?
+ERP & IntegrationsCustom Apps & API
+
+---
+Source: https://taimoorproject.site/results/northlane-apparel-shopify-cin7-inventory-sync/
+
+Home / Results / Northlane Apparel
+
+Northlane Apparel · Case study
+
+## Fixed inventory data drift between Shopify, Cin7 and the buy plan.
+
+How an activewear brand fixed inventory data drift between Shopify, Cin7 and its Supabase reporting layer, so stock levels and buy planning run on numbers the team can trust.
+
+Client
+Activewear brand · Shopify + Cin7 (name changed, NDA)
+
+Result
+One reliable stock dataset for buying decisions
+
+Systems
+Shopify, Cin7, Supabase, Vercel
+
+Role
+Integration engineer
+
+## Context
+Northlane Apparel is an activewear brand selling on Shopify, with Cin7 as its inventory system. Stock data was copied from Cin7 into a Supabase database, which fed the team's reporting and its buy plan: the list of what to reorder, and how much.
+
+## The problem
+The stock numbers in Supabase had drifted away from Cin7. Some SKUs showed the wrong quantity, so inventory reports could not be trusted, and the buy plan built on top of them risked reordering the wrong products or missing the ones that were running out. The team was checking numbers by hand before acting on them.
+
+## The operational bottleneck
+Nobody could say where the drift came from. Cin7, Shopify and Supabase each held a version of stock, and a mismatch at SKU level in the sync quietly fed wrong data into every report and purchasing decision downstream.
+
+## Solution architecture
+I traced the Cin7 to Supabase pipeline SKU by SKU to find where records stopped matching, then corrected the mapping so every product variant in Shopify, Cin7 and Supabase points to the same item.
+I reworked the inventory data flow between Shopify, Cin7 and Supabase through their APIs, with the sync logic running as serverless functions on Vercel.
+On top of the cleaned data I built automated buy-planning workflows, so reorder suggestions come from the same stock numbers the rest of the business sees.
+
+## Technical challenge
+The hardest part was SKU-level mapping. A variant that is named or coded slightly differently in one system looks like a different product to a sync, so the fix started with a clean, shared SKU map before any automation was trusted.
+
+## Results
+
+Outcome
+The data drift was identified and corrected at SKU level, inventory figures across Shopify, Cin7 and Supabase line up again, and buy planning now runs automatically on that data.
+
+## Business impact
+The team can read stock levels and act on the buy plan without first checking every number by hand, which makes purchasing decisions faster and safer.
+
+## Common questions
+
+## Why do Cin7 and Shopify inventory numbers stop matching?
+Usually because of SKU-level mapping. A variant coded slightly differently in one system looks like a different product to the sync, so it is skipped or duplicated without an error. A shared SKU map plus a regular reconciliation of counts in both systems fixes it.
+
+## Can buy planning be automated from Cin7 data?
+Yes, once the stock data is reliable. In this project the buy plan reads from the same reconciled data in Supabase, so reorder suggestions match the stock the rest of the business sees.
+
+## Integrations involved
+▸Shopify Admin API
+▸Cin7 API
+▸Supabase (Postgres)
+▸Vercel serverless functions
+▸SKU-level mapping & reconciliation
+▸Automated buy-planning workflow
+ Book a Call →
+
+Keep exploring
+
+## Facing a similar problem?
+Inventory & Data SyncERP & IntegrationsWhisperSheet case studyMeridian Supply Co. case study
+
+---
+Source: https://taimoorproject.site/results/summit-outdoors-react-admin-netsuite/
+
+Home / Results / Summit Outdoors
+
+Summit Outdoors · Case study
+
+## Built a custom React admin with metafield editing across 50+ pages, connected to NetSuite.
+
+How a hardware retailer got a custom React admin with metafield editing across 50+ pages, connected to NetSuite, to manage Shopify product data beyond what the standard admin allows.
+
+Client
+Hardware retailer · Shopify + NetSuite (name changed, NDA)
+
+Result
+Metafield create, edit and delete across 50+ pages
+
+Systems
+React, Shopify APIs, NetSuite
+
+Role
+Developer, admin & integration
+
+## Context
+Summit Outdoors runs a technical product catalog on Shopify, where much of the product detail lives in metafields. Its back office runs on NetSuite.
+
+## The problem
+The standard Shopify admin was not enough for the way the team manages product data. Working with metafields across a large set of pages was slow, and product information also had to line up with NetSuite.
+
+## The operational bottleneck
+Product data management depended on tools that were never designed for this volume of structured fields, which made every update slower and easier to get wrong.
+
+## Solution architecture
+I built custom functionality in a React admin dashboard, including create, read, update and delete for Shopify metafields across more than 50 pages, built in a consistent way so every page behaves the same.
+I worked on the Shopify and NetSuite integration and the backend data operations behind the dashboard, so product data the team edits stays connected to the ERP.
+
+## Technical challenge
+With 50+ pages the risk is drift: each page solving the same problem slightly differently. The CRUD layer was built once and reused, so behaviour stays consistent as pages are added.
+
+## Results
+
+Outcome
+The team got a custom admin with consistent metafield editing across 50+ pages and a backend connected to NetSuite, giving it product-data controls the standard Shopify admin does not provide.
+
+## Business impact
+Product data is managed in one purpose-built interface instead of being worked around, which makes catalog updates more consistent and easier to scale.
+
+## Common questions
+
+## When does a Shopify store need a custom admin?
+When the team manages a lot of structured product data, such as metafields, that the standard Shopify admin makes slow or error-prone to edit.
+
+## Can a custom Shopify admin work with NetSuite?
+Yes. In this project the React admin's backend works with Shopify product and metafield data and the NetSuite integration.
+
+## Integrations involved
+▸React admin dashboard
+▸Shopify Admin API
+▸Shopify metafields
+▸NetSuite integration
+▸Backend data operations
+ Book a Call →
+
+Keep exploring
+
+## Facing a similar problem?
+Custom Apps & APIERP & IntegrationsMeridian Supply Co. case studyVelora Beauty case study
+
+---
+Source: https://taimoorproject.site/results/velora-beauty-shopify-b2b-odoo-customer-matching/
+
+Home / Results / Velora Beauty
+
+Velora Beauty · Case study
+
+## Fixed wrong customer and order matching between Shopify B2B and Odoo.
+
+How a B2B Shopify business fixed wrong customer and order matching in its Shopify to Odoo connector, using ID-first matching, an email fallback and a hold queue for unmatched orders.
+
+Client
+B2B wholesale supplier · Shopify B2B + Odoo (name changed, NDA)
+
+Result
+Orders reach the right Odoo customer, or wait for review
+
+Systems
+Shopify B2B, Odoo, Webkul connector, metafields
+
+Role
+Integration engineer
+
+## Context
+Velora Beauty sells to trade customers through Shopify B2B, with Odoo as its ERP and QuickBooks further down the line for accounting. A Webkul connector moved customers and orders from Shopify into Odoo.
+
+## The problem
+The connector was attaching orders to the wrong customers and creating duplicate customer records in Odoo. Because Odoo feeds accounting, every wrong match carried on into the books, where it was much harder to find and fix.
+
+## The operational bottleneck
+The connector matched customers mainly by email. In B2B that breaks quickly: several buyers share one company account, people change addresses, and one person can order for more than one business. A single unreliable match key was deciding which account every order belonged to.
+
+## Solution architecture
+I investigated the Webkul Shopify to Odoo connector and replaced email-first matching with ID-first matching. Each Shopify customer now carries the Odoo customer ID in a metafield, and that ID is the first thing the integration checks.
+Email is only used as a fallback when no ID is present. If neither gives a confident match, the order goes into an unmatched-order hold queue for a person to review, instead of being attached to a best guess.
+I mapped Shopify SKUs to Odoo Internal References, so order lines also land on the correct products in the ERP.
+
+## Technical challenge
+The key decision was refusing to guess. An integration that always picks a customer feels convenient, but in B2B a wrong guess is worse than a pause, so the hold queue is a deliberate part of the design.
+
+## Results
+
+Outcome
+Orders now link to the right customer in Odoo through a stored ID, duplicate customer creation from bad matches stopped, and any order that cannot be matched confidently is held for review instead of being posted to the wrong account.
+
+## Business impact
+Clean customer and order data in Odoo means accounting downstream starts from correct records, and the team reviews a short exception queue instead of hunting for mis-posted orders after the fact.
+
+## Common questions
+
+## Why does a Shopify to Odoo connector attach orders to the wrong customer?
+Many connectors match customers by email. In B2B, several buyers share one company account and emails change, so email alone is unreliable. Storing the Odoo customer ID on the Shopify customer and matching on that first fixes it.
+
+## What happens to B2B orders that cannot be matched to a customer?
+They go into a hold queue for a person to review instead of being attached to a best guess, so wrong customer data never reaches the ERP or accounting.
+
+## How are Shopify SKUs linked to Odoo products?
+Each Shopify SKU is mapped to the product's Internal Reference in Odoo, so order lines land on the correct product in the ERP.
+
+## Integrations involved
+▸Shopify B2B (companies & customers)
+▸Shopify customer metafields
+▸Odoo ERP
+▸Webkul Shopify-Odoo connector
+▸SKU to Odoo Internal Reference mapping
+▸Unmatched-order hold queue
+ Book a Call →
+
+Keep exploring
+
+## Facing a similar problem?
+ERP & IntegrationsOrder & FulfillmentAtlas Nutrition case studyMeridian Supply Co. case study
+
+---
+Source: https://taimoorproject.site/results/whispersheet/
+
+Home / Results / WhisperSheet
+
+WhisperSheet · Case study
+
+## Cut manual inventory work 80% for multi-store brands.
+
+WhisperSheet is a Shopify and Google Sheets inventory sync SaaS that Taimoor developed for a client. It cut manual inventory work by about 80% across roughly 23,000 SKUs.
+
+Client
+SaaS · multi-store Shopify brands
+
+Result
+~80% less manual inventory work, ~23,000 SKUs
+
+Systems
+Shopify, Google Sheets, background jobs
+
+Role
+Lead architect & developer (developed for a client)
+
+## Context
+WhisperSheet is a SaaS product developed by Taimoor serving Shopify brands that run part of their operations out of Google Sheets and need those sheets and their stores to stay in perfect agreement. In production it handled inventory for roughly 23,000 SKUs.
+
+## The problem
+Brands managing inventory across multiple stores and spreadsheets faced constant drift: counts in Sheets and Shopify never matched, forcing late-night manual edits and risking oversells.
+
+## The operational bottleneck
+Inventory truth was split between Shopify and Google Sheets, with humans acting as the sync mechanism, slow, error-prone, and impossible to scale as store count grew.
+
+## Solution architecture
+A synchronization engine keeps Shopify and Google Sheets in lockstep: a defined source of truth, automated two-way updates, conflict handling, and error alerting, removing the human from the loop entirely.
+
+## Results
+
+Outcome
+~80% reduction in manual inventory work, the end of midnight spreadsheet reconciliation, and reliable, scalable sync across multiple stores.
+
+## Business impact
+Teams reclaimed 20+ hours a week, reduced oversell risk, and gained an inventory system that scales with store count instead of headcount.
+
+## Common questions
+
+## Can Google Sheets and Shopify inventory stay in sync automatically?
+Yes. A sync engine with a defined source of truth, two-way updates and conflict handling keeps them aligned without manual edits. WhisperSheet did this across roughly 23,000 SKUs.
+
+## Integrations involved
+▸Shopify Admin / GraphQL API
+▸Webhooks
+▸Google Sheets API
+▸Background job queue
+▸Monitoring & alerting
+ Book a Call →
+
+Keep exploring
+
+## Facing a similar problem?
+Inventory & Data SyncCustom Apps & APINorthlane Apparel case studyINK case study
