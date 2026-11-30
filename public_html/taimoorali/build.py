@@ -155,7 +155,7 @@ def footer():
         <a href="/results/">Results</a>
         <a href="/about/">About</a>
         <a href="/book/">Book a Call</a>
-        <a href="https://www.linkedin.com/in/taimoor-ali-8694a52ba/" rel="noopener">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/taimoorali-shopify/" rel="noopener">LinkedIn</a>
         <a href="https://github.com/taimoorali-code" rel="noopener">GitHub</a>
         <a href="https://www.upwork.com/freelancers/~019281523908b93a20" rel="noopener">Upwork (5.0)</a>
       </div>
@@ -211,7 +211,7 @@ def homepage():
         "url": SITE + "/", "areaServed": ["US", "GB", "CA", "AU"],
         "founder": {"@type": "Person", "name": "Taimoor Ali",
                     "jobTitle": "Shopify Integration & Ecommerce Automation Specialist",
-                    "sameAs": ["https://www.linkedin.com/in/taimoor-ali-8694a52ba/",
+                    "sameAs": ["https://www.linkedin.com/in/taimoorali-shopify/",
                                "https://github.com/taimoorali-code",
                                "https://www.upwork.com/freelancers/~019281523908b93a20"]}
     }
@@ -681,7 +681,7 @@ def about():
     schema = {"@context":"https://schema.org","@type":"Person","name":"Taimoor Ali",
               "jobTitle":"Shopify Integration & Ecommerce Automation Specialist",
               "url":SITE+"/about/","description":"Shopify integration and ecommerce automation specialist who helps growing brands replace operational chaos with systems that run themselves.",
-              "sameAs":["https://www.linkedin.com/in/taimoor-ali-8694a52ba/","https://github.com/taimoorali-code","https://www.upwork.com/freelancers/~019281523908b93a20"]}
+              "sameAs":["https://www.linkedin.com/in/taimoorali-shopify/","https://github.com/taimoorali-code","https://www.upwork.com/freelancers/~019281523908b93a20"]}
     out = head("About Taimoor Ali — Shopify Integration & Automation Specialist",
                "Taimoor Ali is a Shopify integration and ecommerce automation specialist who helps growing brands replace operational chaos with systems that run themselves.",
                "/about/", schema)

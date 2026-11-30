@@ -5,7 +5,7 @@ TODAY = "2026-11-30"
 e = lambda s: html.escape(s, quote=False)
 PID = SITE + "/#person"
 BID = SITE + "/#business"
-SAME = ["https://www.linkedin.com/in/taimoor-ali-8694a52ba/", "https://github.com/taimoorali-code",
+SAME = ["https://www.linkedin.com/in/taimoorali-shopify/", "https://github.com/taimoorali-code",
         "https://www.upwork.com/freelancers/~019281523908b93a20", "https://ecomkix.com/"]
 PERSON = {"@type": "Person", "@id": PID, "name": "Taimoor Ali", "url": SITE + "/about/",
           "image": SITE + "/assets/images/avatar.png", "jobTitle": "Shopify Operations Engineer",
