@@ -1,6 +1,6 @@
 # Taimoor Ali, Shopify Operations Engineer
 
-> Freelance Shopify operations and systems engineer based in Bahawalpur, Pakistan, working remotely with DTC and B2B ecommerce brands in the US, UK and Australia. Builds ERP and accounting integrations (NetSuite, Odoo, Cin7, QuickBooks), inventory sync, custom Shopify admin apps and backend automation (n8n, Supabase).
+> Freelance Shopify operations and systems engineer based in Bahawalpur, Pakistan, working remotely with DTC and B2B ecommerce brands worldwide. Builds ERP and accounting integrations (NetSuite, Odoo, Cin7, QuickBooks), inventory sync, custom Shopify admin apps and backend automation (n8n, Supabase).
 
 Positioning: growing brands rarely break on marketing, they break on operations. Taimoor connects disconnected systems so orders, stock, customers and accounting stay correct without manual work.
 
@@ -65,7 +65,7 @@ Selected work includes WhisperSheet (an inventory-sync SaaS I developed that cut
 ## Quick facts
 
 Role: freelance Shopify operations engineer
-Based in: Bahawalpur, Pakistan, working remotely with brands in the US, UK and Australia
+Based in: Bahawalpur, Pakistan, working remotely with brands worldwide
 Systems: Shopify, Shopify Plus and B2B, NetSuite, Odoo, Cin7, QuickBooks, Epicor, Supabase, n8n
 Builds: ERP and accounting integrations, inventory sync, custom admin apps, order and fulfillment automation
 Education: The Islamia University of Bahawalpur
