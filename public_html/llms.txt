@@ -18,13 +18,13 @@ Positioning: growing brands rarely break on marketing, they break on operations.
 Client names on case studies marked "name changed, NDA" are changed to protect client confidentiality.
 
 ## Services
-- [Operations Audit](https://taimoorproject.site/services/operations-audit/)
-- [Inventory & Data Sync](https://taimoorproject.site/services/inventory-sync/)
-- [ERP & Integrations](https://taimoorproject.site/services/erp-integrations/)
-- [Subscription Operations](https://taimoorproject.site/services/subscription-automation/)
-- [Order & Fulfillment](https://taimoorproject.site/services/order-fulfillment-automation/)
-- [Custom Apps & API](https://taimoorproject.site/services/shopify-apps/)
-- [Operations Partner](https://taimoorproject.site/services/operations-partner/)
+- [Operations Audit](https://taimoorproject.site/services/operations-audit/): From $249
+- [Inventory & Data Sync](https://taimoorproject.site/services/inventory-sync/): From $2,000
+- [ERP & Integrations](https://taimoorproject.site/services/erp-integrations/): From $2,500
+- [Subscription Operations](https://taimoorproject.site/services/subscription-automation/): From $1,500
+- [Order & Fulfillment](https://taimoorproject.site/services/order-fulfillment-automation/): From $1,500
+- [Custom Apps & API](https://taimoorproject.site/services/shopify-apps/): From $2,500
+- [Operations Partner](https://taimoorproject.site/services/operations-partner/): From $2,000 / month
 
 ## Contact
 - Book a call: https://taimoorproject.site/book/

@@ -18,13 +18,13 @@ Positioning: growing brands rarely break on marketing, they break on operations.
 Client names on case studies marked "name changed, NDA" are changed to protect client confidentiality.
 
 ## Services
-- [Operations Audit](https://taimoorproject.site/services/operations-audit/)
-- [Inventory & Data Sync](https://taimoorproject.site/services/inventory-sync/)
-- [ERP & Integrations](https://taimoorproject.site/services/erp-integrations/)
-- [Subscription Operations](https://taimoorproject.site/services/subscription-automation/)
-- [Order & Fulfillment](https://taimoorproject.site/services/order-fulfillment-automation/)
-- [Custom Apps & API](https://taimoorproject.site/services/shopify-apps/)
-- [Operations Partner](https://taimoorproject.site/services/operations-partner/)
+- [Operations Audit](https://taimoorproject.site/services/operations-audit/): From $249
+- [Inventory & Data Sync](https://taimoorproject.site/services/inventory-sync/): From $2,000
+- [ERP & Integrations](https://taimoorproject.site/services/erp-integrations/): From $2,500
+- [Subscription Operations](https://taimoorproject.site/services/subscription-automation/): From $1,500
+- [Order & Fulfillment](https://taimoorproject.site/services/order-fulfillment-automation/): From $1,500
+- [Custom Apps & API](https://taimoorproject.site/services/shopify-apps/): From $2,500
+- [Operations Partner](https://taimoorproject.site/services/operations-partner/): From $2,000 / month
 
 ## Contact
 - Book a call: https://taimoorproject.site/book/
@@ -108,36 +108,43 @@ I help growing Shopify and DTC brands replace manual operations with systems tha
 
 ## Operations Audit
 Start here: map the leaks.
+From $249
  Explore →
  Build
 
 ## Inventory & Data Sync
 One source of truth.
+From $2,000
  Explore →
  Build
 
 ## ERP & Integrations
 End manual data entry.
+From $2,500
  Explore →
  Build
 
 ## Subscription Operations
 Tame subscription chaos.
+From $1,500
  Explore →
  Build
 
 ## Order & Fulfillment
 Checkout to doorstep.
+From $1,500
  Explore →
  Build
 
 ## Custom Apps & API
 When no app fits.
+From $2,500
  Explore →
  Ongoing · retainer
 
 ## Operations Partner
 Ongoing, on retainer.
+From $2,000 / month
  Explore →
 
 ---
@@ -198,6 +205,9 @@ Document & hand over
 Questions
 
 ## Common questions
+
+## How much does a Shopify ERP integration cost?
+ERP integrations start from $2,500 (USD). The final price depends on the ERP, the number of data flows and the custom rules involved, and you get a fixed quote before work starts.
 
 ## Which ERPs do you work with?
 Any ERP with an API: NetSuite, SAP, Microsoft Dynamics, and others are common.
@@ -273,6 +283,9 @@ Questions
 
 ## Common questions
 
+## How much does a Shopify inventory sync cost?
+Inventory sync builds start from $2,000 (USD). The final price depends on how many systems, locations and custom rules are involved, and you get a fixed quote before work starts.
+
 ## Real-time or scheduled?
 It depends on your volume and risk tolerance. We decide in the audit. Both are supported.
 
@@ -347,6 +360,9 @@ Questions
 
 ## Common questions
 
+## How much does the audit cost?
+The Quick Audit is $249, the full Operations Audit is $749, and the Multi-System Audit is $1,999. Each is a one-time fixed fee in USD.
+
 ## What do I get at the end?
 A roadmap document, a target architecture, and a walkthrough call, a clear, prioritized plan you own.
 
@@ -414,6 +430,9 @@ Continuous monitoring
 Questions
 
 ## Common questions
+
+## How much is the monthly retainer?
+The Operations Partner retainer starts from $2,000 per month (USD). The scope is agreed up front, based on the systems you need maintained and the builds you want done.
 
 ## What's included each month?
 A defined allocation tiered to your needs: monitoring, builds, and advisory.
@@ -486,6 +505,9 @@ Questions
 
 ## Common questions
 
+## How much does order and fulfillment automation cost?
+Order and fulfillment automation starts from $1,500 (USD). The final price depends on the routing rules, 3PLs and locations involved, and you get a fixed quote before work starts.
+
 ## Multi-3PL or multi-location?
 Yes rules-based routing handles multiple warehouses and 3PLs.
 
@@ -557,6 +579,9 @@ Questions
 
 ## Common questions
 
+## How much does a custom Shopify app cost?
+Custom apps and API builds start from $2,500 (USD). The final price depends on features and integrations, and you get a fixed quote before work starts.
+
 ## Public or custom app?
 Whichever fits: custom/private apps for internal operations, public where it makes sense.
 
@@ -627,6 +652,9 @@ Deploy & monitor
 Questions
 
 ## Common questions
+
+## How much does subscription automation cost?
+Subscription automation builds start from $1,500 (USD). The final price depends on the platform and the workflows involved, and you get a fixed quote before work starts.
 
 ## Which subscription apps do you work with?
 Recharge and other Shopify subscription platforms via their APIs.

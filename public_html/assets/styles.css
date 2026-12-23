@@ -391,3 +391,17 @@ html.js .reveal.in{opacity:1;transform:none}
     overflow-y: auto;
   }
 }
+
+/* ---------- pricing ---------- */
+.price{font-family:var(--serif);font-size:2.3rem;font-weight:500;line-height:1.1;color:var(--ink);margin:.2rem 0 .8rem}
+.price span{font-family:var(--mono);font-size:.76rem;color:var(--muted);margin-left:.6em;letter-spacing:.02em}
+.lad-card p.price-desc,.lad-card p.lad-meta{flex:none}
+.price-list{list-style:none;padding:0;margin:1.1rem 0 .4rem;flex:1;display:grid;gap:.55rem;align-content:start}
+.price-list li{font-size:.93rem;color:var(--ink-soft);padding-left:1.3em;position:relative}
+.price-list li::before{content:"▸";position:absolute;left:0;color:var(--accent)}
+.lad-card .btn{justify-content:center}
+.lad-card p.lad-price{font-family:var(--serif);font-size:1.35rem;font-weight:500;color:var(--ink);letter-spacing:0;margin:1rem 0 0}
+.lad-card p.lad-price + .lad-meta{margin-top:.35rem}
+.hero-price{font-family:var(--serif);font-size:1.6rem;font-weight:500;color:var(--ink);margin-top:1.5rem}
+.sidecard .price--side{font-size:1.9rem;margin:0 0 .3rem}
+.price-note{font-size:.88rem;color:var(--muted);padding-bottom:1.25rem;margin-bottom:1.25rem;border-bottom:1px solid var(--line)}
