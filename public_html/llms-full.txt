@@ -26,6 +26,15 @@ Client names on case studies marked "name changed, NDA" are changed to protect c
 - [Custom Apps & API](https://taimoorproject.site/services/shopify-apps/): From $2,500
 - [Operations Partner](https://taimoorproject.site/services/operations-partner/): From $2,000 / month
 
+## Client reviews (5.0 each, left on Upwork)
+- "Taimoor is a very clever programmer. He found optimizations that made everything work really well. I’m not a programmer so I obviously used ai to translate and run ideas about Taimoor’s code and Claude and ChatGPT were always impressed!" (INK Shopify NFC app, Full-stack build, Oct 2025 to Feb 2026)
+- "Taimoor was a reliable Shopify developer on our team and worked across several client stores. He built custom pages and sections from Figma with their own mobile layouts, and he handled changing requirements well. He stayed responsive and kept us updated throughout. The contract ended only because of workload on our side, not because of his work or effort. We recommend him and would be happy to work with him again." (Full-time Shopify retainer, Agency client, Aug to Nov 2026)
+- "Excellent work from Taimoor as a Full-Stack Shopify Developer. He handled custom Shopify app development, REST/GraphQL API integrations, webhooks, and automation workflows with great attention to detail. Communication was clear and consistent throughout, and the code was clean, scalable, and well documented. He understood the requirements quickly and suggested practical solutions. Highly recommended — looking forward to working with him again." (Shopify app and API integration, Jun to Jul 2026)
+- "Responsive, paid attention to detail, and great communication overall." (Paid trial, custom theme work, Same agency, before the retainer, Jul 2026)
+- "Highly skilled Shopify backend expert, reliable, scalable solutions, APIs, automation, professional, responsive" (Shopify backend and API work, Jan 2026)
+- "Reliable Shopify app developer providing top-quality automation and API integration. Highly recommended!" (Custom app and automation, Nov 2025)
+- "Exceptional Shopify developer delivered a high-performing app with seamless API integration and automation. Highly recommended." (Shopify app development, Oct 2025)
+
 ## Contact
 - Book a call: https://taimoorproject.site/book/
 - Email: taimooralideveloper@gmail.com

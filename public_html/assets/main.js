@@ -106,4 +106,30 @@
       }
     });
   }
+
+  // reviews: clamp long ones to the shared card height, full text stays in the HTML
+  var revs = [].slice.call(document.querySelectorAll(".rev-card blockquote"));
+  function fitReviews() {
+    revs.forEach(function (q) {
+      var b = q.nextElementSibling;
+      if (!b || b.getAttribute("aria-expanded") === "true") return;
+      q.classList.add("is-clamped");
+      b.hidden = q.scrollHeight <= q.clientHeight + 2;
+    });
+  }
+  revs.forEach(function (q) {
+    var b = q.nextElementSibling;
+    if (!b) return;
+    b.addEventListener("click", function () {
+      var open = b.getAttribute("aria-expanded") !== "true";
+      b.setAttribute("aria-expanded", String(open));
+      b.textContent = open ? "Show less" : "Read more";
+      q.classList.toggle("is-clamped", !open);
+    });
+  });
+  if (revs.length) {
+    fitReviews();
+    window.addEventListener("resize", fitReviews);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitReviews);
+  }
 })();
