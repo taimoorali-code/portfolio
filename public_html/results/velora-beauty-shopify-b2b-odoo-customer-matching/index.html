@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shopify B2B and Odoo Integration Case Study: Customer Matching Fix</title>
-  <meta name="description" content="How a B2B Shopify business fixed wrong customer and order matching in its Shopify to Odoo connector, using ID-first matching, an email fallback and a hold queue for unmatched orders.">
+  <meta name="description" content="How a B2B Shopify business fixed wrong customer matching in its Odoo connector with ID-first matching, an email fallback and a hold queue.">
   <link rel="canonical" href="https://taimoorproject.site/results/velora-beauty-shopify-b2b-odoo-customer-matching/">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Shopify B2B and Odoo Integration Case Study: Customer Matching Fix">
-  <meta property="og:description" content="How a B2B Shopify business fixed wrong customer and order matching in its Shopify to Odoo connector, using ID-first matching, an email fallback and a hold queue for unmatched orders.">
+  <meta property="og:description" content="How a B2B Shopify business fixed wrong customer matching in its Odoo connector with ID-first matching, an email fallback and a hold queue.">
   <meta property="og:url" content="https://taimoorproject.site/results/velora-beauty-shopify-b2b-odoo-customer-matching/">
   <meta property="og:site_name" content="Taimoor Ali">
   <meta name="twitter:card" content="summary_large_image">
@@ -17,7 +17,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Taimoor Ali, Shopify operations and automation">
   <meta name="twitter:title" content="Shopify B2B and Odoo Integration Case Study: Customer Matching Fix">
-  <meta name="twitter:description" content="How a B2B Shopify business fixed wrong customer and order matching in its Shopify to Odoo connector, using ID-first matching, an email fallback and a hold queue for unmatched orders.">
+  <meta name="twitter:description" content="How a B2B Shopify business fixed wrong customer matching in its Odoo connector with ID-first matching, an email fallback and a hold queue.">
   <meta name="twitter:image" content="https://taimoorproject.site/assets/images/og-image.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/styles.css?v=5">
+  <link rel="stylesheet" href="/assets/styles.css?v=6">
   <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Fixed wrong customer and order matching between Shopify B2B and Odoo.", "name": "Shopify B2B and Odoo Integration Case Study: Customer Matching Fix", "author": {"@type": "Person", "@id": "https://taimoorproject.site/#person", "name": "Taimoor Ali", "url": "https://taimoorproject.site/about/"}, "publisher": {"@type": "Person", "@id": "https://taimoorproject.site/#person", "name": "Taimoor Ali", "url": "https://taimoorproject.site/about/"}, "datePublished": "2026-11-30", "dateModified": "2026-11-30", "url": "https://taimoorproject.site/results/velora-beauty-shopify-b2b-odoo-customer-matching/", "mainEntityOfPage": "https://taimoorproject.site/results/velora-beauty-shopify-b2b-odoo-customer-matching/", "description": "How a B2B Shopify business fixed wrong customer and order matching in its Shopify to Odoo connector, using ID-first matching, an email fallback and a hold queue for unmatched orders.", "keywords": "Shopify B2B, Odoo, Data Integrity, Shopify B2B (companies & customers), Shopify customer metafields, Odoo ERP, Webkul Shopify-Odoo connector, SKU to Odoo Internal Reference mapping, Unmatched-order hold queue", "about": [{"@type": "Thing", "name": "Shopify B2B"}, {"@type": "Thing", "name": "Odoo"}, {"@type": "Thing", "name": "Data Integrity"}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://taimoorproject.site/"}, {"@type": "ListItem", "position": 2, "name": "Results", "item": "https://taimoorproject.site/results/"}, {"@type": "ListItem", "position": 3, "name": "Velora Beauty", "item": "https://taimoorproject.site/results/velora-beauty-shopify-b2b-odoo-customer-matching/"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does a Shopify to Odoo connector attach orders to the wrong customer?", "acceptedAnswer": {"@type": "Answer", "text": "Many connectors match customers by email. In B2B, several buyers share one company account and emails change, so email alone is unreliable. Storing the Odoo customer ID on the Shopify customer and matching on that first fixes it."}}, {"@type": "Question", "name": "What happens to B2B orders that cannot be matched to a customer?", "acceptedAnswer": {"@type": "Answer", "text": "They go into a hold queue for a person to review instead of being attached to a best guess, so wrong customer data never reaches the ERP or accounting."}}, {"@type": "Question", "name": "How are Shopify SKUs linked to Odoo products?", "acceptedAnswer": {"@type": "Answer", "text": "Each Shopify SKU is mapped to the product's Internal Reference in Odoo, so order lines land on the correct product in the ERP."}}]}]</script>
 </head>
 <body>
@@ -78,7 +78,7 @@
       <h4>Integrations involved</h4><div class="sys-item"><span style="color:var(--accent)">▸</span>Shopify B2B (companies &amp; customers)</div><div class="sys-item"><span style="color:var(--accent)">▸</span>Shopify customer metafields</div><div class="sys-item"><span style="color:var(--accent)">▸</span>Odoo ERP</div><div class="sys-item"><span style="color:var(--accent)">▸</span>Webkul Shopify-Odoo connector</div><div class="sys-item"><span style="color:var(--accent)">▸</span>SKU to Odoo Internal Reference mapping</div><div class="sys-item"><span style="color:var(--accent)">▸</span>Unmatched-order hold queue</div>
       <a class="btn btn--primary" href="/book/">Book a Call <span class="arw">→</span></a>
     </div></aside>
-  </div></section><section class="section section--surface"><div class="wrap measure reveal"><p class="eyebrow">Keep exploring</p><h2 class="h2" style="margin:.7rem 0 0">Facing a similar problem?</h2><div class="related"><a href="/services/erp-integrations/">ERP &amp; Integrations</a><a href="/services/order-fulfillment-automation/">Order &amp; Fulfillment</a><a href="/results/atlas-nutrition-shopify-quickbooks-tax-sync/">Atlas Nutrition case study</a><a href="/results/meridian-supply-shopify-netsuite-integration/">Meridian Supply Co. case study</a></div></div></section><section class="section section--dark">
+  </div></section><section class="section section--surface"><div class="wrap measure reveal"><p class="eyebrow">Keep exploring</p><h2 class="h2" style="margin:.7rem 0 0">Facing a similar problem?</h2><div class="related"><a href="/services/shopify-odoo-integration/">Shopify Odoo Integration</a><a href="/services/erp-integrations/">ERP &amp; Integrations</a><a href="/services/order-fulfillment-automation/">Order &amp; Fulfillment</a><a href="/results/atlas-nutrition-shopify-quickbooks-tax-sync/">Atlas Nutrition case study</a><a href="/results/meridian-supply-shopify-netsuite-integration/">Meridian Supply Co. case study</a></div></div></section><section class="section section--dark">
   <div class="wrap cta-band reveal">
     <p class="eyebrow">Let's talk</p>
     <h2 class="h2">Have a problem like Velora Beauty's?</h2>

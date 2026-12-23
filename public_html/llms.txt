@@ -21,6 +21,10 @@ Client names on case studies marked "name changed, NDA" are changed to protect c
 - [Operations Audit](https://taimoorproject.site/services/operations-audit/): From $249
 - [Inventory & Data Sync](https://taimoorproject.site/services/inventory-sync/): From $2,000
 - [ERP & Integrations](https://taimoorproject.site/services/erp-integrations/): From $2,500
+- [Shopify NetSuite Integration](https://taimoorproject.site/services/shopify-netsuite-integration/): From $2,500
+- [Shopify Cin7 Integration](https://taimoorproject.site/services/shopify-cin7-integration/): From $2,500
+- [Shopify Odoo Integration](https://taimoorproject.site/services/shopify-odoo-integration/): From $2,500
+- [Shopify Epicor Integration](https://taimoorproject.site/services/shopify-epicor-integration/): From $2,500
 - [Subscription Operations](https://taimoorproject.site/services/subscription-automation/): From $1,500
 - [Order & Fulfillment](https://taimoorproject.site/services/order-fulfillment-automation/): From $1,500
 - [Custom Apps & API](https://taimoorproject.site/services/shopify-apps/): From $2,500

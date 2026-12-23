@@ -423,3 +423,6 @@ html.js .reveal.in{opacity:1;transform:none}
 .rev-cta p{color:var(--dark-muted);margin:.7rem 0 1.4rem;max-width:32rem}
 @media (max-width:1080px){.rev-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.rev-cta{grid-column:auto}}
 @media (max-width:640px){.rev-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* four-card grid */
+@media (min-width:861px){.ladder:has(> :nth-child(4):last-child){grid-template-columns:repeat(4,1fr)}}

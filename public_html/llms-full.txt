@@ -21,6 +21,10 @@ Client names on case studies marked "name changed, NDA" are changed to protect c
 - [Operations Audit](https://taimoorproject.site/services/operations-audit/): From $249
 - [Inventory & Data Sync](https://taimoorproject.site/services/inventory-sync/): From $2,000
 - [ERP & Integrations](https://taimoorproject.site/services/erp-integrations/): From $2,500
+- [Shopify NetSuite Integration](https://taimoorproject.site/services/shopify-netsuite-integration/): From $2,500
+- [Shopify Cin7 Integration](https://taimoorproject.site/services/shopify-cin7-integration/): From $2,500
+- [Shopify Odoo Integration](https://taimoorproject.site/services/shopify-odoo-integration/): From $2,500
+- [Shopify Epicor Integration](https://taimoorproject.site/services/shopify-epicor-integration/): From $2,500
 - [Subscription Operations](https://taimoorproject.site/services/subscription-automation/): From $1,500
 - [Order & Fulfillment](https://taimoorproject.site/services/order-fulfillment-automation/): From $1,500
 - [Custom Apps & API](https://taimoorproject.site/services/shopify-apps/): From $2,500
@@ -1265,3 +1269,131 @@ Keep exploring
 
 ## Facing a similar problem?
 Inventory & Data SyncCustom Apps & APINorthlane Apparel case studyINK case study
+
+---
+Source: https://taimoorproject.site/services/shopify-netsuite-integration/
+
+## Shopify NetSuite Integration
+
+If your team updates a product in NetSuite and then again in Shopify, the two will drift. I connect Shopify and NetSuite so orders, stock, items and customers move between them on their own, and I fix integrations that already exist but keep failing.
+
+- Orders are typed into NetSuite by hand.
+- Stock in Shopify is behind what NetSuite shows.
+- Item records are edited in two places.
+- A Celigo flow or connector fails and nobody knows until a customer complains.
+- Refunds and fulfillments never make it back to the ERP.
+
+## Which system should own what
+The most common reason a Shopify and NetSuite integration goes wrong is that nobody decided which system owns each field. When both sides can edit the same value, the last update wins, and it is often the wrong one.
+A setup that works for most brands: NetSuite owns items, cost, base pricing and available stock. Shopify owns the order at the moment of checkout, plus storefront content such as images and descriptions. Customers are created from Shopify and matched to existing NetSuite records by a stored ID, not by name.
+
+## Connector or custom build
+A connector such as Celigo is a good choice when your flows are standard. A custom build makes sense when you have rules the connector cannot express, such as unusual item structures, several subsidiaries or pricing logic that lives in NetSuite. Often the answer is in between: keep the connector and replace the one flow that keeps breaking.
+
+## How much does a Shopify NetSuite integration cost?
+Builds start from $2,500 (USD). The price depends on how many record types move, how many subsidiaries or locations you have, and any custom rules. You get a fixed quote before work starts.
+
+## Can you fix an existing Celigo flow instead of rebuilding?
+Yes. I have worked on custom Celigo flows between Shopify and NetSuite. If the flow is sound and one step is failing, fixing that step is usually faster and cheaper than a rebuild.
+
+## Is real-time stock from NetSuite to Shopify possible?
+Close to it. Stock changes are pushed on an event or a short interval, and a scheduled reconciliation compares both sides to catch anything missed.
+
+## Will old orders be imported?
+Only if you need them. Most brands start from a cut-off date and keep earlier orders where they are, which avoids duplicate revenue records.
+
+---
+Source: https://taimoorproject.site/services/shopify-cin7-integration/
+
+## Shopify Cin7 Integration
+
+Cin7 and Shopify are supposed to agree on stock. When they don't, you oversell, reorder the wrong products, and someone ends up checking numbers by hand. I find where the two drift apart, fix it at SKU level, and build the parts the standard connection does not cover.
+
+- Cin7 and Shopify show different stock for the same SKU.
+- New variants appear in one system but not the other.
+- Bundles or kits do not reduce component stock.
+- Your reports or buy plan run on numbers nobody trusts.
+- You need Cin7 data in a dashboard, database or spreadsheet.
+
+## Why Cin7 and Shopify stock stops matching
+In my experience the cause is usually mapping, not the connection itself. A variant coded slightly differently in one system looks like a different product to a sync, so it is skipped or duplicated without an error.
+That is why I start with a shared SKU map. Every variant in Shopify is matched to one product in Cin7, mismatches are listed, and only then is the sync trusted again. After that, a regular comparison of counts in both systems catches new drift early.
+
+## When the built-in connection is enough
+If you have one store, one or two locations and simple products, the standard Cin7 connection to Shopify may be all you need, and I will tell you so. Custom work is worth paying for when you need reporting, buy planning, custom rules for which location sells to which channel, or data that has to reach a third system.
+
+## How much does a Shopify Cin7 integration cost?
+Custom builds start from $2,500 (USD). If you only need to find out why the numbers do not match, the $249 Quick Audit covers that one connection.
+
+## Do you work with both Cin7 Core and Cin7 Omni?
+Yes. They are different products with different APIs, so the first step is confirming which one you run and what your plan gives access to.
+
+## Can you automate reordering from Cin7 data?
+Yes, once the stock data is reliable. I have built buy planning on top of reconciled Cin7 data, so reorder suggestions use the same numbers the rest of the team sees.
+
+## Will my store go offline while you fix the sync?
+No. The mapping and checks run alongside the live setup, and changes are tested on a small group of SKUs before they are applied to the full catalog.
+
+---
+Source: https://taimoorproject.site/services/shopify-odoo-integration/
+
+## Shopify Odoo Integration
+
+Most Shopify to Odoo problems are matching problems: the order arrives, but on the wrong customer or the wrong product. I set up the integration so every record lands where it should, and I repair connectors that are creating duplicates.
+
+- Odoo is full of duplicate customers created by the connector.
+- B2B orders land on the wrong company account.
+- Order lines do not match Odoo products.
+- Stock in Odoo and Shopify disagrees.
+- Errors reach accounting before anyone notices.
+
+## How to stop duplicate customers in Odoo
+Many connectors match customers by email. That works for simple retail orders, and breaks quickly in B2B, where several buyers share a company account, people change address, and one person can order for more than one business.
+The fix is to store the Odoo customer ID on the Shopify customer and check that first. Email is only a fallback. If neither gives a confident match, the order waits in a short review queue instead of being attached to a guess.
+
+## Keep the connector or replace it
+If your Odoo connector handles most orders correctly, it is usually worth keeping and correcting. I replace it only when its matching or field rules cannot be changed. Products are linked by mapping each Shopify SKU to the Internal Reference in Odoo, so order lines reach the right item either way.
+
+## How much does a Shopify Odoo integration cost?
+Builds start from $2,500 (USD). A diagnosis of one existing connector is covered by the $249 Quick Audit. You get a fixed quote before any build starts.
+
+## Can you fix the Webkul Odoo Shopify connector?
+Yes. I have reworked customer matching around the Webkul connector so orders link by stored ID first, with email as a fallback and a queue for anything unclear.
+
+## Does it work with Shopify B2B?
+Yes. Company accounts, locations and several buyers per company are the cases where matching by ID matters most.
+
+## Can you clean up duplicates that already exist?
+Yes. Duplicates are listed and reviewed with you before anything is merged, because merged records in Odoo can affect past invoices.
+
+---
+Source: https://taimoorproject.site/services/shopify-epicor-integration/
+
+## Shopify Epicor Integration
+
+Epicor and Shopify describe products in very different ways, so an export and upload rarely works. I build the layer in between: it reads your Epicor data through the API, maps it to Shopify's structure, and updates products without creating duplicates.
+
+- Your catalog lives in Epicor and is rebuilt by hand in Shopify.
+- Part numbers, manufacturers or images are missing online.
+- Vehicle fitment needs to be searchable, not buried in a description.
+- Imports create duplicate products.
+- The full catalog is too large to move in one go.
+
+## Start with one product line
+A pilot is the safest way into an Epicor to Shopify integration. We pick one manufacturer or category, run it end to end, and check titles, part numbers, images and fitment in a real store before touching the rest of the catalog.
+It also gives you a real number for the full job. Catalog projects are hard to quote from the outside, because the effort depends on how clean the source data is.
+
+## What I have done with Epicor, and what I have not
+My Epicor work so far is on the catalog side: authentication, product and manufacturer data, images, and vehicle fitment for automotive parts. Order and stock flows between Epicor and Shopify follow the same approach I use with NetSuite, Cin7 and Odoo, but they depend on which Epicor product you run and what its API exposes. We confirm that before you commit to a build.
+
+## How much does a Shopify Epicor integration cost?
+Builds start from $2,500 (USD), usually as a pilot on one product line. The full catalog is quoted after the pilot, when the state of the data is known.
+
+## Which Epicor products can connect to Shopify?
+Any that expose an API you have access to. Epicor sells several different systems, so the first step is confirming yours, its version and your API credentials.
+
+## Can vehicle fitment data be used for search in Shopify?
+Yes, if it is stored as structured data and not as text. Once mapped, it can power year, make and model filters on the storefront.
+
+## Does this work on Shopify Plus?
+Yes. The integration uses the Shopify Admin API, which is available on standard plans and on Plus.
