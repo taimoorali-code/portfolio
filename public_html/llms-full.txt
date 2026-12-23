@@ -30,7 +30,6 @@ Client names on case studies marked "name changed, NDA" are changed to protect c
 - Book a call: https://taimoorproject.site/book/
 - Email: taimooralideveloper@gmail.com
 - LinkedIn: https://www.linkedin.com/in/taimoorali-shopify/
-- Upwork: https://www.upwork.com/freelancers/~019281523908b93a20
 
 # Full page content
 
@@ -69,7 +68,6 @@ Based in: Bahawalpur, Pakistan, working remotely with brands worldwide
 Systems: Shopify, Shopify Plus and B2B, NetSuite, Odoo, Cin7, QuickBooks, Epicor, Supabase, n8n
 Builds: ERP and accounting integrations, inventory sync, custom admin apps, order and fulfillment automation
 Education: The Islamia University of Bahawalpur
-Rating: 5.0 on Upwork
 
  See the results
  Explore services
@@ -91,7 +89,6 @@ Taimoor AliShopify Operations & Automation
 
 ▸Custom Shopify apps & API
  Book a Call →
- 5.0 on Upwork →
 
 ---
 Source: https://taimoorproject.site/services/
@@ -407,7 +404,7 @@ Ongoing automation development, integration monitoring and maintenance, priority
 
 ## What's included
 
-Monthly allocation
+Up to 40 hours of work a month
 Monitoring & alerts on existing systems
 New automation builds
 Integration upkeep
@@ -432,10 +429,10 @@ Questions
 ## Common questions
 
 ## How much is the monthly retainer?
-The Operations Partner retainer starts from $2,000 per month (USD). The scope is agreed up front, based on the systems you need maintained and the builds you want done.
+The Operations Partner retainer starts from $2,000 per month (USD) and covers up to 40 hours of work. Larger workloads are quoted separately.
 
 ## What's included each month?
-A defined allocation tiered to your needs: monitoring, builds, and advisory.
+Up to 40 hours of work a month on the starting plan, used across monitoring, builds, and advisory. Priorities are agreed at the start of each month.
 
 ## Is there a minimum term?
 Retainer terms are scoped after the first audit or build, so the monthly support matches the systems you actually need maintained.
