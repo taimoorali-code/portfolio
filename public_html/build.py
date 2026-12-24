@@ -98,7 +98,7 @@ def header():
     mobile = '<a href="/services/" >Services overview</a><div class="mlabel">Services</div>'
     for href, name, sub in SERVICES:
         mobile += f'<a href="{href}">{name}</a>'
-    mobile += '<div class="mlabel">More</div><a href="/results/">Results</a><a href="/about/">About</a>'
+    mobile += '<div class="mlabel">More</div><a href="/results/">Results</a><a href="/blog/">Blog</a><a href="/about/">About</a>'
     mobile += '<a class="btn btn--primary" href="/book/">Book a Call</a>'
 
     return f"""<header class="site-header">
@@ -112,6 +112,7 @@ def header():
         <div class="drop">{drop}</div>
       </div>
       <a href="/results/">Results</a>
+      <a href="/blog/">Blog</a>
       <a href="/about/">About</a>
     </nav>
     <div class="nav-cta">
@@ -153,6 +154,7 @@ def footer():
       <div class="foot-col">
         <h5>Company</h5>
         <a href="/results/">Results</a>
+        <a href="/blog/">Blog</a>
         <a href="/about/">About</a>
         <a href="/book/">Book a Call</a>
         <a href="https://www.linkedin.com/in/taimoorali-shopify/" rel="noopener">LinkedIn</a>

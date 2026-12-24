@@ -46,3 +46,6 @@ Client names on case studies marked "name changed, NDA" are changed to protect c
 
 ## Full content
 - [All pages as plain text](https://taimoorproject.site/llms-full.txt)
+
+## Blog
+- [The real cost of COD returns in Pakistan](https://taimoorproject.site/blog/cod-returns-rto-cost-pakistan/): A returned COD parcel costs far more than one lost sale. See every hidden cost of RTO in Pakistan, how to calculate yours, and how to cut it.
