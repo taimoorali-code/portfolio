@@ -65,18 +65,18 @@ POSTS = []
 # Post 1: COD returns / RTO
 # ---------------------------------------------------------------------------
 P1 = {
-    "slug": "cod-returns-rto-cost-pakistan",
+    "slug": "cod-returns-rto-cost",
     "date": "2026-12-24",
-    "title": "The Real Cost of COD Returns in Pakistan (RTO Explained)",
-    "h1": "The real cost of COD returns in Pakistan",
-    "meta": "A returned COD parcel costs far more than one lost sale. See every hidden cost of RTO in Pakistan, how to calculate yours, and how to cut it.",
+    "title": "The Real Cost of COD Returns for Online Sellers (RTO Explained)",
+    "h1": "The real cost of COD returns",
+    "meta": "A returned COD parcel costs far more than one lost sale. See every hidden cost of RTO, how to calculate yours, and how to cut it.",
     "lead": "A returned COD parcel is never just one lost sale. Here is every cost hiding inside it, how to work out your own number, and how to bring it down.",
-    "keywords": ["COD returns Pakistan", "RTO cost", "return to origin", "fake orders Pakistan", "courier remittance", "COD order confirmation", "ecommerce operations Pakistan"],
+    "keywords": ["COD returns", "RTO cost", "return to origin", "fake COD orders", "courier remittance", "COD order confirmation", "ecommerce operations", "COD sellers"],
     "faq": [
         ("What is RTO in ecommerce?", "RTO means Return to Origin: a parcel that was shipped but came back to the seller instead of being delivered and paid for."),
-        ("Why are COD returns so high in Pakistan?", "Because the customer pays nothing upfront, ordering and refusing both cost them nothing. Fake orders, changed minds, wrong addresses and slow delivery all turn into returns."),
+        ("Why are COD returns so high?", "Because the customer pays nothing upfront, ordering and refusing both cost them nothing. Fake orders, changed minds, wrong addresses and slow delivery all turn into returns."),
         ("How much does one returned COD parcel cost?", "At minimum, the courier charge both ways plus the ad cost of getting that order. Add packing, damaged stock and team time on top. Use the formula in this article with your own rates."),
-        ("How long do couriers in Pakistan hold COD cash?", "It depends on the courier and your contract. Published cycles range from several days to over a week, and one delivery-company founder put the typical wait at around 20 days."),
+        ("How long do couriers hold COD cash?", "It depends on the courier and your contract. Published cycles range from several days to over a week, and one delivery-company founder put the typical wait at around 20 days."),
         ("How can I reduce fake COD orders?", "Confirm every order before shipping, verify addresses and phone numbers, keep a list of repeat refusers, and ask for advance payment on risky orders."),
         ("Does this apply if I don't use Shopify?", "Yes. RTO and courier cash delays happen on Shopify, WooCommerce, Daraz, Instagram and WhatsApp orders alike. The fix is in your order process, not your platform."),
     ],
@@ -90,13 +90,13 @@ FBR = "https://blog.connectedpakistan.pk/pakistan-online-seller-tax-fbr-registra
 L = lambda href, text: f'<a href="{href}" rel="noopener" target="_blank">{text}</a>'
 
 P1["body"] = f'''
-<p>When a COD parcel comes back, most sellers in Pakistan count it as one sale that didn't happen. That number is wrong, and usually by a lot.</p>
+<p>When a COD parcel comes back, most sellers count it as one sale that didn't happen. That number is wrong, and usually by a lot.</p>
 <p>A return costs you courier fees in both directions. It burns the ad money you spent to get that order. It ties up stock, packing material and your team's time. And the parcels that do get delivered leave your cash sitting with the courier for days or weeks before it reaches your account.</p>
 <div class="post-video"><video controls playsinline preload="metadata" poster="/assets/video/cod-returns-rto-poster.jpg"><source src="/assets/video/cod-returns-rto-reel.mp4" type="video/mp4"></video></div>
 
 <h2>What RTO means, and why COD makes it worse</h2>
 <p>RTO stands for Return to Origin. It is any parcel that leaves your warehouse but comes back to you instead of being delivered and paid for.</p>
-<p>In Pakistan, most online orders are still cash on delivery. The customer commits nothing upfront, so ordering costs them nothing and refusing costs them nothing. That is why RTO here comes from a few repeat sources:</p>
+<p>For most online sellers, a big share of orders is still cash on delivery. The customer commits nothing upfront, so ordering costs them nothing and refusing costs them nothing. That is why RTO comes from a few repeat sources:</p>
 <ul>
 <li>Fake or prank orders placed with no intent to buy</li>
 <li>Customers who change their mind by the time the rider arrives</li>
@@ -121,7 +121,7 @@ P1["body"] = f'''
 <p>RTO is the cost you see. The cost most sellers miss sits inside the orders that were delivered.</p>
 <p>On a COD order, the rider collects cash from your customer. That money then moves through the courier's system before it is paid out to you. Until it arrives, you can't use it to restock, run ads or pay salaries. How long that takes depends on the courier and your contract:</p>
 <ul>
-<li>A Pakistani delivery-company founder said it takes around 20 days for collected cash to reach the merchant ({L(SM, "Thought Behind Things")})</li>
+<li>A delivery-company founder said it takes around 20 days for collected cash to reach the merchant ({L(SM, "Thought Behind Things")})</li>
 <li>Published courier comparisons list standard payment cycles of several days to over a week, depending on the courier ({L(CMP, "courier comparison")})</li>
 <li>The founder of Trax has spoken about how long cash used to sit with couriers before faster payouts became a selling point ({L(TRAX, "Thought Behind Things")})</li>
 </ul>
@@ -159,7 +159,7 @@ P1["body"] = f'''
 <li>Track your real profit, not just sales. Revenue minus returns, courier, ads and stuck cash. That is the number that tells you if you are growing or just getting busier.</li>
 </ol>
 <p>It works. Fitted's founder said their return rate started around 25% and came down to 7 to 10% as they built trust and process ({L(FIT, "source")}).</p>
-<p>There is one more reason to get this in order now: online sellers in Pakistan now need FBR registration, which means you need clean records of orders and sales ({L(FBR, "FBR online seller guide")}). A system that tracks every order to cash gives you those records as a side effect.</p>
+<p>There is one more reason to get this in order now: tax authorities increasingly require online sellers to register, which means you need clean records of orders and sales ({L(FBR, "online seller tax registration guide")}). A system that tracks every order to cash gives you those records as a side effect.</p>
 
 <h2>Common questions</h2>
 <div class="faq">{"".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in P1["faq"])}</div>
@@ -168,10 +168,10 @@ P1["body"] = f'''
 <ul>
 <li>{L(SM, "Delivery riders are barely surviving, ft. Umer Munawar (SmartLane), Thought Behind Things")}</li>
 <li>{L(TRAX, "Hassan Khan, CEO Trax, Thought Behind Things")}</li>
-<li>{L(FIT, "Why Pakistan's western wear market is the next $5B prize (Fitted), Thought Behind Things")}</li>
-<li>{L(CMP, "Pakistan's top 5 courier services compared, TrackMyOrder")}</li>
-<li>{L(TCS, "Ecommerce case study on TCS in Pakistan, Deployers")}</li>
-<li>{L(FBR, "Pakistan online seller tax and FBR registration guide, Connected Pakistan")}</li>
+<li>{L(FIT, "Fitted founder interview, Thought Behind Things")}</li>
+<li>{L(CMP, "Top 5 courier services compared, TrackMyOrder")}</li>
+<li>{L(TCS, "Ecommerce case study on TCS courier service, Deployers")}</li>
+<li>{L(FBR, "Online seller tax registration guide, Connected")}</li>
 </ul>
 '''
 POSTS.append(P1)
@@ -196,7 +196,7 @@ def post_page(p):
     ]
     main = f'''<main id="main"><section class="page-hero"><div class="wrap measure reveal">
     <div class="breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / COD returns</div>
-    <p class="eyebrow">Blog · Ecommerce operations in Pakistan</p>
+    <p class="eyebrow">Blog · Ecommerce operations</p>
     <h1 class="h1">{e(p["h1"])}</h1>
     <p class="lead">{e(p["lead"])}</p>
     <p class="post-meta">By <a href="/about/">Taimoor Ali</a> · {p["date"]}</p>
@@ -214,7 +214,7 @@ def index_page():
     <div class="breadcrumb"><a href="/">Home</a> / Blog</div>
     <p class="eyebrow">Blog</p>
     <h1 class="h1">Ecommerce operations, explained plainly.</h1>
-    <p class="lead">Where money leaks between order and cash, and how to fix it. Written for brands in Pakistan and beyond.</p>
+    <p class="lead">Where money leaks between order and cash, and how to fix it. Written for online sellers and growing brands.</p>
   </div></section><section class="section section--tight" style="padding-top:0"><div class="wrap measure reveal">{cards}</div></section>{CTA}'''
     build("/blog/", "Blog: Ecommerce Operations | Taimoor Ali", "Practical guides on ecommerce operations: COD returns, courier cash, order confirmation and profit tracking.", schema, main, og_type="website")
 
