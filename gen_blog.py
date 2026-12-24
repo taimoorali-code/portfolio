@@ -18,8 +18,10 @@ EXTRA_CSS = """<style>
 .post-table th,.post-table td{border-bottom:1px solid var(--line);padding:.7rem .6rem;text-align:left;vertical-align:top;color:var(--ink-soft)}
 .post-table th{font-family:'IBM Plex Mono',monospace;font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink)}
 .formula{font-family:'IBM Plex Mono',monospace;background:var(--surface,#efefef);border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem;margin:1rem 0 1.4rem;font-size:.92rem;line-height:1.6}
-.post-video{max-width:360px;margin:1.6rem auto 2rem}
-.post-video video{width:100%;border-radius:16px;display:block;background:#0a0a0d}
+.post-video{width:min(1040px,calc(100vw - 2rem));position:relative;left:50%;transform:translateX(-50%);margin:2rem 0 2.4rem}
+.post-video video{width:100%;aspect-ratio:16/9;border-radius:18px;display:block;background:#0a0a0d;box-shadow:0 24px 60px rgba(0,0,0,.18)}
+.post-video figcaption{text-align:center;font-family:'IBM Plex Mono',monospace;font-size:.78rem;color:var(--ink-soft);margin-top:.8rem}
+@media (max-width:640px){.post-video video{border-radius:12px}}
 .post-meta{font-family:'IBM Plex Mono',monospace;font-size:.8rem;color:var(--ink-soft);margin-top:1rem}
 .post-card{display:block;border:1px solid var(--line);border-radius:14px;padding:1.4rem 1.5rem;margin:1rem 0;text-decoration:none;color:inherit}
 .post-card:hover{border-color:var(--ink)}
@@ -28,7 +30,7 @@ EXTRA_CSS = """<style>
 </style>"""
 
 
-def build(path, title, meta, schema, main, og_type="article"):
+def build(path, title, meta, schema, main, og_type="article", image=None):
     url = f"{SITE}{path}"
     t = tpl
     t = re.sub(r"<title>.*?</title>", f"<title>{e(title)}</title>", t, 1)
@@ -41,6 +43,11 @@ def build(path, title, meta, schema, main, og_type="article"):
     t = re.sub(r'(<meta property="og:type" content=")[^"]*', lambda m: m.group(1) + og_type, t, 1)
     t = re.sub(r'<script type="application/ld\+json">.*?</script>',
                lambda m: '<script type="application/ld+json">' + json.dumps(schema, ensure_ascii=False) + "</script>", t, 1)
+    if image:
+        for prop in ['property="og:image"', 'name="twitter:image"']:
+            t = re.sub(rf'(<meta {prop} content=")[^"]*', lambda m: m.group(1) + image, t, count=1)
+        t = re.sub(r'(<meta property="og:image:width" content=")[^"]*', lambda m: m.group(1) + "1920", t, count=1)
+        t = re.sub(r'(<meta property="og:image:height" content=")[^"]*', lambda m: m.group(1) + "1080", t, count=1)
     t = t.replace("</head>", EXTRA_CSS + "\n</head>", 1)
     s, en = t.index('<main id="main">'), t.index("</main>") + len("</main>")
     t = t[:s] + main + t[en:]
@@ -92,7 +99,7 @@ L = lambda href, text: f'<a href="{href}" rel="noopener" target="_blank">{text}<
 P1["body"] = f'''
 <p>When a COD parcel comes back, most sellers count it as one sale that didn't happen. That number is wrong, and usually by a lot.</p>
 <p>A return costs you courier fees in both directions. It burns the ad money you spent to get that order. It ties up stock, packing material and your team's time. And the parcels that do get delivered leave your cash sitting with the courier for days or weeks before it reaches your account.</p>
-<div class="post-video"><video controls playsinline preload="metadata" poster="/assets/video/cod-returns-rto-poster.jpg"><source src="/assets/video/cod-returns-rto-reel.mp4" type="video/mp4"></video></div>
+<figure class="post-video"><video controls playsinline preload="none" poster="/assets/video/cod-returns-rto-thumbnail.jpg"><source src="/assets/video/cod-returns-rto-explained.mp4" type="video/mp4"></video><figcaption>Watch the full breakdown · 2 min 32 s</figcaption></figure>
 
 <h2>What RTO means, and why COD makes it worse</h2>
 <p>RTO stands for Return to Origin. It is any parcel that leaves your warehouse but comes back to you instead of being delivered and paid for.</p>
@@ -184,9 +191,9 @@ def post_page(p):
         {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["h1"], "name": p["title"], "author": author,
          "publisher": {"@type": "Person", "name": "Taimoor Ali", "url": SITE + "/"}, "datePublished": p["date"], "dateModified": p["date"],
          "url": url, "mainEntityOfPage": url, "description": p["meta"], "keywords": ", ".join(p["keywords"]),
-         "image": SITE + "/assets/video/cod-returns-rto-poster.jpg",
-         "video": {"@type": "VideoObject", "name": p["h1"], "description": p["meta"], "thumbnailUrl": SITE + "/assets/video/cod-returns-rto-poster.jpg",
-                   "contentUrl": SITE + "/assets/video/cod-returns-rto-reel.mp4", "uploadDate": p["date"], "duration": "PT53S"}},
+         "image": SITE + "/assets/video/cod-returns-rto-thumbnail.jpg",
+         "video": {"@type": "VideoObject", "name": p["h1"], "description": p["meta"], "thumbnailUrl": SITE + "/assets/video/cod-returns-rto-thumbnail.jpg",
+                   "contentUrl": SITE + "/assets/video/cod-returns-rto-explained.mp4", "uploadDate": p["date"], "duration": "PT2M32S"}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": SITE + "/blog/"},
@@ -203,7 +210,7 @@ def post_page(p):
   </div></section><section class="section section--tight" style="padding-top:0"><div class="wrap measure">
     <div class="prose reveal">{p["body"]}</div>
   </div></section>{CTA}'''
-    build(path, p["title"], p["meta"], schema, main)
+    build(path, p["title"], p["meta"], schema, main, image=SITE + "/assets/video/cod-returns-rto-thumbnail.jpg")
 
 
 def index_page():
