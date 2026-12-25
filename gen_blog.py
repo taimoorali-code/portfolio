@@ -193,7 +193,7 @@ def post_page(p):
          "url": url, "mainEntityOfPage": url, "description": p["meta"], "keywords": ", ".join(p["keywords"]),
          "image": SITE + "/assets/video/cod-returns-rto-thumbnail.jpg",
          "video": {"@type": "VideoObject", "name": p["h1"], "description": p["meta"], "thumbnailUrl": SITE + "/assets/video/cod-returns-rto-thumbnail.jpg",
-                   "contentUrl": SITE + "/assets/video/cod-returns-rto-explained.mp4", "uploadDate": p["date"], "duration": "PT2M32S"}},
+                   "contentUrl": SITE + "/assets/video/cod-returns-rto-explained.mp4", "uploadDate": p["date"] + "T00:00:00+05:00", "duration": "PT2M32S"}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": SITE + "/blog/"},
