@@ -30,6 +30,7 @@ Client names on case studies marked "name changed, NDA" are changed to protect c
 - [Custom Apps & API](https://taimoorproject.site/services/shopify-apps/): From $2,500
 - [Custom Systems](https://taimoorproject.site/custom-systems/): one page per problem, with setup, timeline and pricing.
 - [Custom Courier System](https://taimoorproject.site/custom-systems/courier-system/): payment matching, returns tracking, order confirmation and courier comparison for cash on delivery stores. One-time price: one part $199, full system $699, multi-store or ERP from $1,500.
+- [Free courier payment demo](https://taimoorproject.site/custom-systems/courier-system/demo/): Free demo that matches online store orders to courier payment reports by tracking number and lists the unpaid cash on delivery orders. Use sample data or your own CSV files.
 - [Operations Partner](https://taimoorproject.site/services/operations-partner/): From $2,000 / month
 
 ## Client reviews (5.0 each, left on Upwork)
@@ -51,3 +52,4 @@ Client names on case studies marked "name changed, NDA" are changed to protect c
 
 ## Blog
 - [The real cost of COD returns](https://taimoorproject.site/blog/cod-returns-rto-cost/): A returned COD parcel costs far more than one lost sale. See every hidden cost of RTO, how to calculate yours, and how to cut it.
+- [Which delivered orders has your courier not paid you for?](https://taimoorproject.site/blog/courier-payment-reconciliation/): Find delivered COD orders your courier never paid for. Free spreadsheet formulas, a working demo, and a message to send your courier.
