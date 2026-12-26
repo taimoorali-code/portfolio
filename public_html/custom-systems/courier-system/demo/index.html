@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Courier payment matching, live demo | Taimoor Ali</title>
+<meta name="robots" content="noindex,follow">
+<meta property="og:title" content="Courier payment matching, live demo">
+<meta property="og:image" content="https://taimoorproject.site/assets/images/og-courier-system.png">
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0c0c10;--card:#191920;--line:#30303b;--ink:#f6f6f8;--mute:#a9a9b8;--l:#c6ff3d;--r:#ff7272}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1080px;margin:auto;padding:28px 16px 64px}
+h1,h2,b.n{font-family:"Inter Tight",Inter,sans-serif;font-weight:800;letter-spacing:-.025em;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,6vw,48px);max-width:17ch}h2{font-size:24px}p{margin:0;color:var(--mute);max-width:62ch}
+button,label.b{font:600 16px Inter,sans-serif;min-height:48px;padding:0 22px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+button.go{background:var(--l);color:#0c0c10;border-color:var(--l)}button[aria-pressed=true]{border-color:var(--l);color:var(--l)}
+button:disabled{opacity:.45;cursor:default}:focus-visible,label.b:focus-within{outline:3px solid var(--l);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<style>header{display:grid;gap:14px;margin-bottom:28px}
+.src{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:16px}
+.src div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}.src strong{display:block;font-size:18px}.src span{color:var(--mute);font-size:15px}
+#bar{height:10px;border-radius:5px;background:var(--card);overflow:hidden;margin:20px 0 8px}#bar i{display:block;height:100%;width:0;background:var(--l)}</style>
+<header><h1>Which orders has the courier not paid yet?</h1><p>Your orders and every courier report, matched by tracking number. This demo runs on made-up numbers: 200 cash on delivery orders, two couriers.</p></header>
+<section class="src" id="src"></section>
+<div class="row"><button class="go" id="go">Match all orders</button><button id="reset" hidden>Start again</button></div>
+<div id="bar"><i></i></div><p id="stat" role="status">Ready to match.</p>
+<style>.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:28px 0}
+.k div{background:var(--card);border-radius:18px;padding:18px 20px;color:var(--mute)}.k b.n{display:block;font-size:34px;color:var(--ink);margin-top:6px;white-space:nowrap}.k .bad{background:#43151a;color:#ffc4c4}.k .bad b{color:var(--r)}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-variant-numeric:tabular-nums}th{color:var(--mute);font-weight:500;font-size:14px}th,td{text-align:left;padding:13px 10px;border-bottom:1px solid var(--line)}th:last-child,td:last-child{text-align:right}
+@media(max-width:600px){table{font-size:14px}th,td{padding:12px 4px}.t{display:none}}</style>
+<section id="out" hidden><div class="k" id="k"></div>
+<div class="row" style="justify-content:space-between"><h2 id="ph"></h2><div class="row" id="f"></div></div>
+<table><thead><tr><th>Order</th><th class="t">Tracking number</th><th>Courier</th><th>Pending for</th><th>Amount</th></tr></thead><tbody id="tb"></tbody></table>
+<div class="row" style="margin-top:20px"><button class="go" id="cp">Copy report for courier</button><p id="cs" role="status"></p></div></section>
+<style>details{margin-top:44px;border-top:1px solid var(--line);padding-top:20px}summary{cursor:pointer;font-weight:600;font-size:18px;min-height:44px}details p{margin-bottom:14px}input[type=file]{position:absolute;opacity:0;width:1px;height:1px}footer{margin-top:44px;border-top:1px solid var(--line);padding-top:24px;display:grid;gap:8px}footer a{color:var(--l)}footer a.cta{background:var(--l);color:#0c0c10;font-weight:600;text-decoration:none;padding:12px 22px;border-radius:14px}</style>
+<details><summary>Try it with your own files</summary><p>Use CSV files. Orders need columns for order, tracking and amount, plus a delivery date if you have it. Courier reports need tracking and the cash on delivery amount paid. The files stay in your browser and are not sent anywhere.</p>
+<div class="row"><label class="b">Choose orders CSV<input type="file" id="fo" accept=".csv,text/csv"></label><label class="b">Choose courier CSVs<input type="file" id="fc" accept=".csv,text/csv" multiple></label></div><p id="fs" role="status" style="margin-top:14px"></p></details>
+<footer><h2>Want this set up for your store?</h2><p>This is one part of the courier system. I build it around your store, your couriers and the reports they send you.</p><div class="row" style="margin-top:8px"><a class="cta" href="/custom-systems/courier-system/#start">Tell me your problem</a><a href="/custom-systems/courier-system/">See setup and pricing</a></div></footer>
+</main><script>{
+const $=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);e.textContent=x;if(c)e.className=c;return e};
+const DAY=864e5,now=Date.now(),PEND={1050:9,1068:12,1083:7,1129:16,1162:11,1194:8};
+let PK=false;try{PK=Intl.DateTimeFormat().resolvedOptions().timeZone==='Asia/Karachi'}catch{}const CUR=PK?'PKR ':'$',U=PK?1:.01;let cur=CUR,orders,reports,res,flt='All',run=0;const money=n=>cur+Math.round(n).toLocaleString('en-US');
+function sample(){cur=CUR;orders=[];reports=[{name:'Courier A',rows:[]},{name:'Courier B',rows:[]}];
+ for(let i=0;i<200;i++){const id=1001+i,b=i>99,t=(b?'CB-':'CA-')+(48213077+i*3719);
+  orders.push({id:'#'+id,t,amt:2500*U,courier:b?'Courier B':'Courier A',d:now-(PEND[id]||4+i%9)*DAY});
+  reports[+b].rows.push({t,paid:PEND[id]?0:2500*U,fee:(b?240:260)*U})}}
+function show(){const s=$('src');s.replaceChildren();const add=(a,b)=>{const d=el('div','');d.append(el('strong',a),el('span',b));s.append(d)};
+ add('Store orders',orders.length+' orders');reports.forEach(r=>add(r.name+' report',r.rows.length+' parcels'));
+ $('out').hidden=true;$('reset').hidden=true;$('go').disabled=!orders.length||!reports.length;$('bar').firstChild.style.width=0;$('stat').textContent='Ready to match.'}
+const key=t=>String(t).replace(/[^a-z0-9]/gi,'').toLowerCase();
+function match(){const m=new Map();let fee=0;reports.forEach(r=>r.rows.forEach(x=>{const k=key(x.t),o=m.get(k)||{paid:0,name:r.name};o.paid+=x.paid;fee+=x.fee;m.set(k,o)}));
+ let gross=0,got=0;const pend=[];orders.forEach(o=>{const r=m.get(key(o.t)),p=r?r.paid:0;gross+=o.amt;got+=p;const g=o.amt-p;if(g>.5)pend.push({...o,gap:g,courier:r?r.name:o.courier||'Not in any report'})});
+ return{due:gross-fee,got:got-fee,fee,pend}}
+function draw(){const k=$('k');k.replaceChildren();[['Due after charges',res.due],['Received',res.got],['Still pending',res.pend.reduce((a,x)=>a+x.gap,0),'bad']].forEach(([a,n,c])=>{const d=el('div',a,c);d.append(el('b',money(n),'n'));k.append(d)});
+ const names=['All',...new Set(res.pend.map(x=>x.courier))];$('f').replaceChildren(...names.map(n=>{const b=el('button',n);b.setAttribute('aria-pressed',n===flt);b.onclick=()=>{flt=n;draw()};return b}));
+ const L=list();$('ph').textContent=L.length+(L.length===1?' order':' orders')+' pending';
+ $('tb').replaceChildren(...L.map(o=>{const r=el('tr','');r.append(el('td',o.id),el('td',o.t,'t'),el('td',o.courier),el('td',days(o)),el('td',money(o.gap)));return r}));$('cp').disabled=!L.length;$('cs').textContent=''}
+const list=()=>res.pend.filter(x=>flt==='All'||x.courier===flt).sort((a,b)=>(a.d||now)-(b.d||now));
+const days=o=>o.d?Math.max(0,Math.round((now-o.d)/DAY))+' days':'No date';
+$('go').onclick=()=>{const me=++run,n=orders.length,t0=performance.now(),T=matchMedia('(prefers-reduced-motion:reduce)').matches?1:1600;$('go').disabled=true;res=match();flt='All';
+ const st=()=>{if(me!==run)return;const p=Math.min(1,(performance.now()-t0)/T);$('bar').firstChild.style.width=p*100+'%';$('stat').textContent=Math.round(n*p)+' of '+n+' orders checked';
+  if(p<1)setTimeout(st,30);else{$('out').hidden=false;$('reset').hidden=false;draw()}};st()};
+$('reset').onclick=()=>{run++;sample();show();$('fs').textContent=''};
+$('cp').onclick=async()=>{const L=list(),x='Orders delivered but not yet paid\n\n'+L.map(o=>[o.id,o.t,o.courier,days(o),money(o.gap)].join(' | ')).join('\n')+'\n\nTotal pending: '+money(L.reduce((a,o)=>a+o.gap,0));
+ try{await navigator.clipboard.writeText(x);$('cs').textContent='Copied. Paste it into an email or message.'}catch{$('cs').textContent='Your browser blocked copying. Select the table and copy it.'}};
+function csv(s){const R=[];let r=[],c='',q=false;s=s.replace(/^\uFEFF/,'');for(let i=0;i<s.length;i++){const h=s[i];if(q){if(h==='"'){if(s[i+1]==='"'){c+=h;i++}else q=false}else c+=h}else if(h==='"')q=true;else if(h===','){r.push(c);c=''}else if(h==='\n'){r.push(c);R.push(r);r=[];c=''}else if(h!=='\r')c+=h}if(c||r.length){r.push(c);R.push(r)}return R.filter(r=>r.some(x=>x.trim()))}
+const num=x=>+String(x??'').replace(/[^0-9.-]/g,'')||0,col=(h,...rs)=>{for(const r of rs){const i=h.findIndex(x=>r.test(x));if(i>=0)return i}return-1};
+let own=null;function ready(){cur='';orders=own.o||[];reports=own.c||[];show();$('fs').textContent=!own.o?'Courier reports loaded. Now choose your orders CSV.':!own.c?'Orders loaded. Now choose your courier CSVs.':'Both loaded. Press Match all orders.'}
+const TR=/track|consignment|^cn\b|awb|waybill/i;
+$('fo').onchange=async e=>{const f=e.target.files[0];if(!f)return;run++;const[h,...R]=csv(await f.text()),t=col(h,TR),a=col(h,/cod|cash/i,/amount|total|price/i),i=col(h,/order|^name$|^id$/i),d=col(h,/deliver.*date|date.*deliver/i,/date/i);
+ if(t<0||a<0){$('fs').textContent='That file needs a tracking column and an amount column.';return}
+ own=own||{};own.o=R.map((r,n)=>({id:i<0?'Row '+(n+2):r[i],t:r[t]||'',amt:num(r[a]),d:d<0?0:Date.parse(r[d])||0})).filter(o=>o.t);e.target.value='';ready()};
+$('fc').onchange=async e=>{const F=[...e.target.files];if(!F.length)return;run++;const out=[];for(const f of F){const[h,...R]=csv(await f.text()),t=col(h,TR),a=col(h,/paid|cod|cash|collect/i,/amount/i),g=col(h,/charge|fee/i);
+ if(t<0||a<0){$('fs').textContent=f.name+' needs a tracking column and a paid amount column.';return}out.push({name:f.name.replace(/\.csv$/i,''),rows:R.filter(r=>r[t]).map(r=>({t:r[t],paid:num(r[a]),fee:g<0?0:num(r[g])}))})}own=own||{};own.c=out;e.target.value='';ready()};
+sample();show()}
+</script></body></html>

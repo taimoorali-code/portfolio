@@ -28,6 +28,8 @@ Client names on case studies marked "name changed, NDA" are changed to protect c
 - [Subscription Operations](https://taimoorproject.site/services/subscription-automation/): From $1,500
 - [Order & Fulfillment](https://taimoorproject.site/services/order-fulfillment-automation/): From $1,500
 - [Custom Apps & API](https://taimoorproject.site/services/shopify-apps/): From $2,500
+- [Custom Systems](https://taimoorproject.site/custom-systems/): one page per problem, with setup, timeline and pricing.
+- [Custom Courier System](https://taimoorproject.site/custom-systems/courier-system/): payment matching, returns tracking, order confirmation and courier comparison for cash on delivery stores. One-time price: one part $199, full system $699, multi-store or ERP from $1,500.
 - [Operations Partner](https://taimoorproject.site/services/operations-partner/): From $2,000 / month
 
 ## Client reviews (5.0 each, left on Upwork)
