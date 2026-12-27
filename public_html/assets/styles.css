@@ -165,7 +165,7 @@ em,.it{font-style:italic}
   .mobile-menu.open{transform:none;opacity:1;visibility:visible}
   .mobile-menu a{display:block;padding:13px 0;font-size:1.1rem;font-weight:500;border-bottom:1px solid var(--line)}
   .mobile-menu .mlabel{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);padding-top:20px}
-  .mobile-menu .btn{display:flex;justify-content:center;margin-top:26px;width:100%}
+  .mobile-menu .btn{display:flex;justify-content:center;margin:0 0 12px;width:100%}
 }
 
 /* ---------- hero ---------- */

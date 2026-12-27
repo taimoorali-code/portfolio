@@ -103,7 +103,7 @@ L = lambda href, text: f'<a href="{href}" rel="noopener" target="_blank">{text}<
 P1["body"] = f'''
 <p>When a COD parcel comes back, most sellers count it as one sale that didn't happen. That number is wrong, and usually by a lot.</p>
 <p>A return costs you courier fees in both directions. It burns the ad money you spent to get that order. It ties up stock, packing material and your team's time. And the parcels that do get delivered leave your cash sitting with the courier for days or weeks before it reaches your account.</p>
-<figure class="post-video"><video controls playsinline preload="none" poster="/assets/video/cod-returns-rto-thumbnail.jpg"><source src="/assets/video/cod-returns-rto-explained.mp4" type="video/mp4"></video><figcaption>Watch the full breakdown · 2 min 32 s</figcaption></figure>
+<figure class="post-video"><video controls playsinline preload="none" poster="/assets/video/cod-returns-rto-thumbnail.jpg"><source src="/assets/video/cod-returns-rto-explained.mp4?v=2" type="video/mp4"></video><figcaption>Watch the full breakdown · 2 min 32 s</figcaption></figure>
 
 <h2>What RTO means, and why COD makes it worse</h2>
 <p>RTO stands for Return to Origin. It is any parcel that leaves your warehouse but comes back to you instead of being delivered and paid for.</p>
