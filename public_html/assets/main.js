@@ -60,7 +60,7 @@
           ro.unobserve(e.target);
         }
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0, rootMargin: "0px 0px -40px 0px" }); // 0, not a ratio: a block taller than ~8 screens can never reach 12%
     reveals.forEach(function (el) { ro.observe(el); });
   } else {
     reveals.forEach(function (el) { el.classList.add("in"); });
