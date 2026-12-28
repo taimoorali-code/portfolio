@@ -19,7 +19,8 @@ Client names on case studies marked "name changed, NDA" are changed to protect c
 
 ## Services
 - [Operations Audit](https://taimoorproject.site/services/operations-audit/): From $249
-- [Inventory & Data Sync](https://taimoorproject.site/services/inventory-sync/): From $2,000
+- [Inventory & Data Sync](https://taimoorproject.site/services/inventory-sync/): sync app setup and SKU clean-up $199, custom two-way sync from $699, ERP or warehouse sync from $2,000
+- [Free Shopify SKU checker](https://taimoorproject.site/services/inventory-sync/sku-checker/): compares a Shopify product CSV with Etsy, eBay or Amazon listings and lists SKUs that are missing, used twice or spelled differently. Runs in the browser, no upload.
 - [ERP & Integrations](https://taimoorproject.site/services/erp-integrations/): From $2,500
 - [Shopify NetSuite Integration](https://taimoorproject.site/services/shopify-netsuite-integration/): From $2,500
 - [Shopify Cin7 Integration](https://taimoorproject.site/services/shopify-cin7-integration/): From $2,500
@@ -28,6 +29,9 @@ Client names on case studies marked "name changed, NDA" are changed to protect c
 - [Subscription Operations](https://taimoorproject.site/services/subscription-automation/): From $1,500
 - [Order & Fulfillment](https://taimoorproject.site/services/order-fulfillment-automation/): From $1,500
 - [Custom Apps & API](https://taimoorproject.site/services/shopify-apps/): From $2,500
+- [Custom Systems](https://taimoorproject.site/custom-systems/): one page per problem, with setup, timeline and pricing.
+- [Custom Courier System](https://taimoorproject.site/custom-systems/courier-system/): payment matching, returns tracking, order confirmation and courier comparison for cash on delivery stores. One-time price: one part $199, full system $699, multi-store or ERP from $1,500.
+- [Free courier payment demo](https://taimoorproject.site/custom-systems/courier-system/demo/): Free demo that matches online store orders to courier payment reports by tracking number and lists the unpaid cash on delivery orders. Use sample data or your own CSV files.
 - [Operations Partner](https://taimoorproject.site/services/operations-partner/): From $2,000 / month
 
 ## Client reviews (5.0 each, left on Upwork)
@@ -43,6 +47,14 @@ Client names on case studies marked "name changed, NDA" are changed to protect c
 - Book a call: https://taimoorproject.site/book/
 - Email: taimooralideveloper@gmail.com
 - LinkedIn: https://www.linkedin.com/in/taimoorali-shopify/
+
+## Full content
+- [All pages as plain text](https://taimoorproject.site/llms-full.txt)
+
+## Blog
+- [The real cost of COD returns](https://taimoorproject.site/blog/cod-returns-rto-cost/): A returned COD parcel costs far more than one lost sale. See every hidden cost of RTO, how to calculate yours, and how to cut it.
+- [Which delivered orders has your courier not paid you for?](https://taimoorproject.site/blog/courier-payment-reconciliation/): Find delivered COD orders your courier never paid for. Free spreadsheet formulas, a working demo, and a message to send your courier.
+- [Marketplace Connect is dropping Etsy. How to keep your stock in sync.](https://taimoorproject.site/blog/shopify-etsy-inventory-sync/): Shopify Marketplace Connect ends Etsy support in January 2027. A free SKU check, how to switch apps safely, and a checklist to avoid selling twice.
 
 # Full page content
 
@@ -150,12 +162,37 @@ From $1,500
 When no app fits.
 From $2,500
  Explore →
+ Build
+
+## Custom Systems
+Built around your store.
+From $199
+ Explore →
  Ongoing · retainer
 
 ## Operations Partner
 Ongoing, on retainer.
 From $2,000 / month
  Explore →
+
+By system
+
+## Shopify integrations by system.
+The systems I have connected to Shopify, with what usually breaks in each.
+
+Integration
+
+## Shopify NetSuite
+Orders, items and stock, plus Celigo flow fixes.Explore →Integration
+
+## Shopify Cin7
+Stock mismatches, SKU mapping and buy planning.Explore →Integration
+
+## Shopify Odoo
+Customer matching, B2B orders and connector repairs.Explore →Integration
+
+## Shopify Epicor
+Catalog, part numbers and vehicle fitment.Explore →
 
 ---
 Source: https://taimoorproject.site/services/erp-integrations/
@@ -167,6 +204,8 @@ Build
 ## Shopify ERP Integration That Ends Manual Data Entry
 
 If your team is re-keying orders, inventory, or customers between Shopify and your ERP or any other critical system you're paying for errors and lost hours every single day. I build the integrations that move that data automatically and reliably.
+
+From $2,500
 
 Book a Call →
 
@@ -201,6 +240,12 @@ Test, including failure cases
 Deploy & monitor
 Document & hand over
 
+## Pricing
+
+From $2,500
+
+Fixed-scope build, fixed quote before work starts
+
 ## Systems & integrations
 
 ▸Shopify APIs & webhooks
@@ -211,6 +256,25 @@ Document & hand over
 ▸Third-party APIs
  Book a Call →
  Proof: Velora Beauty, Shopify B2B and Odoo customer matching →
+
+By system
+
+## Shopify ERP integrations by system.
+Start with the page for your ERP. If yours is not here, the approach is the same as long as it has an API.
+
+Integration
+
+## Shopify NetSuite
+Orders, items and stock, plus Celigo flow fixes.Explore →Integration
+
+## Shopify Cin7
+Stock mismatches, SKU mapping and buy planning.Explore →Integration
+
+## Shopify Odoo
+Customer matching, B2B orders and connector repairs.Explore →Integration
+
+## Shopify Epicor
+Catalog, part numbers and vehicle fitment.Explore →
 
 Questions
 
@@ -231,6 +295,12 @@ Retries, alerts, and reconciliation: nothing fails silently or disappears.
 ## Custom or off-the-shelf?
 Off-the-shelf connectors when they fit, custom when they don't. The audit decides.
 
+## How do I stop duplicate data entry between Shopify and my ERP?
+Decide which system owns each type of record, then let an integration copy changes one way. Usually the ERP owns products, prices and stock, and Shopify owns the order. Once that is set, orders flow into the ERP and stock flows back, and nobody types the same record twice.
+
+## Can you integrate Shopify with SYSPRO, SAP or Syteline?
+These are possible where you have API access, and we confirm that before any build. My published case studies cover NetSuite, Odoo, Cin7, QuickBooks and Epicor, so for other ERPs I suggest a small pilot first, such as one-way stock or orders only.
+
 Inventory SyncCustom Apps & APIOperations Audit
 
 ---
@@ -240,11 +310,14 @@ Home / Services / Inventory & Data Sync
 
 Flagship build
 
-## Shopify Inventory Sync: One Source of Truth Across Every Channel
+## Shopify Inventory Sync with Your ERP and 3PL: One Source of Truth
 
 When Shopify, your ERP, your 3PL, your spreadsheets, and your marketplaces all disagree about how much stock you have, someone pays for it: in oversells, stockouts, manual reconciliation, and lost trust. I build the sync systems that make every system agree, automatically.
 
-Book a Call →
+From $2,000
+Only need an app set up? That's $199.
+
+Tell me your problem →Check your SKUs free
 
 ## You need this if…
 
@@ -277,24 +350,165 @@ Test against edge cases
 Deploy & monitor
 Document & hand over
 
+## Pricing
+
+From $2,000
+
+App setup is $199, a two-way sync starts from $699. See what each includes.
+
 ## Systems & integrations
 
 ▸Shopify Admin & GraphQL APIs
 ▸Webhooks
-▸ERP connectors
+▸ERP connectors: NetSuite, Cin7, Odoo, Epicor
 ▸3PL / WMS APIs
 ▸Google Sheets API
 ▸Marketplace channels
 ▸Background job queues
  Book a Call →
  Proof: WhisperSheet, 80% less manual inventory work →
+ Proof: Northlane Apparel, Shopify and Cin7 drift fixed →
+
+## Start with a free check.
+
+Sync apps use the SKU to match your products. Add two files and see which products are missing, used twice or spelled differently. The files stay in your browser.
+Open the free SKU checker →
+
+## How much does it cost?
+One-time prices in US dollars. You know the full price before we start.
+
+Two shops, one app
+
+## SKU check and app setup
+$199one-time
+For Shopify plus Etsy, eBay or Amazon, when a ready-made app is enough.
+Every SKU checked and matched in both shops
+Help choosing the app, its monthly fee is yours
+Your existing listings linked, not copied
+Tested with a real order before I hand over
+One sales channel, up to 500 SKUs
+30 days of fixes after handover
+Best if you sell in two places and pack orders yourself.Start with this →
+No app fits
+
+## Custom two-way sync
+From $699one-time
+Shopify plus one other system, such as a second store, a marketplace or Google Sheets.
+Stock updates both ways, with your rules
+Units held back where you want them
+An alert when an update fails
+A daily check that both sides still match
+It runs in your accounts and you own it
+30 days of fixes after handover
+Best if an app keeps getting your count wrong.Start with this →
+More systems
+
+## ERP or warehouse sync
+From $2,000one-time
+NetSuite, Cin7, Odoo, Epicor or a 3PL feeding your store and channels.
+One system holds the real count
+Several warehouses, stores or channels
+Bundles and shared parts
+Written rules for every conflict
+Monitoring, documentation and handover
+You get a fixed quote after the call.Start with this →
+
+Outside costs are app fees or hosting, paid by you directly. Some marketplaces must approve API access for a custom sync. If yours does, I tell you before you pay anything.
+
+Guide
+
+## How to sync inventory in Shopify: three options.
+
+## 1. Shopify's own locations
+
+If Shopify is the only place you sell and you count stock yourself, you do not need a sync at all. Set up each warehouse or shop as a location and let Shopify track it.
+
+## 2. An inventory sync app
+
+An app is the right choice for two or more stores, or a marketplace, with simple products and matching SKUs. It is quick to set up. It starts to struggle with bundles, an ERP it does not support, or rules such as holding back stock for wholesale. Selling on Etsy too? Marketplace Connect is dropping it in January 2027.
+
+## 3. A custom sync
+
+A custom sync is built around your own systems and rules. It makes sense when an ERP or 3PL holds the real count, when several warehouses feed several channels, or when a wrong number costs you more than the build.
+
+## Inventory sync conflict resolution: which number wins?
+
+Two systems will disagree sooner or later. Decide these four rules before anything is built:
+
+One owner per number. One system holds the real count. The others receive it.
+Send changes, not totals, for sales. "Minus one" is safe when two orders arrive together. Overwriting the total is not.
+Match on a fixed SKU map. Names change. A shared ID does not.
+Compare on a schedule. A daily check of both sides finds what a missed update left behind.
+
+## How a Shopify ERP inventory sync works
+
+Stock moves in two directions. Sales go from Shopify to the ERP. The real count goes from the ERP to Shopify. A third step checks both sides, because updates sometimes go missing.
+
+What happensWhich way it goesWhen
+A customer ordersShopify tells the ERP to reserve the stockWithin seconds, by webhook
+The warehouse receives or counts stockThe ERP sends the new number to ShopifyAs it happens, or every few minutes
+An update failsIt waits in a queue and is tried again. You get an alert.Right away
+Both sides are comparedDifferences go on a list, or are corrected by your rulesOnce a day
+
+I have connected Shopify with NetSuite, Cin7, Odoo and Epicor. For Northlane Apparel, the stock numbers had drifted because the same product was coded differently in two systems. I fixed the SKU map first, then the sync.
+
+## Which number should you sync?
+
+Shopify keeps several counts for each product at each location. Mixing them up is an easy way to sell the same unit twice.
+
+On hand. Everything physically there, including units already sold but not shipped.
+Committed. Units in open orders.
+Available. What you can still sell. Your shop and marketplaces should show this one.
+
+If the ERP sends on hand into the available field, units that are already sold go back on sale. If you sell quickly in several places, also hold a few units back. The Etsy guide shows how to split stock between two shops.
+
+## How to test an inventory sync before you trust it
+
+Run these on one product first, and write down what both systems show each time:
+
+Sell one unit. Both sides drop by exactly one.
+Cancel the order. The unit comes back once, not twice.
+Refund it with and without restocking.
+Sell the last unit in two places at the same minute.
+Change the count by hand in Shopify. Does the sync keep it, or overwrite it?
+Switch the connection off for ten minutes, sell something, then switch it on. The missed sale should catch up.
+Sell a bundle. Every part should drop.
+
+Check your SKUs before any of this. The free SKU checker finds the ones that won't match.
+
+## Have a custom sync already? Check it before 16 January 2027.
+
+Shopify retires version 2026-01 of its API in January 2027. Developers report the date as 16 January. After that, Shopify answers old apps with the next version, 2026-04. That version has new rules for stock updates, and code that doesn't follow them can fail.
+
+This has been tested. The developers of an open-source Odoo connector tried their old stock update on 2026-04, and every one failed until they fixed it.
+
+Ask whoever built your sync these three questions:
+
+Which Shopify API version does it use? Anything called 2026-01 or older needs a look.
+Do its stock updates send changeFromQuantity and an @idempotent key?
+Who gets an alert if stock stops updating?
+
+App Store apps are the app maker's job. This is about syncs built for you, including ones made in n8n or Make with their own API calls.
+Ask me to check yours →
 
 Questions
 
 ## Common questions
 
 ## How much does a Shopify inventory sync cost?
-Inventory sync builds start from $2,000 (USD). The final price depends on how many systems, locations and custom rules are involved, and you get a fixed quote before work starts.
+Setting up a ready-made sync app and cleaning your SKUs costs $199 for one sales channel and up to 500 SKUs. A custom sync between Shopify and one other system starts from $699. A sync with an ERP, 3PL or several warehouses starts from $2,000. You get a fixed quote in US dollars before work starts.
+
+## Is real-time inventory sync between Shopify and an ERP possible?
+Yes. Sales and stock changes are pushed as they happen through Shopify webhooks and ERP events or short polling intervals, and a scheduled reconciliation runs as a backstop so any missed update is caught and corrected.
+
+## Why build a custom sync instead of using an inventory sync app?
+Apps work well for simple setups. A custom sync makes sense when you have an ERP or 3PL the app does not support, bundles or kits, several warehouses, or custom rules for which system wins. It is built around your data instead of forcing your data into the app.
+
+## Can you sync Shopify inventory with NetSuite, Cin7, Odoo or SAP?
+Yes, if the system exposes an API. NetSuite, Cin7, Odoo and Epicor are systems I have already integrated with Shopify. SAP and other ERPs follow the same approach through their APIs.
+
+## Why does Shopify show stock that the warehouse does not have?
+Usually a sync that failed silently, SKUs coded differently between systems, or bundles that do not reduce component stock. A shared SKU map, error alerts and a daily count reconciliation fix most cases.
 
 ## Real-time or scheduled?
 It depends on your volume and risk tolerance. We decide in the audit. Both are supported.
@@ -311,7 +525,87 @@ Yes. Multi-store, multi-location, and multi-warehouse sync are core to this work
 ## Will it break when I scale?
 It's built for scale: queues, idempotency, retries, and monitoring keep it reliable as volume grows.
 
-ERP IntegrationsFulfillment AutomationOperations Audit
+Shopify Cin7Shopify NetSuiteERP IntegrationsFulfillment AutomationOperations Audit
+
+## What's going wrong with your stock?
+Write it the way you'd say it. Then pick a time, and we'll start from your problem.
+30-minute call, free.
+If an app will do the job, I'll say so.
+You leave with a price and a next step.
+
+## Pick a time
+
+Calendar not loading? Open the booking page →
+
+---
+Source: https://taimoorproject.site/services/inventory-sync/sku-checker/
+
+Home / Inventory Sync / SKU checker
+
+## Free Shopify SKU checker for Etsy, eBay and Amazon
+
+See which products won't sync before you connect an app. Add your two files and get every SKU that is missing, used twice or spelled differently.
+
+1. Shopify productsThe CSV from Products, ExportChoose file
+2. Etsy, eBay or Amazon listingsThe CSV of your live listingsChoose file
+
+Your files stay in your browser. Nothing is uploaded.
+
+## Example resultMade-up products, so you can see how it works
+
+SKUProductResultWhat to do
+
+Download this listStart again
+
+Don't want to fix these by hand? I clean up the SKUs, set up the right app and test it with a real order. $199, one-time.Get help with this →
+
+## Where do I get the two files?
+
+## Shopify
+In your Shopify admin, open Products, choose Export, and pick all products. If the file comes by email, download it from there.
+
+## Etsy
+Open Shop Manager, then Settings, Options and Download Data. Download the CSV under Currently for Sale Listings.
+
+## eBay and Amazon
+Download your active listings report. Any CSV or text file works if it has a SKU column.
+
+## Stock counts
+If both files have a quantity, the checker compares them too. Shopify leaves quantities out of the product file when you use more than one location.
+
+## What the results mean
+
+Match. The same SKU is in both files, once. This product is ready to sync.
+No SKU. The product has nothing for an app to match on. Add one, the same in both shops.
+Used twice. Two products share a SKU, so a sale of one can lower the stock of the other.
+Spelled differently. For example MUG-RED and mug red. They look the same to you, but an app may treat them as two products.
+Only in one shop. Fine if you sell it in one place. If you sell it in both, the SKU is wrong or missing on one side.
+Different stock. The two shops show different counts for the same SKU. Count the shelf before you turn on a sync.
+
+## What to do after the check
+Fix the SKUs first, then connect the app, then test with one product. If you're moving away from Shopify Marketplace Connect, follow the step-by-step guide to switching your Etsy sync. Etsy support in that app ends in January 2027.
+
+If a warehouse or an ERP also changes your stock, an app may not be enough. See how I build an inventory sync and what it costs.
+
+## Common questions
+
+## Is the SKU checker free?
+Yes. There is no sign-up and no limit on how often you use it.
+
+## Do you see my product files?
+No. The files are read inside your browser and are not sent to me or anyone else.
+
+## Why do my SKUs need to match?
+Sync apps use the SKU to know that two listings are the same product. If the SKU is missing, repeated or spelled differently, the app can link the wrong items or skip them, and the stock count goes wrong.
+
+## Can two products share one SKU?
+Only if they really share the same stock, and only if your sync app supports it. If they are different products, give each one its own SKU.
+
+## Does it work with eBay and Amazon files?
+Yes, if the report has a SKU column. It reads comma, tab and semicolon separated files, and column names such as Custom label (SKU) and seller-sku.
+
+## Does it change anything in my shop?
+No. It only reads the two files and shows you a list. You make the changes yourself, or ask me to do it.
 
 ---
 Source: https://taimoorproject.site/services/operations-audit/
@@ -324,7 +618,9 @@ Start here
 
 Before you build anything, you need to know what's actually broken. The Operations Audit maps your entire ecommerce back office: Shopify, ERP, 3PL, subscriptions, spreadsheets, and every handoff between them, and hands you a prioritized roadmap of what to automate first, what it's worth, and what it takes.
 
-Book a Call →
+From $249
+
+Book a Call →See pricing
 
 ## You need this if…
 
@@ -354,6 +650,12 @@ Systems mapping
 Opportunity analysis
 Roadmap delivery & walkthrough
 
+## Pricing
+
+From $249
+
+One-time fixed fee
+
 ## Systems & integrations
 
 ▸Shopify / Shopify Plus
@@ -365,6 +667,62 @@ Roadmap delivery & walkthrough
 ▸Your existing app stack
  Book a Call →
  Proof: WhisperSheet →
+
+Pricing
+
+## Audit pricing.
+One-time fixed fees in USD. You know the price before we start.
+
+ Focused
+
+## Quick Audit
+
+$249one-time
+
+One workflow or one system connection, checked closely.
+
+One data flow, such as Shopify to your ERP or 3PL
+Top 10 fixes, ranked by impact
+Short written report
+30-minute walkthrough call
+
+Best for one problem you can already point to.
+ Book a Call →
+
+ Full audit
+
+## Operations Audit
+
+$749one-time
+
+Your whole back office, mapped end to end.
+
+Systems and data-flow audit
+Manual-work inventory
+Integration gap analysis
+Prioritized automation roadmap
+Target architecture diagram
+60-minute walkthrough call
+
+Best for growing brands with several tools that don't agree.
+ Book a Call →
+
+ Complex setups
+
+## Multi-System Audit
+
+$1,999one-time
+
+For several stores, warehouses or channels.
+
+Everything in the Operations Audit
+Up to three stores, warehouses or channels
+Cross-system gap analysis
+Phased build plan across every system
+Two 60-minute calls
+
+Best for multi-store, multi-warehouse or B2B plus DTC brands.
+ Book a Call →
 
 Questions
 
@@ -401,6 +759,8 @@ Ongoing · retainer
 
 Operations don't stop evolving once a build ships: new channels, new tools, new edge cases, and the constant need to keep integrations healthy. The Operations Partner retainer gives growing brands ongoing access to the person who knows their systems.
 
+From $2,000 / month
+
 Book a Call →
 
 ## You need this if…
@@ -429,6 +789,12 @@ Priority response
 Onboarding & systems handover
 Monthly cadence: priorities, builds, reviews
 Continuous monitoring
+
+## Pricing
+
+From $2,000/ month
+
+Up to 40 hours a month
 
 ## Systems & integrations
 
@@ -469,6 +835,8 @@ Build
 
 From checkout to doorstep, without anyone touching a spreadsheet. Every order your team processes by hand is a cost and a chance for error. I automate order routing, fulfillment workflows, 3PL and warehouse handoffs, and the exceptions that usually need a human.
 
+From $1,500
+
 Book a Call →
 
 ## You need this if…
@@ -499,6 +867,12 @@ Design the routing rules
 Build the automations
 Test the exceptions
 Deploy & monitor
+
+## Pricing
+
+From $1,500
+
+Fixed-scope build, fixed quote before work starts
 
 ## Systems & integrations
 
@@ -543,6 +917,8 @@ Build
 
 When no app does what you need, I build the one that does. Sometimes the operational problem doesn't have an app, or the apps that exist create as much chaos as they solve. I design and build custom Shopify apps and API integrations engineered around your specific operation, owned by you, and built to scale.
 
+From $2,500
+
 Book a Call →
 
 ## You need this if…
@@ -573,6 +949,12 @@ Build the app
 Test thoroughly
 Deploy
 Document & hand over
+
+## Pricing
+
+From $2,500
+
+Fixed-scope build, fixed quote before work starts
 
 ## Systems & integrations
 
@@ -607,6 +989,297 @@ Yes via the Operations Partner retainer.
 ERP IntegrationsInventory SyncOperations Partner
 
 ---
+Source: https://taimoorproject.site/services/shopify-cin7-integration/
+
+Home / Services / ERP & Integrations / Cin7
+
+Build
+
+## Shopify Cin7 Integration
+
+Cin7 and Shopify are supposed to agree on stock. When they don't, you oversell, reorder the wrong products, and someone ends up checking numbers by hand. I find where the two drift apart, fix it at SKU level, and build the parts the standard connection does not cover.
+
+From $2,500
+
+Book a Call →
+
+## You need this if…
+
+Cin7 and Shopify show different stock for the same SKU.
+New variants appear in one system but not the other.
+Bundles or kits do not reduce component stock.
+Your reports or buy plan run on numbers nobody trusts.
+You need Cin7 data in a dashboard, database or spreadsheet.
+
+## What moves between the systems
+
+Cin7 to Shopify: Available stock, new products and variants, tracking
+Shopify to Cin7: Orders, customers, returns
+Cin7 to your reporting: Stock and sales data for dashboards and buy plans
+
+## Why Cin7 and Shopify stock stops matching
+
+In my experience the cause is usually mapping, not the connection itself. A variant coded slightly differently in one system looks like a different product to a sync, so it is skipped or duplicated without an error.
+That is why I start with a shared SKU map. Every variant in Shopify is matched to one product in Cin7, mismatches are listed, and only then is the sync trusted again. After that, a regular comparison of counts in both systems catches new drift early.
+
+## When the built-in connection is enough
+
+If you have one store, one or two locations and simple products, the standard Cin7 connection to Shopify may be all you need, and I will tell you so. Custom work is worth paying for when you need reporting, buy planning, custom rules for which location sells to which channel, or data that has to reach a third system.
+
+## Pricing
+
+From $2,500
+
+Fixed-scope build, fixed quote before work starts
+
+## Systems & integrations
+
+▸Cin7 Core & Cin7 Omni APIs
+▸Shopify Admin API & webhooks
+▸SKU mapping & reconciliation
+▸Supabase / Postgres reporting
+▸Buy-planning automation
+▸Alerts on mismatches
+ Book a Call →
+ Proof: Northlane Apparel, Shopify and Cin7 drift fixed →
+
+Questions
+
+## Common questions
+
+## How much does a Shopify Cin7 integration cost?
+Custom builds start from $2,500 (USD). If you only need to find out why the numbers do not match, the $249 Quick Audit covers that one connection.
+
+## Do you work with both Cin7 Core and Cin7 Omni?
+Yes. They are different products with different APIs, so the first step is confirming which one you run and what your plan gives access to.
+
+## Can you automate reordering from Cin7 data?
+Yes, once the stock data is reliable. I have built buy planning on top of reconciled Cin7 data, so reorder suggestions use the same numbers the rest of the team sees.
+
+## Will my store go offline while you fix the sync?
+No. The mapping and checks run alongside the live setup, and changes are tested on a small group of SKUs before they are applied to the full catalog.
+
+Inventory SyncAll ERP IntegrationsOperations Audit
+
+---
+Source: https://taimoorproject.site/services/shopify-epicor-integration/
+
+Home / Services / ERP & Integrations / Epicor
+
+Build
+
+## Shopify Epicor Integration
+
+Epicor and Shopify describe products in very different ways, so an export and upload rarely works. I build the layer in between: it reads your Epicor data through the API, maps it to Shopify's structure, and updates products without creating duplicates.
+
+From $2,500
+
+Book a Call →
+
+## You need this if…
+
+Your catalog lives in Epicor and is rebuilt by hand in Shopify.
+Part numbers, manufacturers or images are missing online.
+Vehicle fitment needs to be searchable, not buried in a description.
+Imports create duplicate products.
+The full catalog is too large to move in one go.
+
+## What moves between the systems
+
+Epicor to Shopify: Products, part numbers, manufacturers, images, fitment
+Middleware: Mapping, duplicate checks, missing-data flags
+Scoped per system: Stock, prices and orders, once API access is confirmed
+
+## Start with one product line
+
+A pilot is the safest way into an Epicor to Shopify integration. We pick one manufacturer or category, run it end to end, and check titles, part numbers, images and fitment in a real store before touching the rest of the catalog.
+It also gives you a real number for the full job. Catalog projects are hard to quote from the outside, because the effort depends on how clean the source data is.
+
+## What I have done with Epicor, and what I have not
+
+My Epicor work so far is on the catalog side: authentication, product and manufacturer data, images, and vehicle fitment for automotive parts. Order and stock flows between Epicor and Shopify follow the same approach I use with NetSuite, Cin7 and Odoo, but they depend on which Epicor product you run and what its API exposes. We confirm that before you commit to a build.
+
+## Pricing
+
+From $2,500
+
+Fixed-scope build, fixed quote before work starts
+
+## Systems & integrations
+
+▸Epicor API authentication
+▸Middleware database
+▸Shopify Admin API
+▸Fitment & manufacturer mapping
+▸Duplicate-safe updates
+▸Missing-mapping reports
+ Book a Call →
+ Proof: Forma Living, Epicor to Shopify catalog pilot →
+
+Questions
+
+## Common questions
+
+## How much does a Shopify Epicor integration cost?
+Builds start from $2,500 (USD), usually as a pilot on one product line. The full catalog is quoted after the pilot, when the state of the data is known.
+
+## Which Epicor products can connect to Shopify?
+Any that expose an API you have access to. Epicor sells several different systems, so the first step is confirming yours, its version and your API credentials.
+
+## Can vehicle fitment data be used for search in Shopify?
+Yes, if it is stored as structured data and not as text. Once mapped, it can power year, make and model filters on the storefront.
+
+## Does this work on Shopify Plus?
+Yes. The integration uses the Shopify Admin API, which is available on standard plans and on Plus.
+
+Shopify ERP Inventory SyncAll ERP IntegrationsCustom Apps & APIOperations Audit
+
+---
+Source: https://taimoorproject.site/services/shopify-netsuite-integration/
+
+Home / Services / ERP & Integrations / NetSuite
+
+Build
+
+## Shopify NetSuite Integration
+
+If your team updates a product in NetSuite and then again in Shopify, the two will drift. I connect Shopify and NetSuite so orders, stock, items and customers move between them on their own, and I fix integrations that already exist but keep failing.
+
+From $2,500
+
+Book a Call →
+
+## You need this if…
+
+Orders are typed into NetSuite by hand.
+Stock in Shopify is behind what NetSuite shows.
+Item records are edited in two places.
+A Celigo flow or connector fails and nobody knows until a customer complains.
+Refunds and fulfillments never make it back to the ERP.
+
+## What moves between the systems
+
+Shopify to NetSuite: Orders, customers, refunds
+NetSuite to Shopify: Items, prices, available stock, fulfillment and tracking
+
+## Which system should own what
+
+The most common reason a Shopify and NetSuite integration goes wrong is that nobody decided which system owns each field. When both sides can edit the same value, the last update wins, and it is often the wrong one.
+A setup that works for most brands: NetSuite owns items, cost, base pricing and available stock. Shopify owns the order at the moment of checkout, plus storefront content such as images and descriptions. Customers are created from Shopify and matched to existing NetSuite records by a stored ID, not by name.
+
+## Connector or custom build
+
+A connector such as Celigo is a good choice when your flows are standard. A custom build makes sense when you have rules the connector cannot express, such as unusual item structures, several subsidiaries or pricing logic that lives in NetSuite. Often the answer is in between: keep the connector and replace the one flow that keeps breaking.
+
+## Pricing
+
+From $2,500
+
+Fixed-scope build, fixed quote before work starts
+
+## Systems & integrations
+
+▸Shopify Admin API & webhooks
+▸NetSuite REST API
+▸SuiteScript & saved searches
+▸Celigo flows
+▸Field mapping & stored IDs
+▸Retries, logging & alerts
+ Book a Call →
+ Proof: Meridian Supply Co., Shopify and NetSuite connected →Proof: Summit Outdoors, custom admin on NetSuite data →
+
+Questions
+
+## Common questions
+
+## How much does a Shopify NetSuite integration cost?
+Builds start from $2,500 (USD). The price depends on how many record types move, how many subsidiaries or locations you have, and any custom rules. You get a fixed quote before work starts.
+
+## Can you fix an existing Celigo flow instead of rebuilding?
+Yes. I have worked on custom Celigo flows between Shopify and NetSuite. If the flow is sound and one step is failing, fixing that step is usually faster and cheaper than a rebuild.
+
+## Is real-time stock from NetSuite to Shopify possible?
+Close to it. Stock changes are pushed on an event or a short interval, and a scheduled reconciliation compares both sides to catch anything missed.
+
+## Will old orders be imported?
+Only if you need them. Most brands start from a cut-off date and keep earlier orders where they are, which avoids duplicate revenue records.
+
+All ERP IntegrationsInventory SyncOperations Audit
+
+---
+Source: https://taimoorproject.site/services/shopify-odoo-integration/
+
+Home / Services / ERP & Integrations / Odoo
+
+Build
+
+## Shopify Odoo Integration
+
+Most Shopify to Odoo problems are matching problems: the order arrives, but on the wrong customer or the wrong product. I set up the integration so every record lands where it should, and I repair connectors that are creating duplicates.
+
+From $2,500
+
+Book a Call →
+
+## You need this if…
+
+Odoo is full of duplicate customers created by the connector.
+B2B orders land on the wrong company account.
+Order lines do not match Odoo products.
+Stock in Odoo and Shopify disagrees.
+Errors reach accounting before anyone notices.
+
+## What moves between the systems
+
+Shopify to Odoo: Orders, customers and companies, payments, refunds
+Odoo to Shopify: Stock, prices, delivery status
+Held for review: Anything that cannot be matched with confidence
+
+## How to stop duplicate customers in Odoo
+
+Many connectors match customers by email. That works for simple retail orders, and breaks quickly in B2B, where several buyers share a company account, people change address, and one person can order for more than one business.
+The fix is to store the Odoo customer ID on the Shopify customer and check that first. Email is only a fallback. If neither gives a confident match, the order waits in a short review queue instead of being attached to a guess.
+
+## Keep the connector or replace it
+
+If your Odoo connector handles most orders correctly, it is usually worth keeping and correcting. I replace it only when its matching or field rules cannot be changed. Products are linked by mapping each Shopify SKU to the Internal Reference in Odoo, so order lines reach the right item either way.
+
+## Pricing
+
+From $2,500
+
+Fixed-scope build, fixed quote before work starts
+
+## Systems & integrations
+
+▸Shopify B2B companies & customers
+▸Shopify metafields
+▸Odoo external API
+▸Webkul & other connectors
+▸SKU to Internal Reference mapping
+▸Unmatched-order review queue
+ Book a Call →
+ Proof: Velora Beauty, Shopify B2B and Odoo matching fixed →
+
+Questions
+
+## Common questions
+
+## How much does a Shopify Odoo integration cost?
+Builds start from $2,500 (USD). A diagnosis of one existing connector is covered by the $249 Quick Audit. You get a fixed quote before any build starts.
+
+## Can you fix the Webkul Odoo Shopify connector?
+Yes. I have reworked customer matching around the Webkul connector so orders link by stored ID first, with email as a fallback and a queue for anything unclear.
+
+## Does it work with Shopify B2B?
+Yes. Company accounts, locations and several buyers per company are the cases where matching by ID matters most.
+
+## Can you clean up duplicates that already exist?
+Yes. Duplicates are listed and reviewed with you before anything is merged, because merged records in Odoo can affect past invoices.
+
+Shopify ERP Inventory SyncAll ERP IntegrationsOrder & FulfillmentOperations Audit
+
+---
 Source: https://taimoorproject.site/services/subscription-automation/
 
 Home / Services / Subscription Operations
@@ -616,6 +1289,8 @@ Build
 ## Shopify Subscription Operations & Automation
 
 Subscriptions are where operational complexity hides: failed payments, swaps, skips, dunning, fulfillment timing, and data that has to stay perfect across systems. I automate the operations underneath your subscription program so it scales without a person babysitting every edge case.
+
+From $1,500
 
 Book a Call →
 
@@ -648,6 +1323,12 @@ Build the workflows
 Test the edge cases
 Deploy & monitor
 
+## Pricing
+
+From $1,500
+
+Fixed-scope build, fixed quote before work starts
+
 ## Systems & integrations
 
 ▸Recharge / Shopify subscription APIs
@@ -679,6 +1360,206 @@ It removes the operational friction failed payments, delays that causes avoidabl
 Yes, keeping subscription, fulfillment, and finance data aligned.
 
 Fulfillment AutomationERP IntegrationsOperations Partner
+
+---
+Source: https://taimoorproject.site/custom-systems/
+
+Home / Custom Systems
+
+## Custom systems for online stores.
+Each page covers one problem from start to finish: what gets built, how long it takes, and what I need from you. Read it, then decide.
+
+## Courier system
+
+For stores that ship cash on delivery and spend too much time checking on couriers.
+
+Payment matching. Which delivered orders have not been paid?
+Returns tracking. Which returns never came back to me?
+Order confirmation. Which orders should I not ship yet?
+Courier comparison. Which courier works best in each city?
+See how it works →Open the demo
+
+## Inventory sync system
+
+For stores that sell the same stock on Shopify and somewhere else, and keep getting the count wrong.
+
+Free SKU checker. Which products won't sync?
+App setup. Can a ready-made app do this for me?
+Custom sync. What if no app fits how I work?
+See how it works →Check your SKUs free
+
+## How every system gets built
+
+First
+
+## You describe the problem
+On a free call, in your own words.
+Then
+
+## You get a fixed plan
+What will be built, the dates, and the price, in writing.
+Last
+
+## You own it
+It runs in your accounts, and your team knows how to use it.
+
+## Common questions
+
+## What is a custom system?
+It is software set up for one business and its own process. It connects the tools you already use, such as your store, couriers and spreadsheets, so your team stops moving data by hand.
+
+## When is an app the better choice?
+When an app already does what you need the way you need it. A custom system is for the gap that apps leave, or for work spread across several tools.
+
+## What if my problem isn't listed here?
+Tell me about it on a free call. If I can build it, you get a fixed quote. If an app would do the job, I'll tell you which kind to look for.
+
+---
+Source: https://taimoorproject.site/custom-systems/courier-system/
+
+Home / Custom Systems / Courier System
+
+## A courier system built around your store.
+
+I'm Taimoor Ali. I build custom courier systems for online stores that ship cash on delivery. It shows which orders are unpaid, which returns are missing, which orders to hold, and which courier works best for you.
+
+Built and handed over in about one to three weeks.
+
+Tell me your problem →Try the free demo
+
+## What does the system do?
+It has four parts. Take one, or take all four in one dashboard.
+
+## Payment matching
+Which delivered orders have not been paid?
+Every order is matched to the courier's payment report by tracking number. You see what was due, what came in, and the exact orders still pending or paid short.
+
+## Returns tracking
+Which returns never came back to me?
+Every returned parcel is followed until someone on your team marks it received. Anything the courier shows as returned but you never got stays on the list.
+
+## Order confirmation
+Which orders should I not ship yet?
+The customer gets a message to confirm the order and address. Confirmed orders move ahead. No reply, wrong address or a repeat refuser goes to a list for your team to check.
+
+## Courier comparison
+Which courier works best in each city?
+Delivery rate, return rate, delivery days, payment days and charges, side by side for each courier and city, from your own orders.
+
+Payment matching has a working demo on sample orders. Open the demo →
+
+## How does the setup work?
+This is the usual plan for the full system. One part follows the same steps in about one week.
+
+Before we start
+
+## Free call
+You show me how you work today. I tell you what to build, or that you don't need it.
+Days 1 to 3
+
+## Files and access
+You send one order export and one report from each courier. I write down exactly what will be built.
+Days 4 to 12
+
+## Build
+I build the parts and share a working link early, so you can correct things while it's easy.
+Days 13 to 15
+
+## Test and handover
+We run it on your real orders together. Your team gets a call and a short written guide.
+
+## What I need from you
+An order export from your store
+A recent report from each courier
+One person who knows the daily process
+About two hours of your time in total
+
+## What is not included
+Hosting and message charges, which you pay directly
+Collecting money from the courier for you
+Automatic report downloads, if your courier doesn't allow them
+New features after handover, which I quote first
+
+## How much does it cost?
+One-time prices in US dollars. You know the full price before we start.
+
+One problem, solved
+
+## One part
+$199one-time
+Pick the one part that hurts most right now.
+Any one of the four parts
+One store, up to four couriers
+Set up around your own files and process
+Handover call and a short written guide
+30 days of fixes after handover
+Best if you already know what the problem is.Start with this →
+The whole thing
+
+## Full courier system
+$699one-time
+All four parts, working from one dashboard.
+Payment matching
+Returns tracking
+Order confirmation
+Courier comparison
+Orders pulled in from your store
+30 days of fixes after handover
+Best if you ship every day with more than one courier.Start with this →
+Larger setups
+
+## Multi-store or ERP
+From $1,500one-time
+The full system, connected to the rest of your business.
+Everything in the full system
+Several stores or warehouses
+Connection to your ERP or accounting
+Custom reports for your team
+You get a fixed quote after the call.Start with this →
+
+Outside costs are hosting, and message charges if you use WhatsApp confirmation. Both are in your own name and listed in your quote.
+
+## Should you use an app or get it built?
+ Ready-made appCustom systemStarting costLow monthly feeOne-time feeTime to startSame dayAbout one to three weeksFitYou follow the app's processBuilt around your process and filesWhere you sellUsually one platformShopify, WooCommerce, spreadsheets or a mixIf you stop payingIt stops workingIt is yours and keeps running on your hostingChangesYou wait for the app makerI quote it and add it
+
+Similar work I've done: INK, a verified delivery system with a warehouse dashboard connected to Shopify.
+
+## What's actually going wrong?
+
+Write it the way you'd say it. Then pick a time, and we'll start from your problem.
+
+30-minute call, free.
+I tell you honestly if you need this or not.
+You leave with a price and a next step.
+
+## Pick a time
+
+Calendar not loading? Open the booking page →
+
+## Common questions
+
+## Who can build a custom courier system for my online store?
+I can. I'm Taimoor Ali, a freelance engineer who connects online stores with couriers, spreadsheets and ERP systems. You deal with me from the first call to the handover.
+
+## How long does it take?
+One part usually takes about one week. The full system usually takes about three weeks. You get the exact dates in writing before we start.
+
+## Is there a monthly fee?
+Not to me. The system runs on a small hosting account in your own name, and you pay the hosting company directly. If you use WhatsApp for order confirmation, the messaging provider may charge per message. I list these costs in your quote before you pay anything.
+
+## Which couriers and stores does it work with?
+Any courier that lets you download a report with tracking numbers, including TCS, Leopards, PostEx, Trax and M&P. For orders, it works with Shopify, WooCommerce, or a spreadsheet.
+
+## Should I use an app instead?
+If you sell only on Shopify and an app already covers your couriers and your problem, use the app. It will be cheaper to start. A custom system makes sense when the app doesn't fit how you work, or when you sell outside Shopify.
+
+## What happens after the 30 days?
+The system is yours and keeps running. If you want changes later, I quote them separately before doing any work.
+
+## Will you see my customers' data?
+I start with sample files that have names and phone numbers removed. If the finished system needs live orders, it uses its own login that you can switch off at any time.
+
+All custom systemsHow to find unpaid COD ordersThe real cost of COD returns
 
 ---
 Source: https://taimoorproject.site/results/atlas-nutrition-shopify-quickbooks-tax-sync/
@@ -816,7 +1697,7 @@ A pilot proves the full path on one product line, including fitment mapping and 
 Keep exploring
 
 ## Facing a similar problem?
-ERP & IntegrationsInventory & Data SyncMeridian Supply Co. case studyNorthlane Apparel case study
+Shopify Epicor IntegrationERP & IntegrationsInventory & Data SyncMeridian Supply Co. case studyNorthlane Apparel case study
 
 ---
 Source: https://taimoorproject.site/results/ink/
@@ -943,7 +1824,7 @@ It depends on the data type. Usually the ERP owns products, pricing and stock, a
 Keep exploring
 
 ## Facing a similar problem?
-ERP & IntegrationsCustom Apps & APISummit Outdoors case studyForma Living case study
+Shopify ERP Inventory SyncShopify NetSuite IntegrationERP & IntegrationsCustom Apps & APISummit Outdoors case studyForma Living case study
 
 ---
 Source: https://taimoorproject.site/results/neesh/
@@ -1066,7 +1947,7 @@ Yes, once the stock data is reliable. In this project the buy plan reads from th
 Keep exploring
 
 ## Facing a similar problem?
-Inventory & Data SyncERP & IntegrationsWhisperSheet case studyMeridian Supply Co. case study
+Shopify Cin7 IntegrationInventory & Data SyncERP & IntegrationsWhisperSheet case studyMeridian Supply Co. case study
 
 ---
 Source: https://taimoorproject.site/results/summit-outdoors-react-admin-netsuite/
@@ -1134,7 +2015,7 @@ Yes. In this project the React admin's backend works with Shopify product and me
 Keep exploring
 
 ## Facing a similar problem?
-Custom Apps & APIERP & IntegrationsMeridian Supply Co. case studyVelora Beauty case study
+Shopify NetSuite IntegrationCustom Apps & APIERP & IntegrationsMeridian Supply Co. case studyVelora Beauty case study
 
 ---
 Source: https://taimoorproject.site/results/velora-beauty-shopify-b2b-odoo-customer-matching/
@@ -1207,7 +2088,7 @@ Each Shopify SKU is mapped to the product's Internal Reference in Odoo, so order
 Keep exploring
 
 ## Facing a similar problem?
-ERP & IntegrationsOrder & FulfillmentAtlas Nutrition case studyMeridian Supply Co. case study
+Shopify Odoo IntegrationERP & IntegrationsOrder & FulfillmentAtlas Nutrition case studyMeridian Supply Co. case study
 
 ---
 Source: https://taimoorproject.site/results/whispersheet/
@@ -1271,129 +2152,538 @@ Keep exploring
 Inventory & Data SyncCustom Apps & APINorthlane Apparel case studyINK case study
 
 ---
-Source: https://taimoorproject.site/services/shopify-netsuite-integration/
+Source: https://taimoorproject.site/blog/cod-returns-rto-cost/
 
-## Shopify NetSuite Integration
+Home / Blog / COD returns
 
-If your team updates a product in NetSuite and then again in Shopify, the two will drift. I connect Shopify and NetSuite so orders, stock, items and customers move between them on their own, and I fix integrations that already exist but keep failing.
+Blog · Ecommerce operations
 
-- Orders are typed into NetSuite by hand.
-- Stock in Shopify is behind what NetSuite shows.
-- Item records are edited in two places.
-- A Celigo flow or connector fails and nobody knows until a customer complains.
-- Refunds and fulfillments never make it back to the ERP.
+## The real cost of COD returns
 
-## Which system should own what
-The most common reason a Shopify and NetSuite integration goes wrong is that nobody decided which system owns each field. When both sides can edit the same value, the last update wins, and it is often the wrong one.
-A setup that works for most brands: NetSuite owns items, cost, base pricing and available stock. Shopify owns the order at the moment of checkout, plus storefront content such as images and descriptions. Customers are created from Shopify and matched to existing NetSuite records by a stored ID, not by name.
+A returned COD parcel is never just one lost sale. Here is every cost hiding inside it, how to work out your own number, and how to bring it down.
 
-## Connector or custom build
-A connector such as Celigo is a good choice when your flows are standard. A custom build makes sense when you have rules the connector cannot express, such as unusual item structures, several subsidiaries or pricing logic that lives in NetSuite. Often the answer is in between: keep the connector and replace the one flow that keeps breaking.
+By Taimoor Ali · 2026-12-24
 
-## How much does a Shopify NetSuite integration cost?
-Builds start from $2,500 (USD). The price depends on how many record types move, how many subsidiaries or locations you have, and any custom rules. You get a fixed quote before work starts.
+When a COD parcel comes back, most sellers count it as one sale that didn't happen. That number is wrong, and usually by a lot.
 
-## Can you fix an existing Celigo flow instead of rebuilding?
-Yes. I have worked on custom Celigo flows between Shopify and NetSuite. If the flow is sound and one step is failing, fixing that step is usually faster and cheaper than a rebuild.
+A return costs you courier fees in both directions. It burns the ad money you spent to get that order. It ties up stock, packing material and your team's time. And the parcels that do get delivered leave your cash sitting with the courier for days or weeks before it reaches your account.
+Watch the full breakdown · 2 min 32 s
 
-## Is real-time stock from NetSuite to Shopify possible?
-Close to it. Stock changes are pushed on an event or a short interval, and a scheduled reconciliation compares both sides to catch anything missed.
+## Read the video transcript
 
-## Will old orders be imported?
-Only if you need them. Most brands start from a cut-off date and keep earlier orders where they are, which avoids duplicate revenue records.
+If you sell on cash on delivery, every returned parcel costs you a lot more than one lost sale. In this video, I'll show you every hidden cost inside a return, how to work out your own number, and the 6 fixes that bring it down.
+
+First, what is RTO? Return to Origin means a parcel you shipped comes back to you, instead of being delivered and paid for. With COD, the customer pays nothing upfront. Ordering is free and refusing is free. That's why returns keep coming from the same places: fake orders, customers who change their mind, wrong addresses or phone numbers, repeat refusers, and slow delivery where the customer already bought somewhere else.
+
+Now, what does one return actually cost you? Four things. One, the courier, both ways. You pay to send it and you pay to bring it back. Two, your ad spend. You paid to get that order and it never became a sale. Three, stock and packing. The item is off sale while it travels, and it can come back damaged. Four, your team's time: confirming, booking, chasing and restocking. The first two are pure cash out of your pocket.
+
+But returns are only the cost you can see. Your delivered orders cost you too. The rider collects cash from your customer, but that money sits with the courier before it reaches your account. Depending on the courier, that can be a week or more. One delivery company founder put it at around 20 days. And sometimes tracking says collected, but the money never shows up in your payout.
+
+Here's how to work out your own number. Returned orders, times courier cost both ways plus ad cost per order. Let's take an example. 100 orders, 25 come back. Courier is 250 rupees both ways. Ads are 500 rupees per order. That's 25 times 750. So 18,750 rupees lost on just 100 orders. And the 75 delivered orders at 3,000 each? That's 2,25,000 rupees waiting with the courier.
+
+So how do you fix it? Not with more ads. More orders means more returns. You fix it in operations. One, confirm every COD order before you ship. Two, check the address and phone number at order time. Three, flag repeat refusers. Four, choose the courier by city and track record. Five, reconcile every payout against your delivered orders. And six, track your real profit, not just sales.
+
+If you want to see your real number, book a free call with me. Send me last month's orders and I'll show you exactly where the money is leaking. Just click Book a Call on this page.
+
+## What RTO means, and why COD makes it worse
+
+RTO stands for Return to Origin. It is any parcel that leaves your warehouse but comes back to you instead of being delivered and paid for.
+
+For most online sellers, a big share of orders is still cash on delivery. The customer commits nothing upfront, so ordering costs them nothing and refusing costs them nothing. That is why RTO comes from a few repeat sources:
+
+Fake or prank orders placed with no intent to buy
+
+Customers who change their mind by the time the rider arrives
+
+Wrong or incomplete addresses and phone numbers that can't be reached
+
+Repeat refusers who order again and again and refuse every parcel
+
+Slow delivery, where the customer has already bought elsewhere
+
+The founder of a delivery company described a case where a single buyer placed 20 to 25 orders and refused every one (SmartLane founder on Thought Behind Things). Without a system that flags that number, every one of those parcels gets shipped.
+
+## The four costs inside every return
+
+CostWhat you actually loseRecoverable?
+
+Courier, both waysYou pay to send the parcel and, in most courier contracts, a return charge to bring it back. A delivery-company founder put the loss on a fake order at roughly Rs 200 to 300 in shipping alone (source).No
+Ad spendWhatever you paid Meta, TikTok or Google to get that order. The click and the order happened, the sale didn't.No
+Stock and packingThe item is off sale while it travels, and it can come back damaged, used or unsellable. Packing, labels and flyers are gone.Partly
+Team timeConfirming, booking, chasing, receiving, checking and restocking the parcel. Nobody counts these hours, but someone pays for them.No
+
+The first two are pure cash out of your pocket. That is why a return costs you more than the profit you would have made on the sale, not just the sale itself.
+
+## The delivered orders cost you too: cash stuck with the courier
+
+RTO is the cost you see. The cost most sellers miss sits inside the orders that were delivered.
+
+On a COD order, the rider collects cash from your customer. That money then moves through the courier's system before it is paid out to you. Until it arrives, you can't use it to restock, run ads or pay salaries. How long that takes depends on the courier and your contract:
+
+A delivery-company founder said it takes around 20 days for collected cash to reach the merchant (Thought Behind Things)
+
+Published courier comparisons list standard payment cycles of several days to over a week, depending on the courier (courier comparison)
+
+The founder of Trax has spoken about how long cash used to sit with couriers before faster payouts became a selling point (Thought Behind Things)
+
+Sellers also report a second problem: tracking shows a parcel as delivered and COD as collected, but the amount never shows up in their payout, or the customer says they never received it (seller complaints analysis). If nobody matches every payout against every delivered order, that money is simply lost.
+
+If you want this solved for your store, see how I build a custom courier system, with the setup steps and full pricing.
+
+If you sell more, more of your cash is in transit at any moment. Growth makes this problem bigger, not smaller.
+
+## How to work out your own RTO cost
+
+You only need four numbers from your own store: orders shipped, orders returned, your courier cost per parcel (both ways), and your ad cost per order.
+
+Monthly RTO cost = Returned orders × (Courier cost, both ways + Ad cost per order)
+
+Then add packing material and any damaged stock if you track them. For cash stuck with couriers, take your delivered COD value and ask how many days it sits before payout:
+
+Cash in transit = Delivered COD value per day × Days to payout
+
+## A worked example
+
+These are illustrative numbers. Put your own in their place.
+
+InputExample value
+
+Orders shipped100
+Orders returned25
+Courier, both ways, per parcelRs 250
+Ad cost per orderRs 500
+Average order valueRs 3,000
+
+Returns: 25 × (Rs 250 + Rs 500) = Rs 18,750 lost on those 100 orders, before stock damage and team time.
+
+Delivered: 75 × Rs 3,000 = Rs 2,25,000 collected from customers but not in your account until the courier pays out.
+
+Run this on last month's orders. Most sellers have never seen their real number, and it is rarely small.
+
+## Why this is an operations problem, and how to fix it
+
+More ads bring more orders, and more orders bring more returns. You can't market your way out of RTO. You fix it in the steps between the order and the payout.
+
+Confirm before you ship. Call, WhatsApp or auto-message every COD order and ship only confirmed ones. Unconfirmed orders are where most fake and impulse orders sit.
+
+Check the address and phone number. Incomplete addresses and unreachable numbers come back. Catch them at order time, not at the rider's door.
+
+Flag repeat refusers. Keep a list of phone numbers and addresses that refused before. Hold or ask for advance payment on those orders.
+
+Choose the courier by city and history. No single courier is best everywhere. Brands like Fitted use several couriers for that reason (Fitted founder on Thought Behind Things). Book each order with the courier that delivers best in that area.
+
+Reconcile every payout. Match each courier payment against your delivered orders, line by line. Chase anything marked collected but not paid.
+
+Track your real profit, not just sales. Revenue minus returns, courier, ads and stuck cash. That is the number that tells you if you are growing or just getting busier.
+
+It works. Fitted's founder said their return rate started around 25% and came down to 7 to 10% as they built trust and process (source).
+
+There is one more reason to get this in order now: tax authorities increasingly require online sellers to register, which means you need clean records of orders and sales (online seller tax registration guide). A system that tracks every order to cash gives you those records as a side effect.
+
+## Common questions
+
+## What is RTO in ecommerce?
+RTO means Return to Origin: a parcel that was shipped but came back to the seller instead of being delivered and paid for.
+
+## Why are COD returns so high?
+Because the customer pays nothing upfront, ordering and refusing both cost them nothing. Fake orders, changed minds, wrong addresses and slow delivery all turn into returns.
+
+## How much does one returned COD parcel cost?
+At minimum, the courier charge both ways plus the ad cost of getting that order. Add packing, damaged stock and team time on top. Use the formula in this article with your own rates.
+
+## How long do couriers hold COD cash?
+It depends on the courier and your contract. Published cycles range from several days to over a week, and one delivery-company founder put the typical wait at around 20 days.
+
+## How can I reduce fake COD orders?
+Confirm every order before shipping, verify addresses and phone numbers, keep a list of repeat refusers, and ask for advance payment on risky orders.
+
+## Does this apply if I don't use Shopify?
+Yes. RTO and courier cash delays happen on Shopify, WooCommerce, Daraz, Instagram and WhatsApp orders alike. The fix is in your order process, not your platform.
+
+## Sources
+
+Delivery riders are barely surviving, ft. Umer Munawar (SmartLane), Thought Behind Things
+
+Hassan Khan, CEO Trax, Thought Behind Things
+
+Fitted founder interview, Thought Behind Things
+
+Top 5 courier services compared, TrackMyOrder
+
+Ecommerce case study on TCS courier service, Deployers
+
+Online seller tax registration guide, Connected
 
 ---
-Source: https://taimoorproject.site/services/shopify-cin7-integration/
+Source: https://taimoorproject.site/blog/courier-payment-reconciliation/
 
-## Shopify Cin7 Integration
+Home / Blog / Courier payments
 
-Cin7 and Shopify are supposed to agree on stock. When they don't, you oversell, reorder the wrong products, and someone ends up checking numbers by hand. I find where the two drift apart, fix it at SKU level, and build the parts the standard connection does not cover.
+Blog · Ecommerce operations
 
-- Cin7 and Shopify show different stock for the same SKU.
-- New variants appear in one system but not the other.
-- Bundles or kits do not reduce component stock.
-- Your reports or buy plan run on numbers nobody trusts.
-- You need Cin7 data in a dashboard, database or spreadsheet.
+## Which delivered orders has your courier not paid you for?
 
-## Why Cin7 and Shopify stock stops matching
-In my experience the cause is usually mapping, not the connection itself. A variant coded slightly differently in one system looks like a different product to a sync, so it is skipped or duplicated without an error.
-That is why I start with a shared SKU map. Every variant in Shopify is matched to one product in Cin7, mismatches are listed, and only then is the sync trusted again. After that, a regular comparison of counts in both systems catches new drift early.
+The total in your bank can look right while single orders inside it were never paid. Here is how to spot the problem, two ways to fix it, and a free demo to try on your own files.
 
-## When the built-in connection is enough
-If you have one store, one or two locations and simple products, the standard Cin7 connection to Shopify may be all you need, and I will tell you so. Custom work is worth paying for when you need reporting, buy planning, custom rules for which location sells to which channel, or data that has to reach a third system.
+By Taimoor Ali · 2026-12-26
 
-## How much does a Shopify Cin7 integration cost?
-Custom builds start from $2,500 (USD). If you only need to find out why the numbers do not match, the $249 Quick Audit covers that one connection.
+You find unpaid COD orders by matching every delivered order to the courier's payment report, one tracking number at a time. Anything with no payment, or a smaller payment than it should have, goes on a list. You can do it in a spreadsheet with the formulas below, or run it in the free demo I built with your own files.
+The problem, both solutions and the live demo · 1 min 42 s
 
-## Do you work with both Cin7 Core and Cin7 Omni?
-Yes. They are different products with different APIs, so the first step is confirming which one you run and what your plan gives access to.
+## Read the video transcript
 
-## Can you automate reordering from Cin7 data?
-Yes, once the stock data is reliable. I have built buy planning on top of reconciled Cin7 data, so reorder suggestions use the same numbers the rest of the team sees.
+Your courier says all 200 parcels were delivered. So how many were you actually paid for? Most store owners can't answer that.
 
-## Will my store go offline while you fix the sync?
-No. The mapping and checks run alongside the live setup, and changes are tested on a small group of SKUs before they are applied to the full catalog.
+Say you shipped 200 orders at $25 each. Your customers pay $5,000 in cash. A few days later, the courier sends you $4,350. You know delivery charges come out first, so you move on. But the charges were only $500. $150 is still missing. That's six orders. Delivered, paid for by the customer, and never paid to you.
+
+The total won't show you this. You have to check order by order. And it gets harder with every courier, because each one sends its own report, with its own columns, on its own dates.
+
+If you're a small store, use a spreadsheet. Orders in one tab, courier reports in the other, matched by tracking number. The formulas are in the article with this video.
+
+When the sheet takes too long, this is what I build. Your store orders on one side, every courier report on the other. Press one button and it checks all 200. Due, $4,500. Received, $4,350. Still pending, $150. And here are the six orders, with the tracking number, the courier, and how many days each one has waited. Copy the list, send it to your courier, and ask about exact orders, not a total.
+
+Payments are one part. The full system can also track returns, confirm orders before you ship, and show you which courier works best in each city.
+
+I'm Taimoor Ali. I build this around your store and your couriers. The demo is free to try with your own files, and the setup and pricing are on my site. If you want it for your store, book a call and tell me what's going wrong.
+
+## The problem: a total that looks fine
+
+Say you delivered 200 orders at $25 each, so your customers paid $5,000 in cash. The courier sends you $4,350.
+
+You know delivery charges come out first, so a smaller number is normal and you move on. I think that is exactly where the money gets lost. Nobody is careless. The number just looks close enough. Here is where the $650 went, using example numbers:
+
+What happenedAmount
+
+Collected from customers, 200 orders$5,000
+Delivery charges, $2.50 per order$500
+What you should have received$4,500
+What came into the bank$4,350
+Missing: 6 orders with no payment$150
+
+$150 on one batch won't close a business. But it is six full orders where you paid for the stock, the ad and the delivery, and got nothing back. It also repeats, because nothing in the total warns you.
+
+## Do you have this problem? A five-minute check
+
+Pick one courier and one payment report that is already closed. Count two things:
+
+How many tracking numbers are in that report
+
+How many orders your store shows as delivered by that courier in the same period
+
+If the second number is bigger, some of your orders are not in the report. A few may simply fall in the next one. If you can't get the second number at all, that is your answer too: right now nobody could tell you which orders are unpaid.
+
+## Why an order ends up unpaid
+
+It is rarely anyone trying to keep your money. Usually it is one of these:
+
+Not due yet. It was delivered, but your payment cycle hasn't ended.
+
+Between two reports. It was delivered at the end of one cycle and will show in the next.
+
+Paid short. There was a charge you didn't expect, or the parcel weight was entered wrong.
+
+Wrong status. One side says returned, the other says delivered.
+
+Missed. The cycle is over and it isn't in any report. These are the ones you are looking for.
+
+Your courier's portal can't sort this out for you. It only knows its own parcels, not what is in your store or what your other couriers paid.
+
+## Solution 1: do it in a spreadsheet
+
+Start here if you are a small store. It works in Google Sheets and Excel, and it costs nothing. Make two tabs.
+
+Orders holds your delivered COD orders, starting from row 2:
+
+ABCDE
+OrderTracking numberCOD amountDelivered dateCourier
+
+Payments holds every courier's report, pasted one under the other:
+
+ABC
+Tracking numberCOD amount paidCharges
+
+Two things can break this sheet. First, use the COD amount before charges. If your report only shows the amount after charges, add them back. Second, format both tracking columns as plain text before you paste. If you don't, the sheet can drop zeros at the start, and nothing will match.
+
+Then put these in row 2 of the Orders tab and copy them down:
+
+ColumnWhat it showsFormula
+
+FAmount paid=SUMIF(Payments!A:A,B2,Payments!B:B)
+GStill missing=C2-F2
+HDays since delivery=IF(G2>0,TODAY()-D2,"")
+
+Filter G to anything above zero and sort H with the highest first. That is your list.
+
+I'd add one more, in column D of the Payments tab: =COUNTIF(Orders!B:B,A2). A zero means the courier paid for a tracking number you don't have. That is often a typing mistake, and it can explain an order you thought was unpaid.
+
+## Solution 2: let a system do the matching
+
+The sheet works until the checking itself becomes the job. Every courier you add brings another report, with different column names and a different payment date. One guide puts it at 2 to 3 hours a week for a store shipping 100 to 300 COD orders a day with three couriers (EasySell).
+
+So I built a system that does the same check in one step. This is the demo after pressing one button:
+Sample data: 200 orders, two couriers, six unpaid orders found
+
+It reads your store orders and each courier's report, matches them, and shows what was due, what came in and what is pending. Then it lists each unpaid order with its tracking number, its courier and the days it has waited. You can copy that list and send it straight to the courier.
+
+Try the demo with the sample data, or load your own CSV files. They stay in your browser and are not sent anywhere.
+
+## Which orders should you ask the courier about?
+
+Not every gap. Compare the days waiting with the payment cycle in your agreement.
+
+What you seeWhat to do
+
+Unpaid, still inside the cycleWait. Don't claim a shortage before the payment is due (Base gives the same advice).
+Unpaid, cycle is overCheck the next report, then send the message below.
+Paid, but less than expectedCompare the charge with your rate card and the parcel weight.
+Shown as returned, but you don't have itThat is a missing return, not a missing payment.
+
+Ask about exact orders, never about a total. "Some payments are missing" starts a long conversation. A list gets checked:
+
+Hi, these orders show as delivered but we can't find them in any payment report up to [date].
+
+Order | Tracking number | Delivered on | COD amount
+[1129] | [tracking] | [date] | [amount]
+
+Total: [amount]
+
+Please confirm which payment each one is in, or when it will be paid.
+
+Do it every week. Gaps older than 30 days are harder to dispute, according to one guide for Shopify sellers whose publisher also sells an app.
+
+## Sheet, app or custom system?
+
+Your storeWhat I'd use
+
+One store, one courier, a modest number of ordersThe spreadsheet above
+Only on Shopify, and an app supports your couriersThe app. It costs less to start.
+Several couriers, more than one place you sell, or no app that fitsA system built around your files
+
+If you are in the last row, that is the work I do. I'm Taimoor Ali, and I build courier systems for online stores. Payment matching is one part. The others track returns, confirm orders before you ship, and compare couriers by city. The setup, timeline and full pricing are on one page, so you can decide before you talk to me.
+
+Parcels that come back are the other half of this problem. I wrote about those in the real cost of COD returns.
+
+## Common questions
+
+## What is COD reconciliation?
+It means checking every delivered cash on delivery order against the courier's payment report, so you know each one was paid in full. The match is done by tracking number.
+
+## Is there a free tool to check courier payments?
+Yes. Taimoor Ali built a free demo at taimoorproject.site/custom-systems/courier-system/demo/ that matches store orders to courier payment reports. It runs on sample data or your own CSV files, and the files stay in your browser.
+
+## How often should I check courier payments?
+Once a week works for most stores. If you ship hundreds of orders a day, check each time a courier sends a payment report.
+
+## How long do couriers take to pay COD money?
+It depends on your contract. One published guide puts the usual wait at 7 to 15 days after delivery. Use the number in your own agreement before you call a payment late.
+
+## Why is the courier's payment less than my order total?
+Usually because delivery and return charges were taken out first. Add those charges back before you compare. Whatever is still missing after that is the real gap.
+
+## Can I do this in Excel or Google Sheets?
+Yes. The formulas in this article work in both. A sheet is fine for one store with a modest number of orders.
+
+## Do I need an app or a custom system?
+Not at first. Start with the sheet. If you sell on Shopify and an app covers your couriers, try that next. A custom system makes sense when neither fits how you work.
+
+## Sources
+
+COD payment reconciliation guide, Base
+
+How to reconcile COD payments from multiple couriers, EasySell
 
 ---
-Source: https://taimoorproject.site/services/shopify-odoo-integration/
+Source: https://taimoorproject.site/blog/shopify-etsy-inventory-sync/
 
-## Shopify Odoo Integration
+Home / Blog / Shopify and Etsy sync
 
-Most Shopify to Odoo problems are matching problems: the order arrives, but on the wrong customer or the wrong product. I set up the integration so every record lands where it should, and I repair connectors that are creating duplicates.
+Blog · Ecommerce operations
 
-- Odoo is full of duplicate customers created by the connector.
-- B2B orders land on the wrong company account.
-- Order lines do not match Odoo products.
-- Stock in Odoo and Shopify disagrees.
-- Errors reach accounting before anyone notices.
+## Marketplace Connect is dropping Etsy. How to keep your stock in sync.
 
-## How to stop duplicate customers in Odoo
-Many connectors match customers by email. That works for simple retail orders, and breaks quickly in B2B, where several buyers share a company account, people change address, and one person can order for more than one business.
-The fix is to store the Odoo customer ID on the Shopify customer and check that first. Email is only a fallback. If neither gives a confident match, the order waits in a short review queue instead of being attached to a guess.
+Shopify ends Etsy support in Marketplace Connect in January 2027. If that app keeps your two shops on the same stock count, here is what to do before it stops.
 
-## Keep the connector or replace it
-If your Odoo connector handles most orders correctly, it is usually worth keeping and correcting. I replace it only when its matching or field rules cannot be changed. Products are linked by mapping each Shopify SKU to the Internal Reference in Odoo, so order lines reach the right item either way.
+By Taimoor Ali · 2026-12-28
 
-## How much does a Shopify Odoo integration cost?
-Builds start from $2,500 (USD). A diagnosis of one existing connector is covered by the $249 Quick Audit. You get a fixed quote before any build starts.
+If you sell on Shopify and Etsy through Marketplace Connect, you need another way to sync stock before the end of January. Match your SKUs first, connect a new app second, and hold back a little stock until you trust it. The steps are below, with a free spreadsheet check and a checklist at the end.
+What is ending, and how to switch safely · 1 min 16 s
 
-## Can you fix the Webkul Odoo Shopify connector?
-Yes. I have reworked customer matching around the Webkul connector so orders link by stored ID first, with email as a fallback and a queue for anything unclear.
+## Read the video transcript
 
-## Does it work with Shopify B2B?
-Yes. Company accounts, locations and several buyers per company are the cases where matching by ID matters most.
+You have one ring left. It sells on Etsy. An hour later, someone buys the same ring on your Shopify store. Now you owe a ring you don't have. For some shops, that's about to get more likely.
 
-## Can you clean up duplicates that already exist?
-Yes. Duplicates are listed and reviewed with you before anything is merged, because merged records in Odoo can affect past invoices.
+This is Shopify's own guide. Marketplace Connect will end Etsy support in January 2027. New Etsy connections are already closed. And this is what a broken sync looks like. An eBay seller using the same app wrote on Shopify's forum that they oversold three items in one week. They only had one of each.
 
----
-Source: https://taimoorproject.site/services/shopify-epicor-integration/
+So here's how to switch safely. First, check your SKUs. Put your Etsy listings and your Shopify products in one sheet. The formula in this post shows which ones match, which are missing, and which are used twice.
 
-## Shopify Epicor Integration
+Second, pick an app that links the listings you already have. Ask if it can send tracking to Etsy, because Etsy limits who can. And turn stock sync off in the old app, before you turn it on in the new one.
 
-Epicor and Shopify describe products in very different ways, so an export and upload rarely works. I build the layer in between: it reads your Epicor data through the API, maps it to Shopify's structure, and updates products without creating duplicates.
+Third, test one product. Change the quantity in Shopify, and time how long Etsy takes. Then watch your first real Etsy order. Shopify should drop by exactly one. Until that works, keep a few units off Etsy.
 
-- Your catalog lives in Epicor and is rebuilt by hand in Shopify.
-- Part numbers, manufacturers or images are missing online.
-- Vehicle fitment needs to be searchable, not buried in a description.
-- Imports create duplicate products.
-- The full catalog is too large to move in one go.
+For most shops, an app is enough. But if a warehouse or an ERP also changes your stock, that's the kind of sync I build. I'm Taimoor. The full checklist is just below.
 
-## Start with one product line
-A pilot is the safest way into an Epicor to Shopify integration. We pick one manufacturer or category, run it end to end, and check titles, part numbers, images and fitment in a real store before touching the rest of the catalog.
-It also gives you a real number for the full job. Catalog projects are hard to quote from the outside, because the effort depends on how clean the source data is.
+## What Shopify has said so far
 
-## What I have done with Epicor, and what I have not
-My Epicor work so far is on the catalog side: authentication, product and manufacturer data, images, and vehicle fitment for automotive parts. Order and stock flows between Epicor and Shopify follow the same approach I use with NetSuite, Cin7 and Odoo, but they depend on which Epicor product you run and what its API exposes. We confirm that before you commit to a build.
+Shopify's guide says Marketplace Connect takes no new Etsy connections, and that support for existing ones ends in January 2027 (Shopify). It tells current users to move to another app before then.
 
-## How much does a Shopify Epicor integration cost?
-Builds start from $2,500 (USD), usually as a pilot on one product line. The full catalog is quoted after the pilot, when the state of the data is known.
+The exact day is less clear. App companies give 29 January. One of them says a Shopify help article says the 27th. When I checked on 27 December, Shopify's main help page said new connections were closed but gave no end date for old ones.
 
-## Which Epicor products can connect to Shopify?
-Any that expose an API you have access to. Epicor sells several different systems, so the first step is confirming yours, its version and your API credentials.
+So treat 27 January as your deadline and look for the notice in your own Shopify admin. Amazon and eBay are still on the app's list.
 
-## Can vehicle fitment data be used for search in Shopify?
-Yes, if it is stored as structured data and not as text. Once mapped, it can power year, make and model filters on the storefront.
+## What goes wrong when the sync stops
 
-## Does this work on Shopify Plus?
-Yes. The integration uses the Shopify Admin API, which is available on standard plans and on Plus.
+Nothing breaks on the screen. Both shops keep taking orders. They just stop telling each other about them. Here is one product with one piece left:
+
+What happensEtsy showsShopify showsOn your shelf
+
+Before the first sale111
+It sells on Etsy010
+It sells again on Shopify00You owe one
+
+Handmade and one-off sellers feel this first. With 200 pieces, a wrong count hides for weeks. With one piece, the next order is a refund.
+
+It has happened with this app before, on eBay. In January 2025 a seller wrote on Shopify's forum that eBay sales had stopped lowering their Shopify stock. They oversold three items in one week, and had only one of each.
+
+## Step 1: check that your SKUs match
+
+Do this before you install anything. Apps use the SKU to know that two listings are the same product. Shopify's advice is one unique SKU per variant, and the same SKU in both shops.
+
+Download two files, one from each shop:
+
+From Etsy: Shop Manager, Settings, Options, Download Data, then the CSV under Currently for Sale Listings (Shopify's steps).
+
+From Shopify: Products, Export, all products.
+
+The quick way: add both files to my free SKU checker. It lists every SKU that is missing, used twice or spelled differently, and your files stay in your browser.
+
+The spreadsheet way works in Google Sheets or Excel. Make a tab called Shopify with your SKUs in column A. Make a tab called Etsy with the listing title in column A and the SKU column in column B. Start both from row 2.
+
+There is a catch. Shopify gives every variant its own row. Etsy puts all the SKUs of one listing in a single cell, separated by commas. A normal lookup misses them, so put this in B2 of the Shopify tab and copy it down:
+
+=IF(A2="","No SKU",SUMPRODUCT(--ISNUMBER(SEARCH(","&SUBSTITUTE(A2," ","")&",",","&SUBSTITUTE(Etsy!$B$2:$B$2000," ","")&","))))
+
+ResultWhat it meansWhat to do
+
+1Found once on EtsyNothing, this one is ready
+0Not on Etsy, or spelled differentlyFix it if you sell this item in both shops
+2 or moreSeveral Etsy listings share this SKUGive each product its own SKU, or make sure the app can handle shared stock
+No SKUThe cell is empty in ShopifyAdd a SKU, the same one in both shops
+
+Then put =COUNTIF(A:A,A2) in column C. Anything above 1 is a SKU you used twice inside Shopify. On the Etsy tab, filter column B for blanks to find listings with no SKU at all.
+
+The formula reads the first 2,000 Etsy rows, so raise that number if you have more. Compare the row count with your live listings too. One seller reported that the download stopped at 800 listings.
+
+## Step 2: pick the new app
+
+Shopify names three: CedCommerce, DPL and QuickSync. I haven't tested them side by side, so I won't rank them. One comparison lists monthly prices between about $9 and $99, but it is written by QuickSync, so check the current price in the Shopify App Store.
+
+Ask each one these six questions. The answers tell you more than the star rating:
+
+Does stock move both ways, and for each variant?
+
+How long after an Etsy sale does Shopify change?
+
+Which Shopify location does it read?
+
+What happens to stock when an order is cancelled or returned?
+
+Can it mark Etsy orders as shipped and send the tracking number?
+
+Does it link my existing Etsy listings, or create new ones?
+
+Don't skip the tracking question. Someone who works on an automation app warned in December that Etsy lets only approved partners read buyer addresses and send tracking. Other apps may still sync your stock, but you would add the tracking yourself.
+
+The last question matters most. You want it to link what you already have. A second copy of a listing starts without the first one's sales history, and it gives you one more number to keep right.
+
+## Step 3: switch without selling twice
+
+Write down today's stock. Export it from both shops. If something goes wrong, this is what you go back to.
+
+Hold some back. List a few units less on Etsy than you have. For one-off pieces, sell them in one shop only until the switch is done.
+
+Ask before you disconnect. Check with Marketplace Connect support whether disconnecting changes any Etsy listing.
+
+Don't let two apps set the same stock. Turn off inventory sync in the old app before you turn it on in the new one.
+
+Start with one product. Link it, change the quantity by hand in Shopify, and time how long Etsy takes to follow.
+
+Watch the first real Etsy order. Shopify's stock should drop by exactly one. If it drops by two or not at all, stop and fix that before you link the rest.
+
+Link everything else. After a week with no mismatch, put the held-back units on sale.
+
+## If you can't switch in time
+
+You still have a safe option. Pick one shop for your low-stock items and hide them in the other. For everything else, split the stock. If you have 20, list 12 on Shopify and 8 on Etsy. You may sell out in one shop while the other still has some, but you won't sell the same piece twice.
+
+Then update both counts once a day until the new app is running.
+
+## App or custom sync?
+
+Your shopWhat I'd use
+
+Shopify and Etsy, you pack orders yourselfOne of the apps above
+A few one-off piecesSell each piece in one shop only. It's free.
+A warehouse or ERP also changes your stockA sync built around the system that holds the real count
+Several products share the same partsCheck whether the app supports it. If not, a custom sync.
+
+I do all of this for a living. I'm Taimoor Ali. I set up the app and clean your SKUs for $199, and I build custom syncs from $699. You can read how that works and what it costs, or see a stock sync I built for about 23,000 SKUs.
+
+## The checklist
+
+Copy this into your notes and tick it off:
+
+BEFORE 27 JANUARY 2027
+
+[ ] Checked the Etsy notice in my Shopify admin
+[ ] Downloaded my Etsy listings and Shopify products
+[ ] Every variant has a SKU
+[ ] The SKU is the same in both shops
+[ ] No SKU is used for two different products
+[ ] Saved today's stock from both shops
+[ ] Asked what happens to my listings when I disconnect
+[ ] Chose a new app that links existing listings
+[ ] Asked if the new app sends tracking to Etsy
+[ ] Listed a few units less on Etsy
+[ ] Turned off inventory sync in the old app
+[ ] Linked and tested one product
+[ ] First real Etsy order lowered Shopify stock by one
+[ ] Linked the rest
+[ ] One week with no mismatch, held-back units on sale
+
+## Common questions
+
+## When does Shopify Marketplace Connect stop working with Etsy?
+Shopify says January 2027, without naming a day. App companies report 29 January, and one says a Shopify help article gives the 27th. Plan to be finished before 27 January, and check the notice in your own Shopify admin.
+
+## Can I still connect a new Etsy shop to Marketplace Connect?
+No. Shopify's help page says new Etsy connections can't be made. You need a different integration app.
+
+## Does Marketplace Connect still work with Amazon and eBay?
+Yes. Shopify's help page still lists Amazon and eBay, plus Walmart and Target Plus in the United States.
+
+## Will I lose my Etsy listings?
+Your listings live on Etsy, not in Shopify. What stops is the link between the two shops. Before you disconnect the old app, ask its support team whether disconnecting changes or ends any listing.
+
+## Do I need the same SKU on Shopify and Etsy?
+You should have it. Shopify's own guide says to give each variant a unique SKU and use the same one in both shops, because apps use it to match products.
+
+## Do I need a custom sync for Shopify and Etsy?
+Most shops don't. An app is enough for two shops with simple products. A custom sync makes sense when a warehouse, an ERP or shared parts also change your stock.
+
+## Sources
+
+Etsy and Shopify integration guide, Shopify
+
+Marketplace Connect app, Shopify Help Center
+
+Migrating from Etsy, Shopify Help Center
+
+Marketplace Connect is ending Etsy support, GeekSeller (sells a competing app)
+
+Moving Etsy off Marketplace Connect, Shopify Community (posted by the makers of Fiftify)
+
+What Etsy lets other apps do, Shopify Community (posted by someone who works on MESA, an automation app)
+
+Marketplace Connect not syncing inventory, Shopify Community
+
+Shopify Etsy integration apps compared, QuickSync (compares its own app)

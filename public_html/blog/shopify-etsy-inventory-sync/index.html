@@ -109,12 +109,13 @@
 
 <h2>Step 1: check that your SKUs match</h2>
 <p>Do this before you install anything. Apps use the SKU to know that two listings are the same product. Shopify's advice is one unique SKU per variant, and the same SKU in both shops.</p>
-<p>You can check the whole shop in Google Sheets or Excel. Download two files:</p>
+<p>Download two files, one from each shop:</p>
 <ul>
 <li><b>From Etsy:</b> Shop Manager, Settings, Options, Download Data, then the CSV under Currently for Sale Listings (<a href="https://help.shopify.com/en/manual/migrating-to-shopify/migrating-from-etsy" rel="noopener" target="_blank">Shopify's steps</a>).</li>
 <li><b>From Shopify:</b> Products, Export, all products.</li>
 </ul>
-<p>Make a tab called <b>Shopify</b> with your SKUs in column A. Make a tab called <b>Etsy</b> with the listing title in column A and the SKU column in column B. Start both from row 2.</p>
+<p><b>The quick way:</b> add both files to <a href="/services/inventory-sync/sku-checker/">my free SKU checker</a>. It lists every SKU that is missing, used twice or spelled differently, and your files stay in your browser.</p>
+<p><b>The spreadsheet way</b> works in Google Sheets or Excel. Make a tab called <b>Shopify</b> with your SKUs in column A. Make a tab called <b>Etsy</b> with the listing title in column A and the SKU column in column B. Start both from row 2.</p>
 <p>There is a catch. Shopify gives every variant its own row. Etsy puts all the SKUs of one listing in a single cell, separated by commas. A normal lookup misses them, so put this in B2 of the Shopify tab and copy it down:</p>
 <div class="formula" style="overflow-wrap:anywhere">=IF(A2="","No SKU",SUMPRODUCT(--ISNUMBER(SEARCH(","&amp;SUBSTITUTE(A2," ","")&amp;",",","&amp;SUBSTITUTE(Etsy!$B$2:$B$2000," ","")&amp;","))))</div>
 <div class="post-scroll"><table class="post-table">
@@ -166,7 +167,7 @@
 <tr><td>A warehouse or ERP also changes your stock</td><td>A sync built around the system that holds the real count</td></tr>
 <tr><td>Several products share the same parts</td><td>Check whether the app supports it. If not, a custom sync.</td></tr>
 </tbody></table>
-<p>The last two rows are the work I do. I'm Taimoor Ali, and I build inventory syncs for Shopify stores. You can read <a href="/services/inventory-sync/">how that works and what it costs</a>, or see <a href="/results/whispersheet/">a stock sync I built for about 23,000 SKUs</a>.</p>
+<p>I do all of this for a living. I'm Taimoor Ali. I set up the app and clean your SKUs for $199, and I build custom syncs from $699. You can read <a href="/services/inventory-sync/">how that works and what it costs</a>, or see <a href="/results/whispersheet/">a stock sync I built for about 23,000 SKUs</a>.</p>
 
 <h2 id="checklist" style="scroll-margin-top:96px">The checklist</h2>
 <p>Copy this into your notes and tick it off:</p>
@@ -207,8 +208,8 @@
   <div class="wrap cta-band reveal">
     <h2 class="h2">Not sure your two shops will match?</h2>
     <p class="lead">Tell me what you sell and where your stock lives. If an app will do the job, I'll say so.</p>
-    <a class="btn btn--ondark btn--lg" href="/book/">Book a Call <span class="arw">→</span></a>
-    <p class="cta-micro">Or see <a href="/services/inventory-sync/" style="color:inherit;text-decoration:underline">how an inventory sync is built</a>.</p>
+    <a class="btn btn--ondark btn--lg" href="/services/inventory-sync/#start">Tell me your problem <span class="arw">→</span></a>
+    <p class="cta-micro">Or <a href="/services/inventory-sync/sku-checker/" style="color:inherit;text-decoration:underline">check your SKUs free</a> first.</p>
   </div>
 </section>
 </main><footer class="site-footer">

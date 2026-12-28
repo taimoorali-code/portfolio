@@ -19,7 +19,8 @@ Client names on case studies marked "name changed, NDA" are changed to protect c
 
 ## Services
 - [Operations Audit](https://taimoorproject.site/services/operations-audit/): From $249
-- [Inventory & Data Sync](https://taimoorproject.site/services/inventory-sync/): From $2,000
+- [Inventory & Data Sync](https://taimoorproject.site/services/inventory-sync/): sync app setup and SKU clean-up $199, custom two-way sync from $699, ERP or warehouse sync from $2,000
+- [Free Shopify SKU checker](https://taimoorproject.site/services/inventory-sync/sku-checker/): compares a Shopify product CSV with Etsy, eBay or Amazon listings and lists SKUs that are missing, used twice or spelled differently. Runs in the browser, no upload.
 - [ERP & Integrations](https://taimoorproject.site/services/erp-integrations/): From $2,500
 - [Shopify NetSuite Integration](https://taimoorproject.site/services/shopify-netsuite-integration/): From $2,500
 - [Shopify Cin7 Integration](https://taimoorproject.site/services/shopify-cin7-integration/): From $2,500
