@@ -443,7 +443,7 @@ P3["body"] = f"""
 </tbody></table>
 <p>The last two rows are the work I do. I'm Taimoor Ali, and I build inventory syncs for Shopify stores. You can read <a href="{INV}">how that works and what it costs</a>, or see <a href="/results/whispersheet/">a stock sync I built for about 23,000 SKUs</a>.</p>
 
-<h2 id="checklist">The checklist</h2>
+<h2 id="checklist" style="scroll-margin-top:96px">The checklist</h2>
 <p>Copy this into your notes and tick it off:</p>
 <div class="formula msg">BEFORE 27 JANUARY 2027
 
