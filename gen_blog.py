@@ -351,6 +351,7 @@ P3 = {
     "crumb": "Shopify and Etsy sync",
     "date": "2026-12-28",
     "image": SITE + "/assets/images/etsy-sync-cover.jpg",
+    "video": ("etsy-shopify-sync-thumbnail.jpg", "etsy-shopify-sync-explained.mp4", "PT1M16S"),
     "title": "Shopify Etsy Inventory Sync: Marketplace Connect Is Ending",
     "h1": "Marketplace Connect is dropping Etsy. How to keep your stock in sync.",
     "meta": "Shopify Marketplace Connect ends Etsy support in January 2027. A free SKU check, how to switch apps safely, and a checklist to avoid selling twice.",
@@ -365,8 +366,19 @@ P3 = {
         ("Do I need a custom sync for Shopify and Etsy?", "Most shops don't. An app is enough for two shops with simple products. A custom sync makes sense when a warehouse, an ERP or shared parts also change your stock."),
     ],
 }
+TRACK = "https://community.shopify.com/t/568436"
+OVERSOLD = "https://community.shopify.com/t/311671"
+P3_VIDEO = """<figure class="post-video"><video controls playsinline preload="none" poster="/assets/video/etsy-shopify-sync-thumbnail.jpg"><source src="/assets/video/etsy-shopify-sync-explained.mp4" type="video/mp4"></video><figcaption>What is ending, and how to switch safely · 1 min 16 s</figcaption></figure>
+<details class="transcript" style="margin:0 0 2rem"><summary style="cursor:pointer;font-weight:600">Read the video transcript</summary>
+<p>You have one ring left. It sells on Etsy. An hour later, someone buys the same ring on your Shopify store. Now you owe a ring you don't have. For some shops, that's about to get more likely.</p>
+<p>This is Shopify's own guide. Marketplace Connect will end Etsy support in January 2027. New Etsy connections are already closed. And this is what a broken sync looks like. An eBay seller using the same app wrote on Shopify's forum that they oversold three items in one week. They only had one of each.</p>
+<p>So here's how to switch safely. First, check your SKUs. Put your Etsy listings and your Shopify products in one sheet. The formula in this post shows which ones match, which are missing, and which are used twice.</p>
+<p>Second, pick an app that links the listings you already have. Ask if it can send tracking to Etsy, because Etsy limits who can. And turn stock sync off in the old app, before you turn it on in the new one.</p>
+<p>Third, test one product. Change the quantity in Shopify, and time how long Etsy takes. Then watch your first real Etsy order. Shopify should drop by exactly one. Until that works, keep a few units off Etsy.</p>
+<p>For most shops, an app is enough. But if a warehouse or an ERP also changes your stock, that's the kind of sync I build. I'm Taimoor. The full checklist is just below.</p></details>"""
 P3["body"] = f"""
 <p>If you sell on Shopify and Etsy through Marketplace Connect, you need another way to sync stock before the end of January. Match your SKUs first, connect a new app second, and hold back a little stock until you trust it. The steps are below, with a free spreadsheet check and a <a href="#checklist">checklist</a> at the end.</p>
+{P3_VIDEO}
 
 <h2>What Shopify has said so far</h2>
 <p>Shopify's guide says Marketplace Connect takes no new Etsy connections, and that support for existing ones ends in January 2027 ({L(SHOPB, "Shopify")}). It tells current users to move to another app before then.</p>
@@ -383,6 +395,7 @@ P3["body"] = f"""
 <tr><td>It sells again on Shopify</td><td>0</td><td>0</td><td>You owe one</td></tr>
 </tbody></table></div>
 <p>Handmade and one-off sellers feel this first. With 200 pieces, a wrong count hides for weeks. With one piece, the next order is a refund.</p>
+<p>It has happened with this app before, on eBay. In January 2025 a seller {L(OVERSOLD, "wrote on Shopify's forum")} that eBay sales had stopped lowering their Shopify stock. They oversold three items in one week, and had only one of each.</p>
 
 <h2>Step 1: check that your SKUs match</h2>
 <p>Do this before you install anything. Apps use the SKU to know that two listings are the same product. Shopify's advice is one unique SKU per variant, and the same SKU in both shops.</p>
@@ -407,15 +420,17 @@ P3["body"] = f"""
 
 <h2>Step 2: pick the new app</h2>
 <p>Shopify names three: CedCommerce, DPL and QuickSync. I haven't tested them side by side, so I won't rank them. One comparison lists monthly prices between about $9 and $99, but {L(QSYNC, "it is written by QuickSync")}, so check the current price in the Shopify App Store.</p>
-<p>Ask each one these five questions. The answers tell you more than the star rating:</p>
+<p>Ask each one these six questions. The answers tell you more than the star rating:</p>
 <ol>
 <li>Does stock move both ways, and for each variant?</li>
 <li>How long after an Etsy sale does Shopify change?</li>
 <li>Which Shopify location does it read?</li>
 <li>What happens to stock when an order is cancelled or returned?</li>
+<li>Can it mark Etsy orders as shipped and send the tracking number?</li>
 <li>Does it link my existing Etsy listings, or create new ones?</li>
 </ol>
-<p>The last one matters most. You want it to link what you already have. A second copy of a listing starts without the first one's sales history, and it gives you one more number to keep right.</p>
+<p>Don't skip the tracking question. Someone who works on an automation app {L(TRACK, "warned in December")} that Etsy lets only approved partners read buyer addresses and send tracking. Other apps may still sync your stock, but you would add the tracking yourself.</p>
+<p>The last question matters most. You want it to link what you already have. A second copy of a listing starts without the first one's sales history, and it gives you one more number to keep right.</p>
 
 <h2>Step 3: switch without selling twice</h2>
 <ol>
@@ -455,6 +470,7 @@ P3["body"] = f"""
 [ ] Saved today's stock from both shops
 [ ] Asked what happens to my listings when I disconnect
 [ ] Chose a new app that links existing listings
+[ ] Asked if the new app sends tracking to Etsy
 [ ] Listed a few units less on Etsy
 [ ] Turned off inventory sync in the old app
 [ ] Linked and tested one product
@@ -472,6 +488,8 @@ P3["body"] = f"""
 <li>{L(SHOPM, "Migrating from Etsy, Shopify Help Center")}</li>
 <li>{L(GEEK, "Marketplace Connect is ending Etsy support, GeekSeller")} (sells a competing app)</li>
 <li>{L(FIFT, "Moving Etsy off Marketplace Connect, Shopify Community")} (posted by the makers of Fiftify)</li>
+<li>{L(TRACK, "What Etsy lets other apps do, Shopify Community")} (posted by someone who works on MESA, an automation app)</li>
+<li>{L(OVERSOLD, "Marketplace Connect not syncing inventory, Shopify Community")}</li>
 <li>{L(QSYNC, "Shopify Etsy integration apps compared, QuickSync")} (compares its own app)</li>
 </ul>
 """
