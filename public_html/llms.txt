@@ -53,3 +53,4 @@ Client names on case studies marked "name changed, NDA" are changed to protect c
 ## Blog
 - [The real cost of COD returns](https://taimoorproject.site/blog/cod-returns-rto-cost/): A returned COD parcel costs far more than one lost sale. See every hidden cost of RTO, how to calculate yours, and how to cut it.
 - [Which delivered orders has your courier not paid you for?](https://taimoorproject.site/blog/courier-payment-reconciliation/): Find delivered COD orders your courier never paid for. Free spreadsheet formulas, a working demo, and a message to send your courier.
+- [Marketplace Connect is dropping Etsy. How to keep your stock in sync.](https://taimoorproject.site/blog/shopify-etsy-inventory-sync/): Shopify Marketplace Connect ends Etsy support in January 2027. A free SKU check, how to switch apps safely, and a checklist to avoid selling twice.

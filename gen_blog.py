@@ -334,6 +334,159 @@ P2["cta"] = f"""<section class="section section--dark">
 POSTS.append(P2)
 
 
+# ---------------------------------------------------------------------------
+# Post 3: Etsy leaves Marketplace Connect
+# ---------------------------------------------------------------------------
+SHOPB = "https://www.shopify.com/blog/etsy-and-shopify"
+SHOPH = "https://help.shopify.com/en/manual/online-sales-channels/marketplaces/marketplace-connect"
+SHOPM = "https://help.shopify.com/en/manual/migrating-to-shopify/migrating-from-etsy"
+GEEK = "https://www.geekseller.com/blog/shopify-marketplace-connect-etsy/"
+FIFT = "https://community.shopify.com/t/moving-etsy-off-marketplace-connect-one-stock-count-for-shopify-and-etsy-disclosure-we-build-fiftify/743192"
+QSYNC = "https://quicksync.pro/blog/best-shopify-etsy-integration-apps/"
+ETSY800 = "https://community.etsy.com/t5/Technical-Issues/Issue-with-Downloading-All-Listings-Limited-to-800-Items/m-p/147588682/highlight/true"
+INV = "/services/inventory-sync/"
+F_MATCH = '=IF(A2="","No SKU",SUMPRODUCT(--ISNUMBER(SEARCH(","&amp;SUBSTITUTE(A2," ","")&amp;",",","&amp;SUBSTITUTE(Etsy!$B$2:$B$2000," ","")&amp;","))))'
+P3 = {
+    "slug": "shopify-etsy-inventory-sync",
+    "crumb": "Shopify and Etsy sync",
+    "date": "2026-12-28",
+    "image": SITE + "/assets/images/etsy-sync-cover.jpg",
+    "title": "Shopify Etsy Inventory Sync: Marketplace Connect Is Ending",
+    "h1": "Marketplace Connect is dropping Etsy. How to keep your stock in sync.",
+    "meta": "Shopify Marketplace Connect ends Etsy support in January 2027. A free SKU check, how to switch apps safely, and a checklist to avoid selling twice.",
+    "lead": "Shopify ends Etsy support in Marketplace Connect in January 2027. If that app keeps your two shops on the same stock count, here is what to do before it stops.",
+    "keywords": ["shopify etsy inventory sync", "shopify marketplace connect etsy", "sync inventory between shopify and etsy", "etsy shopify integration", "shopify overselling"],
+    "faq": [
+        ("When does Shopify Marketplace Connect stop working with Etsy?", "Shopify says January 2027, without naming a day. App companies report 29 January, and one says a Shopify help article gives the 27th. Plan to be finished before 27 January, and check the notice in your own Shopify admin."),
+        ("Can I still connect a new Etsy shop to Marketplace Connect?", "No. Shopify's help page says new Etsy connections can't be made. You need a different integration app."),
+        ("Does Marketplace Connect still work with Amazon and eBay?", "Yes. Shopify's help page still lists Amazon and eBay, plus Walmart and Target Plus in the United States."),
+        ("Will I lose my Etsy listings?", "Your listings live on Etsy, not in Shopify. What stops is the link between the two shops. Before you disconnect the old app, ask its support team whether disconnecting changes or ends any listing."),
+        ("Do I need the same SKU on Shopify and Etsy?", "You should have it. Shopify's own guide says to give each variant a unique SKU and use the same one in both shops, because apps use it to match products."),
+        ("Do I need a custom sync for Shopify and Etsy?", "Most shops don't. An app is enough for two shops with simple products. A custom sync makes sense when a warehouse, an ERP or shared parts also change your stock."),
+    ],
+}
+P3["body"] = f"""
+<p>If you sell on Shopify and Etsy through Marketplace Connect, you need another way to sync stock before the end of January. Match your SKUs first, connect a new app second, and hold back a little stock until you trust it. The steps are below, with a free spreadsheet check and a <a href="#checklist">checklist</a> at the end.</p>
+
+<h2>What Shopify has said so far</h2>
+<p>Shopify's guide says Marketplace Connect takes no new Etsy connections, and that support for existing ones ends in January 2027 ({L(SHOPB, "Shopify")}). It tells current users to move to another app before then.</p>
+<p>The exact day is less clear. App companies give {L(GEEK, "29 January")}. One of them says {L(FIFT, "a Shopify help article says the 27th")}. When I checked on 27 December, {L(SHOPH, "Shopify's main help page")} said new connections were closed but gave no end date for old ones.</p>
+<p>So treat 27 January as your deadline and look for the notice in your own Shopify admin. Amazon and eBay are still on the app's list.</p>
+
+<h2>What goes wrong when the sync stops</h2>
+<p>Nothing breaks on the screen. Both shops keep taking orders. They just stop telling each other about them. Here is one product with one piece left:</p>
+<div class="post-scroll"><table class="post-table">
+<thead><tr><th>What happens</th><th>Etsy shows</th><th>Shopify shows</th><th>On your shelf</th></tr></thead>
+<tbody>
+<tr><td>Before the first sale</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>It sells on Etsy</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>It sells again on Shopify</td><td>0</td><td>0</td><td>You owe one</td></tr>
+</tbody></table></div>
+<p>Handmade and one-off sellers feel this first. With 200 pieces, a wrong count hides for weeks. With one piece, the next order is a refund.</p>
+
+<h2>Step 1: check that your SKUs match</h2>
+<p>Do this before you install anything. Apps use the SKU to know that two listings are the same product. Shopify's advice is one unique SKU per variant, and the same SKU in both shops.</p>
+<p>You can check the whole shop in Google Sheets or Excel. Download two files:</p>
+<ul>
+<li><b>From Etsy:</b> Shop Manager, Settings, Options, Download Data, then the CSV under Currently for Sale Listings (<a href="{SHOPM}" rel="noopener" target="_blank">Shopify's steps</a>).</li>
+<li><b>From Shopify:</b> Products, Export, all products.</li>
+</ul>
+<p>Make a tab called <b>Shopify</b> with your SKUs in column A. Make a tab called <b>Etsy</b> with the listing title in column A and the SKU column in column B. Start both from row 2.</p>
+<p>There is a catch. Shopify gives every variant its own row. Etsy puts all the SKUs of one listing in a single cell, separated by commas. A normal lookup misses them, so put this in B2 of the Shopify tab and copy it down:</p>
+<div class="formula" style="overflow-wrap:anywhere">{F_MATCH}</div>
+<div class="post-scroll"><table class="post-table">
+<thead><tr><th>Result</th><th>What it means</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Found once on Etsy</td><td>Nothing, this one is ready</td></tr>
+<tr><td>0</td><td>Not on Etsy, or spelled differently</td><td>Fix it if you sell this item in both shops</td></tr>
+<tr><td>2 or more</td><td>Several Etsy listings share this SKU</td><td>Give each product its own SKU, or make sure the app can handle shared stock</td></tr>
+<tr><td>No SKU</td><td>The cell is empty in Shopify</td><td>Add a SKU, the same one in both shops</td></tr>
+</tbody></table></div>
+<p>Then put <code>=COUNTIF(A:A,A2)</code> in column C. Anything above 1 is a SKU you used twice inside Shopify. On the Etsy tab, filter column B for blanks to find listings with no SKU at all.</p>
+<p>The formula reads the first 2,000 Etsy rows, so raise that number if you have more. Compare the row count with your live listings too. One seller reported that {L(ETSY800, "the download stopped at 800 listings")}.</p>
+
+<h2>Step 2: pick the new app</h2>
+<p>Shopify names three: CedCommerce, DPL and QuickSync. I haven't tested them side by side, so I won't rank them. One comparison lists monthly prices between about $9 and $99, but {L(QSYNC, "it is written by QuickSync")}, so check the current price in the Shopify App Store.</p>
+<p>Ask each one these five questions. The answers tell you more than the star rating:</p>
+<ol>
+<li>Does stock move both ways, and for each variant?</li>
+<li>How long after an Etsy sale does Shopify change?</li>
+<li>Which Shopify location does it read?</li>
+<li>What happens to stock when an order is cancelled or returned?</li>
+<li>Does it link my existing Etsy listings, or create new ones?</li>
+</ol>
+<p>The last one matters most. You want it to link what you already have. A second copy of a listing starts without the first one's sales history, and it gives you one more number to keep right.</p>
+
+<h2>Step 3: switch without selling twice</h2>
+<ol>
+<li><b>Write down today's stock.</b> Export it from both shops. If something goes wrong, this is what you go back to.</li>
+<li><b>Hold some back.</b> List a few units less on Etsy than you have. For one-off pieces, sell them in one shop only until the switch is done.</li>
+<li><b>Ask before you disconnect.</b> Check with Marketplace Connect support whether disconnecting changes any Etsy listing.</li>
+<li><b>Don't let two apps set the same stock.</b> Turn off inventory sync in the old app before you turn it on in the new one.</li>
+<li><b>Start with one product.</b> Link it, change the quantity by hand in Shopify, and time how long Etsy takes to follow.</li>
+<li><b>Watch the first real Etsy order.</b> Shopify's stock should drop by exactly one. If it drops by two or not at all, stop and fix that before you link the rest.</li>
+<li><b>Link everything else.</b> After a week with no mismatch, put the held-back units on sale.</li>
+</ol>
+
+<h2>If you can't switch in time</h2>
+<p>You still have a safe option. Pick one shop for your low-stock items and hide them in the other. For everything else, split the stock. If you have 20, list 12 on Shopify and 8 on Etsy. You may sell out in one shop while the other still has some, but you won't sell the same piece twice.</p>
+<p>Then update both counts once a day until the new app is running.</p>
+
+<h2>App or custom sync?</h2>
+<table class="post-table">
+<thead><tr><th>Your shop</th><th>What I'd use</th></tr></thead>
+<tbody>
+<tr><td>Shopify and Etsy, you pack orders yourself</td><td>One of the apps above</td></tr>
+<tr><td>A few one-off pieces</td><td>Sell each piece in one shop only. It's free.</td></tr>
+<tr><td>A warehouse or ERP also changes your stock</td><td>A sync built around the system that holds the real count</td></tr>
+<tr><td>Several products share the same parts</td><td>Check whether the app supports it. If not, a custom sync.</td></tr>
+</tbody></table>
+<p>The last two rows are the work I do. I'm Taimoor Ali, and I build inventory syncs for Shopify stores. You can read <a href="{INV}">how that works and what it costs</a>, or see <a href="/results/whispersheet/">a stock sync I built for about 23,000 SKUs</a>.</p>
+
+<h2 id="checklist">The checklist</h2>
+<p>Copy this into your notes and tick it off:</p>
+<div class="formula msg">BEFORE 27 JANUARY 2027
+
+[ ] Checked the Etsy notice in my Shopify admin
+[ ] Downloaded my Etsy listings and Shopify products
+[ ] Every variant has a SKU
+[ ] The SKU is the same in both shops
+[ ] No SKU is used for two different products
+[ ] Saved today's stock from both shops
+[ ] Asked what happens to my listings when I disconnect
+[ ] Chose a new app that links existing listings
+[ ] Listed a few units less on Etsy
+[ ] Turned off inventory sync in the old app
+[ ] Linked and tested one product
+[ ] First real Etsy order lowered Shopify stock by one
+[ ] Linked the rest
+[ ] One week with no mismatch, held-back units on sale</div>
+
+<h2>Common questions</h2>
+<div class="faq">{"".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in P3["faq"])}</div>
+
+<h2>Sources</h2>
+<ul>
+<li>{L(SHOPB, "Etsy and Shopify integration guide, Shopify")}</li>
+<li>{L(SHOPH, "Marketplace Connect app, Shopify Help Center")}</li>
+<li>{L(SHOPM, "Migrating from Etsy, Shopify Help Center")}</li>
+<li>{L(GEEK, "Marketplace Connect is ending Etsy support, GeekSeller")} (sells a competing app)</li>
+<li>{L(FIFT, "Moving Etsy off Marketplace Connect, Shopify Community")} (posted by the makers of Fiftify)</li>
+<li>{L(QSYNC, "Shopify Etsy integration apps compared, QuickSync")} (compares its own app)</li>
+</ul>
+"""
+P3["cta"] = f"""<section class="section section--dark">
+  <div class="wrap cta-band reveal">
+    <h2 class="h2">Not sure your two shops will match?</h2>
+    <p class="lead">Tell me what you sell and where your stock lives. If an app will do the job, I'll say so.</p>
+    <a class="btn btn--ondark btn--lg" href="/book/">Book a Call <span class="arw">→</span></a>
+    <p class="cta-micro">Or see <a href="{INV}" style="color:inherit;text-decoration:underline">how an inventory sync is built</a>.</p>
+  </div>
+</section>
+</main>"""
+POSTS.append(P3)
+
+
 def post_page(p):
     path = f"/blog/{p['slug']}/"
     url = SITE + path
@@ -341,9 +494,9 @@ def post_page(p):
         {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["h1"], "name": p["title"], "author": author,
          "publisher": {"@type": "Person", "name": "Taimoor Ali", "url": SITE + "/"}, "datePublished": p["date"], "dateModified": p["date"],
          "url": url, "mainEntityOfPage": url, "description": p["meta"], "keywords": ", ".join(p["keywords"]),
-         "image": p.get("image", SITE + "/assets/video/" + p["video"][0]),
-         "video": {"@type": "VideoObject", "name": p["h1"], "description": p["meta"], "thumbnailUrl": SITE + "/assets/video/" + p["video"][0],
-                   "contentUrl": SITE + "/assets/video/" + p["video"][1], "uploadDate": p["date"] + "T00:00:00+05:00", "duration": p["video"][2]}},
+         "image": p.get("image") or SITE + "/assets/video/" + p["video"][0],
+         **({"video": {"@type": "VideoObject", "name": p["h1"], "description": p["meta"], "thumbnailUrl": SITE + "/assets/video/" + p["video"][0],
+                   "contentUrl": SITE + "/assets/video/" + p["video"][1], "uploadDate": p["date"] + "T00:00:00+05:00", "duration": p["video"][2]}} if p.get("video") else {})},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": SITE + "/blog/"},
@@ -360,7 +513,7 @@ def post_page(p):
   </div></section><section class="section section--tight" style="padding-top:0"><div class="wrap measure">
     <div class="prose reveal">{p["body"]}</div>
   </div></section>{p.get("cta", CTA)}'''
-    build(path, p["title"], p["meta"], schema, main, image=p.get("image", SITE + "/assets/video/" + p["video"][0]))
+    build(path, p["title"], p["meta"], schema, main, image=p.get("image") or SITE + "/assets/video/" + p["video"][0])
 
 
 def index_page():
